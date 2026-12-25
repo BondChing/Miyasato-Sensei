@@ -14,7 +14,7 @@
     },
     "pioneer": {
       "nameJa": "東恩納寛量",
-      "nameZh": "東恩納寛量",
+      "nameZh": "東恩納寬量",
       "romaji": "Kanryo Higaonna",
       "years": "1853–1915/1917"
     },
@@ -226,13 +226,13 @@
         {
           "id": "michael-mancuso",
           "nameJa": "マイク・マンキュウソウ",
-          "nameZh": "麥可・曼庫索（Michael Mancuso）",
+          "nameZh": "麥克・曼庫索",
           "romaji": "Michael Mancuso",
           "tributeId": "michael-mancuso",
           "editorNote": {
-            "ja": "系譜（#60）では「マイク・マンキュウソウ」、追悼文（#22）では「マイク・マンキュウソ」と表記されている。",
-            "zh": "系譜圖（#60）印作「マイク・マンキュウソウ」，追悼文（#22）則印作「マイク・マンキュウソ」（Michael Mancuso）。",
-            "en": "The lineage chart (#60) prints 'マイク・マンキュウソウ', whereas his tribute page (#22) prints 'マイク・マンキュウソ' (Michael Mancuso)."
+            "ja": "系譜（p.60）では「マイク・マンキュウソウ」、追悼文（p.20）では「マイク・マンキュウソ」と表記されている。",
+            "zh": "系譜圖（第60頁）印作「マイク・マンキュウソウ」，追悼文（第20頁）則印作「マイク・マンキュウソ」。",
+            "en": "The lineage chart (p. 60) prints 'マイク・マンキュウソウ', whereas his tribute page (p. 20) prints 'マイク・マンキュウソ' (Michael Mancuso)."
           },
           "children": []
         },
@@ -262,9 +262,9 @@
           "orgRole": "常任理事",
           "tributeId": "muramatu-masataka",
           "editorNote": {
-            "ja": "系譜（#60）では姓が「松村」（松村真孝）と誤植されているが、組織図（#62）・追悼文（#20）・写真説明（#36）では「村松真孝」（Muramatu Masataka）。",
-            "zh": "系譜圖（#60）誤將姓氏排印為「松村」（松村真孝）；組織圖（#62）、追悼文（#20）及照片說明（#36）均作「村松真孝」（Muramatu Masataka）。",
-            "en": "Scan #60 transposes the surname as '松村真孝' (Matsumura), whereas the Org Chart (#62), Tribute (#20), and photo caption (#36) all read '村松真孝' (Muramatu Masataka)."
+            "ja": "系譜（p.60）では姓が「松村」（松村真孝）と誤植されているが、組織図（p.62）・追悼文（p.18）・写真説明では「村松真孝」（Muramatu Masataka）。",
+            "zh": "系譜圖（第60頁）誤將姓氏排印為「松村」（松村真孝）；組織圖（第62頁）、追悼文（第18頁）及照片說明均作「村松真孝」（Muramatu Masataka）。",
+            "en": "Page 60 transposes the surname as '松村真孝' (Matsumura), whereas the Org Chart (p. 62), Tribute (p. 18), and photo captions all read '村松真孝' (Muramatu Masataka)."
           },
           "children": [
             {
@@ -445,8 +445,8 @@
     "thirdGenerationTotal": 16
   },
   "editorNote": {
-    "ja": "2001年刊『宮里栄一先生三回忌追善記念誌』の系譜（#60）を原図の通り収録。全漢字は高解像度原画像で照合済み。「松村真孝」（→村松真孝）、「マイク・マンキュウソウ」（→#22表記はマンキュウソ）の表記ゆれを注記。",
-    "zh": "本系譜依2001年紀念誌原圖（#60）完整收錄，全部漢字均已放大原掃描圖逐一核對；並註明「松村真孝」（實為村松真孝）、「マイク・マンキュウソウ」（#22作マンキュウソ）等印刷異文。個別罕見人名讀音採慣用拼寫並附註。",
-    "en": "Transcribed directly from the lineage diagram in the 2001 memorial volume (scan #60), with every vertical third-generation column verified against high-resolution crops. Noted print variants include '松村真孝' (for '村松真孝', Muramatu Masataka) and 'マイク・マンキュウソウ' (versus 'マンキュウソ' on p. 20). Standard romanizations are supplied for disciples without printed English names."
+    "ja": "2001年刊『宮里栄一先生三回忌追善記念誌』の系譜（p.60）を原図の通り収録。全漢字は高解像度原画像で照合済み。「松村真孝」（→村松真孝）、「マイク・マンキュウソウ」（→p.20表記はマンキュウソ）の表記ゆれを注記。",
+    "zh": "本系譜依2001年紀念誌原圖（第60頁）完整收錄，全部漢字均已放大原圖逐一核對；並註明「松村真孝」（實為村松真孝）、「マイク・マンキュウソウ」（第20頁作マンキュウソ）等印刷異文。個別罕見人名讀音採慣用拼寫並附註。",
+    "en": "Transcribed directly from the lineage diagram in the 2001 memorial volume (p. 60), with every vertical third-generation column verified against high-resolution crops. Noted print variants include '松村真孝' (for '村松真孝', Muramatu Masataka) and 'マイク・マンキュウソウ' (versus 'マンキュウソ' on p. 20). Standard romanizations are supplied for disciples without printed English names."
   }
 }

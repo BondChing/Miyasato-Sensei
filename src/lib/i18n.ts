@@ -98,6 +98,7 @@ export function formatEraLabel(eraJa: string | undefined | null, locale: Locale)
     .replace(/大正/g, 'Taishō ')
     .replace(/昭和/g, 'Shōwa ')
     .replace(/平成/g, 'Heisei ')
+    .replace(/令和/g, 'Reiwa ')
     .replace(/年/g, '')
     .trim();
 }
@@ -108,6 +109,9 @@ export function formatDateLocalized(dateStr: string | undefined | null, locale: 
   // ISO YYYY-MM-DD
   let m = dateStr.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
   if (m) return `${EN_MONTHS[Number(m[2]) - 1]} ${Number(m[3])}, ${m[1]}`;
+  // ISO YYYY-MM
+  m = dateStr.match(/^(\d{4})-(\d{1,2})$/);
+  if (m) return `${EN_MONTHS[Number(m[2]) - 1]} ${m[1]}`;
   // Japanese YYYY年M月D日
   m = dateStr.match(/^(\d{4})年(\d{1,2})月(\d{1,2})日$/);
   if (m) return `${EN_MONTHS[Number(m[2]) - 1]} ${Number(m[3])}, ${m[1]}`;
@@ -164,7 +168,7 @@ export const UI = {
     viewAll: { zh: '瀏覽全部', en: 'View all', ja: 'すべて見る' },
     bookPage: { zh: '原書頁次', en: 'Book Ref.', ja: '原書頁' },
     editorNote: { zh: '附註', en: 'Note', ja: '注記' },
-    restorationNote: { zh: '影像說明', en: 'Restoration', ja: '画像修復' },
+    restorationNote: { zh: '影像修復', en: 'Restoration', ja: '画像修復' },
     originalCaption: { zh: '原書日文圖說', en: 'Original Japanese Caption', ja: '原書キャプション' },
     sideBySide: { zh: '原文對照', en: 'Side-by-Side (JP)', ja: '対訳表示' },
     translationOnly: { zh: '僅顯示譯文', en: 'Translation Only', ja: '日本語のみ' },
@@ -201,7 +205,7 @@ export const UI = {
     },
     spread1949Body: {
       zh: '宮城長順先生親授組手之珍貴留影。原書第二章以整頁收錄此幅影像，見證剛柔流空手道之傳承。',
-      en: 'A rare photograph of founder Chojun Miyagi practicing kumite with Eiichi Miyazato, reproduced as the opening plate of Chapter II in the 2001 memorial book.',
+      en: 'A rare photograph of founder Chojun Miyagi practicing kumite with Eiichi Miyazato, reproduced as a full-page plate in Chapter II of the 2001 memorial book.',
       ja: '記念誌第二章に収録された、宮城長順先生との組手を収めた貴重な一枚です。',
     },
     inspectPhoto: { zh: '放大檢視', en: 'View full plate', ja: '拡大して見る' },
@@ -223,8 +227,8 @@ export const UI = {
     title: { zh: '宮里榮一先生の軌跡', en: 'Eiichi Miyazato (1922–1999)', ja: '宮里栄一先生の軌跡' },
     subtitle: {
       zh: '大正十一年七月五日生於那霸市東町，平成十一年十二月十一日逝世。沖繩剛柔流空手道範士十段・講道館柔道八段。',
-      en: 'Born July 5, 1922 in Higashimachi, Naha; passed away December 11, 1999. Hanshi 10th Dan in Okinawa Goju-ryu Karatedo and 8th Dan in Kodokan Judo.',
-      ja: '大正11年7月5日那覇市東町生、平成11年12月11日逝去。空手道範士十段・講道館柔道八段。',
+      en: 'Born July 5, 1922 in Higashi-machi, Naha; passed away December 11, 1999. Hanshi 10th Dan in Okinawa Goju-ryu Karatedo and 8th Dan in Kodokan Judo.',
+      ja: '大正11年7月5日那覇市東町生、平成11年12月11日逝去。沖縄剛柔流空手道範士十段・講道館柔道八段。',
     },
     timelineTitle: { zh: '年表（1922–1999）', en: 'Chronology (1922–1999)', ja: '宮里栄一先生の歩み（1922–1999）' },
     careerTitle: { zh: '段位・要職・海外指導・表彰', en: 'Ranks, Offices, Overseas Teaching & Honors', ja: '段位・役職・海外指導・受賞' },
@@ -242,12 +246,12 @@ export const UI = {
     },
   },
   tributes: {
-    eyebrow: { zh: '第一章・師を偲ぶ', en: 'Chapter I · Memorial Essays', ja: '第一章・師を偲ぶ' },
+    eyebrow: { zh: '第一章・師恩追憶', en: 'Chapter I · Memorial Essays', ja: '第一章・師を偲ぶ' },
     title: { zh: '師恩追憶', en: 'Tributes', ja: '師を偲ぶ' },
     subtitle: {
       zh: '收錄原書《發刊之辭》及十篇遺族、友人與門弟之追悼文，支援日文原文對照閱讀。',
       en: 'The opening preface and ten memorial essays from family, lifelong friends, and disciples, readable alongside verbatim Japanese.',
-      ja: '『発刊の辞』および遺族・友人・門弟十名による追悼文を全文収録しています。',
+      ja: '『発刊の辞』および遺族・友人・門弟による十篇の追悼文を全文収録しています。',
     },
     prefaceLabel: { zh: '發刊之辭', en: 'Preface', ja: '発刊の辞' },
     essaysLabel: { zh: '追悼文集', en: 'Memorial Essays', ja: '追悼文' },
@@ -298,15 +302,15 @@ export const UI = {
     viewOriginalScan: { zh: '檢視原書掃描', en: 'Original scan', ja: '原書画像を見る' },
     viewInteractive: { zh: '互動檢視', en: 'Interactive view', ja: 'テキスト表示' },
     lineageSearch: { zh: '搜尋門人姓名…', en: 'Find a name…', ja: '氏名を検索…' },
-    hkLinkBadge: { zh: '香港榮心館脈絡', en: 'HK Eishinkan', ja: '香港栄心館' },
+    hkLinkBadge: { zh: '香港榮心館脈絡', en: 'HK Eishinkan', ja: '香港榮心館' },
   },
   teachings: {
     eyebrow: { zh: '資料編', en: 'Appendix', ja: '資料編' },
     title: { zh: '《沖繩傳剛柔流空手道》選篇', en: 'Selected Writings (1978)', ja: '『沖縄伝剛柔流空手道』より' },
     subtitle: {
-      zh: '重錄自宮里榮一先生一九七八年著作，收錄修行心得、空手競技化、服裝、禮節與三戰等五篇論述。',
+      zh: '收錄自宮里榮一先生一九七八年著作，含修行心得、空手競技化、服裝、禮節與三戰等五篇論述。',
       en: 'Five essays reproduced from Eiichi Miyazato’s 1978 book, presented with verbatim Japanese and translations.',
-      ja: '1978年刊『沖縄伝剛柔流空手道』より収録された五篇。',
+      ja: '1978年刊『沖縄伝剛柔流空手道』から収録した五篇。',
     },
     glossaryTitle: { zh: '主要用語', en: 'Key Terms', ja: '用語解説' },
   },
@@ -322,8 +326,8 @@ export const UI = {
   footer: {
     tribute: {
       zh: '謹此紀念 沖繩剛柔流空手道協會前會長・順道館館長 宮里榮一先生（1922–1999）。',
-      en: 'In memory of Eiichi Miyazato Sensei (1922–1999), Founder of Jundokan & Chairman of OGKK.',
-      ja: '沖縄剛柔流空手道協会前会長・順道館館長 宮里栄一先生（1922–1999）を偲び。',
+      en: 'In memory of Eiichi Miyazato Sensei (1922–1999), Founder of Jundokan & Former President of OGKK.',
+      ja: '沖縄剛柔流空手道協会前会長・順道館館長 宮里栄一先生（1922–1999）を偲んで。',
     },
     sourceNote: {
       zh: '底本：《宮里榮一先生三回忌追善記念誌》（2001年7月29日 沖繩剛柔流空手道協會發行）',

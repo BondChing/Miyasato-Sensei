@@ -81,7 +81,7 @@
       "description": {
         "ja": "宮城長順先生のすすめで琉球警察に入り、当時琉球警察学校体育官であった師の助教師として後進を指導。",
         "zh": "承宮城長順先生引薦加入琉球警察，擔任時任琉球警察學校體育官之恩師助教，指導後進。",
-        "en": "On the recommendation of Sensei Chojun Miyagi, joined the Ryukyu Police and served as assistant instructor under Sensei Miyagi, then physical training officer at the Ryukyu Police Academy, guiding younger officers."
+        "en": "On the recommendation of Sensei Chojun Miyagi, joined the Ryukyu Police and served as assistant instructor under Sensei Miyagi, who was then physical training officer at the Ryukyu Police Academy, guiding younger officers."
       },
       "relatedImageId": "train-1950-01-judo-tournament"
     },
@@ -247,8 +247,8 @@
       },
       "description": {
         "ja": "沖縄県空手道連盟理事長に就任（1981年〜1990年）。1987年海邦国体では空手道競技を牽引。",
-        "zh": "擔任沖繩縣空手道聯盟理事長（一九八一年至一九九〇年），一九八七年率團於沖繩「海邦國體」締造佳績。",
-        "en": "Served as Chief Director of the Okinawa Prefecture Karatedo Federation (1981–1990), leading Okinawa’s karate team at the 1987 Kaiho Kokutai."
+        "zh": "一九八七年於沖繩「海邦國體」主導空手道競技會務。",
+        "en": "Served as Chief Director of the Okinawa Prefecture Karatedo Federation (1981–1990), playing a leading role in the karate competition at the 1987 Kaiho Kokutai."
       },
       "relatedImageId": "karate-1987-02-kaiho-kokutai-officials"
     },
@@ -329,7 +329,7 @@
       },
       "description": {
         "ja": "平成5年3月5日、全日本空手道連盟役員退任に際し表彰状を授与（p.28掲載。p.26の表彰一覧には未記載）。",
-        "zh": "一九九三年（平成五年）三月五日，於卸任全日本空手道聯盟理事之際獲頒表彰狀（載於第廿八頁；未列入第廿六頁表彰摘要）。",
+        "zh": "一九九三年（平成五年）三月五日，於卸任全日本空手道聯盟幹部（役員）之際獲頒表彰狀（載於第廿八頁；未列入第廿六頁表彰摘要）。",
         "en": "Commended on March 5, 1993 (Heisei 5) upon retiring as an executive officer of the Japan Karatedo Federation (reproduced on p. 28; omitted from the brief awards summary on p. 26)."
       },
       "relatedImageId": "cert-1993-jkf-commendation"
@@ -462,7 +462,7 @@
         "en": "Posthumously Conferred Junior Seventh Court Rank"
       },
       "description": {
-        "ja": "平成11年12月、長年の功績により従七位を叙位される。",
+        "ja": "平成11年12月、長年の功績により従七位に叙位される。",
         "zh": "一九九九年（平成十一年）十二月，因長年卓越貢獻獲追敘「從七位」。",
         "en": "Posthumously conferred the Junior Seventh Court Rank (Ju Shichii) in December 1999 (Heisei 11) in honor of his lifelong service."
       }
@@ -647,13 +647,13 @@
     },
     {
       "ja": "台湾",
-      "zh": "台灣",
+      "zh": "臺灣",
       "en": "Taiwan"
     },
     {
       "ja": "その他",
       "zh": "其他地區",
-      "en": "Others"
+      "en": "Other countries"
     }
   ],
   "awardsSummary": [
@@ -697,7 +697,7 @@
       "date": "1996-05",
       "eraJa": "平成8年5月",
       "title": {
-        "ja": "那覇市政功労者で表彰",
+        "ja": "那覇市政功労者として表彰",
         "zh": "那霸市政功勞者表彰",
         "en": "Naha Municipal Distinguished Service Award"
       }

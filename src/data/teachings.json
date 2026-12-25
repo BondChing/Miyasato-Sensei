@@ -1,14 +1,17 @@
 {
   "translationNote": {
-    "ja": "資料編の5篇はいずれも宮里栄一先生の1978年著『沖縄伝剛柔流空手道』より2001年追善記念誌に再録された日本語原文を、誤植も含め忠実に全文文字起こししたものである（誤植は各篇注記および勘誤表に明記）。",
-    "zh": "資料編所收五篇經典論述，均自1978年宮里榮一先生著《沖繩傳剛柔流空手道》轉錄於2001年追善紀念誌。因2001年原書所附之英文譯頁未在本次掃描範圍內，本館特依日文原文逐段完整翻譯為莊重典雅之繁體中文與英文，並保留原書排印之誤植紀錄於各篇註記與勘誤表。",
-    "en": "These five classic essays from the 2001 memorial volume's Appendix (Shiryō-hen) are reprinted from Master Eiichi Miyazato's 1978 book Okinawa-den Goju-ryu Karatedo. Because the English translation pages printed in the 2001 volume were not included in the scan set, both the English and Traditional Chinese translations here are freshly curated verbatim from the complete 1978 Japanese text reproduced in the memorial book. Minor 2001 typesetting errors are preserved verbatim in Japanese and flagged in each essay's archival note."
+    "ja": "資料編の5篇はいずれも宮里栄一先生の1978年著『沖縄伝剛柔流空手道』より2001年追善記念誌に再録された日本語原文を、誤植も含め忠実に全文文字起こししたものである（誤植は各篇注記および正誤表に明記）。",
+    "zh": "資料編所收五篇經典論述，均自1978年宮里榮一先生著《沖繩傳剛柔流空手道》轉錄於2001年追善紀念誌，並依完整日文原文逐段翻譯為繁體中文與英文；原書排印之誤植保留原文並記錄於各篇註記。",
+    "en": "These five classic essays from the 2001 memorial volume's Appendix (Shiryō-hen) are reprinted from Master Eiichi Miyazato's 1978 book Okinawa-den Goju-ryu Karatedo. Both the English and Traditional Chinese translations are newly translated from the complete Japanese text reproduced in the memorial book. Minor printed typesetting errors are preserved verbatim in Japanese and noted in each essay's note."
   },
   "essays": [
     {
       "id": "understanding-of-training",
       "bookPages": "pp. 65–66",
-      "sourceScans": ["#67", "#68"],
+      "sourceScans": [
+        "#67",
+        "#68"
+      ],
       "sourceBook": {
         "ja": "『沖縄伝剛柔流空手道』（1978年）",
         "zh": "《沖繩傳剛柔流空手道》（1978年）",
@@ -53,12 +56,12 @@
           "自古以來，任何武道皆教誨「始於禮，終於禮」。然而修行者大半為血氣方剛的青少年，一旦失禮犯錯，往往可能留下終身遺憾。",
           "無論道場內外，若能時時端正禮儀、保持謙虛之心，自然能贏得尊敬，人際之和亦自然長存，實為理所當然。",
           "我蒙受良師庇蔭，至今心懷幸甚、常存感激並持續修行；而宮城先生一生中，未曾向門下弟子談論過哪怕一次自己的武勇事蹟。",
-          "某日，我向先生請教：「聽說先生連生牛肉都能徒手抓扯撕開，這是真的嗎？」先生立刻否定說絕無此事，反而訓誡了我一頓。",
+          "某日，我向先生請教：「聽說先生連牛肉都能抓握，這是真的嗎？」先生立刻否定說絕無此事，反而訓誡了我一頓。",
           "時至今日，仍有指導者在弟子面前炫耀武勇傳奇，我認為這種人並不具備為人師表的資格。",
-          "古來武道之中，以「闘術即逃術」為訓，正如古諺「三十六計走為上策」所言，深戒無端殺傷他人。",
+          "古來武道之中，以「鬥術即逃術」為訓，正如古諺「三十六計走為上策」所言，深戒無端殺傷他人。",
           "要成為一位真正立足於世、德高望重的指導者，必須在漫長歲月中忍受艱苦的修行與嚴苛的生活環境，卻仍不自誇炫耀，時刻以身作則，悉心培育出眾多優秀的後進。",
-          "我時常教導後輩，修行時務必銘記以下心得：\n一、保持謙虛，重視禮儀\n一、量力而為，適度修行\n一、認真思考，鑽研改進\n一、平靜沉著，敏捷自在\n一、重視養生攝生\n一、過質樸簡素的生活\n一、切勿傲慢自滿\n一、不屈不撓，持之以恆",
-          "中國拳法家亦以如下楹聯自戒：\n武道須有武徳　義重芸不重\n尊芸必先尊師　授軽学莫軽"
+          "我時常教導後輩，修行時務必銘記以下心得：\n一、保持謙虛，重視禮儀\n一、量力而為，適度修行\n一、認真思考，鑽研改進\n一、平靜沉著，敏捷自在\n一、重視養生攝生\n一、過質樸簡素的生活\n一、切勿傲慢自滿\n一、不屈不撓，永續修行",
+          "中國拳法家亦以如下楹聯自戒：\n武道須有武德　義重藝不重\n尊藝必先尊師　授輕學莫輕"
         ],
         "en": [
           "It is clear that Goju-ryu karate traces its origins to Southern Shaolin kenpo practiced in Fuzhou, Fujian Province, China. Across the vast Chinese continent, a magnificent culture was forged through countless eras of conflict. Among its legacies, martial boxing preserved numerous lineages and schools, which remain prized today as China's national art.",
@@ -70,7 +73,7 @@
           "From ancient times, every martial Way has taught that it 'begins with courtesy and ends with courtesy.' Yet because most practitioners are hot-blooded youths, a lapse in courtesy can easily lead to transgressions that leave lifelong regret.",
           "Inside and outside the dojo alike, keeping one's manners upright and heart humble naturally earns respect and preserves harmony.",
           "Blessed with a fine teacher, I have continued my training to this day with constant gratitude—and not once did Master Miyagi ever recount tales of his own martial prowess to his students.",
-          "One day I asked him, 'Sensei, I have heard that you can tear apart even raw beef with your bare hands—is that true?' He denied it completely and lectured me in turn.",
+          "One day I asked him, 'Sensei, I have heard that you can even grip beef with your hands—is that true?' He denied it completely and lectured me in turn.",
           "Even today there are instructors who boast to their students about heroic exploits. In my view, such people are unfit to teach.",
           "Classical martial arts teach that the art of fighting is the art of avoiding a fight; as the old proverb says, 'Of the thirty-six stratagems, fleeing is best.' They strictly warn against needlessly injuring or killing others.",
           "To earn a worthy name as a true teacher, one must endure years of arduous training and harsh living conditions without boasting of them, setting a constant example and raising many capable successors.",
@@ -79,9 +82,9 @@
         ]
       },
       "note": {
-        "ja": "原書p.66（#68）の道場訓第4条は「平静沈着にして敏捷自在なれ」（p.59の道場書額では「沈着平静にして敏捷自在なれ。」）。また中国拳法の戒めは対句の漢文「武道須有武徳義重芸不重／尊芸必先尊師授軽学莫軽」として原書通りに収録。",
-        "zh": "第66頁（#68）所載道場訓第四條作「平静沈着」，與第59頁道場書額「沈着平静」語序微異。末段引錄之中國拳法對句原文為「武道須有武徳義重芸不重／尊芸必先尊師授軽学莫軽」，意指習武重德重義，尊藝必先尊師，切莫輕視所學。",
-        "en": "Note: Precept 4 on p. 66 reads '平静沈着' (reversed relative to '沈着平静' on the dojo calligraphy plaque, #59). The Chinese couplet at the end (rendered verbatim from the book) cautions that martial virtue and righteousness outweigh mere technique, and that honoring one's teacher and valuing every lesson are indispensable."
+        "ja": "原書p.66の道場訓第4条は「平静沈着にして敏捷自在なれ」（p.59の道場書額では「沈着平静にして敏捷自在なれ。」）。また中国拳法の戒めは対句の漢文「武道須有武徳義重芸不重／尊芸必先尊師授軽学莫軽」として原書通りに収録。",
+        "zh": "原書第66頁所載道場訓第四條作「平静沈着」，與第59頁道場書額「沈着平静」語序微異。末段引錄之中國拳法對句原文為「武道須有武徳義重芸不重／尊芸必先尊師授軽学莫軽」，意指習武重德重義，尊藝必先尊師，切莫輕視所學。",
+        "en": "Note: Precept 4 on p. 66 reads '平静沈着' (heisei chinchaku, 'calm and composed'; reversed relative to '沈着平静', chinchaku heisei, on the dojo calligraphy plaque, p. 59). The Chinese couplet at the end (rendered verbatim from the book) cautions that martial virtue and righteousness outweigh mere technique, and that honoring one's teacher and valuing every lesson are indispensable."
       },
       "glossaryTerms": [
         {
@@ -119,7 +122,10 @@
     {
       "id": "karate-as-a-sport",
       "bookPages": "pp. 69–70",
-      "sourceScans": ["#69", "#70"],
+      "sourceScans": [
+        "#69",
+        "#70"
+      ],
       "sourceBook": {
         "ja": "『沖縄伝剛柔流空手道』（1978年）",
         "zh": "《沖繩傳剛柔流空手道》（1978年）",
@@ -185,7 +191,7 @@
           "人的內在修為必須受到重視。成為一個愛人且受人愛戴、心中常保光明的人，才是最為重要的。",
           "所謂傳統，是蘊含著某種無形「力量」而鮮活存在的。我們不可忘卻「溫故知新」的古諺，必須戰勝自我，讓修行永世延續。",
           "希望大家認識到空手修行的一項可貴特質：無論地點、性別或體力強弱，人人皆可終身持續修行。",
-          "現實情況是，如今沖繩許多空手修行者仍珍重地守護著自古傳承的傳統文化空手，而對本土化後的競技空手不感興趣。"
+          "現實情況是，如今沖繩許多空手修行者仍珍重地守護著自古傳承的傳統文化空手，而對日本化後的競技空手不感興趣。"
         ],
         "en": [
           "Kumite is one pillar of karate training—a method of practicing with a live partner to master the underlying principles of offense and defense learned through kata.",
@@ -194,7 +200,7 @@
           "In either format, practitioners cannot employ the full array of body weapons characteristic of karate and are reduced merely to punches and kicks. In sun-dome bouts especially, athletes cannot unleash the full-commitment effort vital to any sport; they are forced to attack constantly while taking care not to touch their opponent—an utterly unnatural habit.",
           "Not only do the competitors themselves often fail to tell who won, but strikes fly so quickly that even a video camera cannot capture them, leaving referees to judge by intuition. Even when a punch or kick looks fast, one must question whether real power stood behind the technique.",
           "Rules profoundly shape technique; whenever rules are revised, technique shifts accordingly. Moreover, making competition the centerpiece breeds excessive attachment to winning and losing.",
-          "A prime example is judo. Having spread globally as an Olympic sport where youth from across the world compete, its scoring has been subdivided into 'ippon,' 'waza-ari,' and 'yuko.' To guarantee victory, aiming safely for a 'yuko' is more advantageous than risking a bold technique for a clean 'ippon.' Consequently, daily practice increasingly neglects studying decisive ippon-winning throws; modern judo has grown ambiguous to watch and less inspiring to train.",
+          "A prime example is judo. Having spread globally as an Olympic sport in which youth from across the world compete, judo now uses a scoring system subdivided into 'ippon,' 'waza-ari,' and 'yuko.' To guarantee victory, aiming safely for a 'yuko' is more advantageous than risking a bold technique for a clean 'ippon.' Consequently, daily practice increasingly neglects studying decisive ippon-winning throws; modern judo has grown ambiguous to watch and less inspiring to train.",
           "What we should hope for is a contest that is convincing, clear, and compelling to all.",
           "Armored bouts also carry grave danger—a heavy blow to the face guard can injure the cervical vertebrae—and suffer the flaw of preventing full use of open-hand techniques.",
           "Admittedly, tournament matches do offer valuable experiences hard to obtain from kata or prearranged kumite alone: composure under pressure, swift footwork (tai-sabaki), mastery of distance (ma-ai), and sharpened visual awareness.",
@@ -214,9 +220,9 @@
         ]
       },
       "note": {
-        "ja": "原書p.69（#69）では「安全は『有効』をとるよう心掛ける」（おそらく「安全な『有効』」の誤植）、p.70では「『強い』『弱』『巧』『拙』」（「弱」に送り仮名なし）と印刷されている。",
-        "zh": "原書第69頁作「安全は『有効』」（推測為「安全な『有効』」之誤植），第70頁作「『強い』『弱』『巧』『拙』」。譯文忠實還原原意。",
-        "en": "Scan #69 prints '安全は「有効」' (likely a typo for '安全な「有効」', 'a safe yuko'), and scan #70 prints '「弱」' without okurigana alongside '「強い」'. Both are preserved verbatim in the Japanese text."
+        "ja": "原書p.69では「安全は『有効』をとるよう心掛ける」（おそらく「安全な『有効』」の誤植）、p.70では「『強い』『弱』『巧』『拙』」（「弱」に送り仮名なし）と印刷されている。 またp.69の「感で判定」は「勘で判定」の誤植か。",
+        "zh": "原書第69頁作「安全は『有効』」（推測為「安全な『有効』」之誤植），第70頁作「『強い』『弱』『巧』『拙』」。譯文忠實還原原意。 另「感で判定」推測為「勘で判定」（憑直覺判斷）之誤植。",
+        "en": "Page 69 prints '安全は「有効」' (likely a typo for '安全な「有効」', 'a safe yuko'), and p. 70 prints '「弱」' without okurigana alongside '「強い」'. Both are preserved verbatim in the Japanese text. Also, '感で判定' on p. 69 appears to be a typo for '勘で判定' ('judging by intuition')."
       },
       "glossaryTerms": [
         {
@@ -254,7 +260,9 @@
     {
       "id": "karate-wear",
       "bookPages": "p. 73",
-      "sourceScans": ["#71"],
+      "sourceScans": [
+        "#71"
+      ],
       "sourceBook": {
         "ja": "『沖縄伝剛柔流空手道』（1978年）",
         "zh": "《沖繩傳剛柔流空手道》（1978年）",
@@ -328,9 +336,9 @@
         ]
       },
       "note": {
-        "ja": "原書p.73（#71）の誤植：「面袖」（→「両袖」）、「ウエイトフリティング」（→「ウエイトリフティング」）、「余り関心できない」（→「余り感心できない」）、「縷々」（おそらく「屢々（しばしば）」の誤植）。原文通りに文字起こししている。",
+        "ja": "原書p.73の誤植：「面袖」（→「両袖」）、「ウエイトフリティング」（→「ウエイトリフティング」）、「余り関心できない」（→「余り感心できない」）、「縷々」（おそらく「屢々（しばしば）」の誤植）。原文通りに文字起こししている。",
         "zh": "原書第73頁排印誤植包含：「面袖」（應為「両袖」）、「ウエイトフリティング」（應為「ウエイトリフティング」，舉重）、「関心できない」（應為「感心できない」），以及「縷々」（推測為「屢々」之誤）。",
-        "en": "Typesetting errors preserved verbatim in scan #71: '面袖' (for '両袖', both sleeves), 'ウエイトフリティング' (for 'ウエイトリフティング', weightlifting), '関心できない' (for '感心できない', cannot admire), and '縷々' (likely intended as '屢々', frequently)."
+        "en": "Typesetting errors preserved verbatim on p. 73: '面袖' (for '両袖', both sleeves), 'ウエイトフリティング' (for 'ウエイトリフティング', weightlifting), '関心できない' (for '感心できない', cannot admire), and '縷々' (likely intended as '屢々', frequently)."
       },
       "glossaryTerms": [
         {
@@ -339,7 +347,7 @@
           "termRomaji": "Han-bakama",
           "definition": {
             "ja": "膝上丈の短い稽古袴（ズボン）。戦前の沖縄空手修行者が着用した伝統的な下衣。",
-            "zh": "及膝以上的短袴褲，為戰前沖繩空手修行者常見之傳統練功下裝。",
+            "zh": "長度至膝上的短袴褲，為戰前沖繩空手修行者常見之傳統練功下裝。",
             "en": "Short training trousers ending above the knee, traditionally worn in prewar Okinawan karate practice."
           }
         },
@@ -358,7 +366,9 @@
     {
       "id": "concerning-rei",
       "bookPages": "p. 76",
-      "sourceScans": ["#72"],
+      "sourceScans": [
+        "#72"
+      ],
       "sourceBook": {
         "ja": "『沖縄伝剛柔流空手道』（1978年）",
         "zh": "《沖繩傳剛柔流空手道》（1978年）",
@@ -408,9 +418,9 @@
         ]
       },
       "note": {
-        "ja": "原書p.76（#72）の誤植：「正面は向かって」（→「正面に向かって」）、「面踵をつけ」（→「両踵をつけ」）。「糎」はセンチメートル（cm）を表す漢字表記。",
+        "ja": "原書p.76の誤植：「正面は向かって」（→「正面に向かって」）、「面踵をつけ」（→「両踵をつけ」）。「糎」はセンチメートル（cm）を表す漢字表記。",
         "zh": "原書第76頁排印誤植包含：「正面は向かって」（應為「正面に向かって」）、「面踵をつけ」（應為「両踵をつけ」，雙腳腳跟併攏）。「糎」為公分（cm）之漢字。",
-        "en": "Typesetting errors preserved verbatim in scan #72: '正面は向かって' (for '正面に向かって', toward the front) and '面踵をつけ' (for '両踵をつけ', place both heels together). '糎' is the traditional kanji for centimeter."
+        "en": "Typesetting errors preserved verbatim on p. 76: '正面は向かって' (for '正面に向かって', toward the front) and '面踵をつけ' (for '両踵をつけ', place both heels together). '糎' is the traditional kanji for centimeter."
       },
       "glossaryTerms": [
         {
@@ -448,7 +458,10 @@
     {
       "id": "sanchin",
       "bookPages": "pp. 78–79",
-      "sourceScans": ["#73", "#74"],
+      "sourceScans": [
+        "#73",
+        "#74"
+      ],
       "sourceBook": {
         "ja": "『沖縄伝剛柔流空手道』（1978年）",
         "zh": "《沖繩傳剛柔流空手道》（1978年）",
@@ -542,7 +555,7 @@
           "In a proper Sanchin stance, one must first lengthen the spine upright and focus strength in the lower tanden (seika tanden). Though often described as three centimeters or one sun five bu below the navel, the tanden is in truth not a spot to be rigidly measured from outside.",
           "It is simply the place where tension gathers when you laugh or swallow saliva.",
           "All martial arts are summed up in the terse maxim: first the eyes, second the feet, third courage, fourth power. Yet underlying all four, posture is most vital.",
-          "Proper posture means closing the mouth and drawing in the chin, setting the jaw firmly upright, straightening the front of the neck, and aligning the back squarely.",
+          "Proper posture means closing the mouth and drawing in the chin, setting the jaw firmly upright, straightening the neck muscles, and aligning the back squarely.",
           "Even seated Zen teaches: 'Align the ears with the shoulders; align the nose with the navel.'",
           "Under the discipline of 'regulating the body and regulating the breath' (choshin, chosoku), standards for posture are strict.",
           "Holding this alignment engages the sternocleidomastoid muscles along both sides of the neck, causing the spine to lengthen properly. Once the spine lengthens, power naturally fills the lower tanden.",
@@ -564,9 +577,9 @@
         ]
       },
       "note": {
-        "ja": "原書p.78–79（#73–74）の誤植：「弾には」（→「禅には」）、「複式深呼吸」（→「腹式深呼吸」※直前の段落では正しく「腹式深呼吸」と表記）、「何歩進退い」（→「何歩進退し」）、およびp.79指導要領の2つ目の「第一……」（→「第二……」＝三戦第二）。またp.78第10段落「唾を飲み込みとき力を入る箇所」は原書表記通り。",
-        "zh": "原書第78–79頁排印誤植包含：「弾には」（應為「禅には」，禪）、「複式深呼吸」（應為「腹式深呼吸」，前一段印刷正確）、「何歩進退い」（應為「何歩進退し」），以及第79頁指導要領第二行誤重複印作「第一……」（實為「三戰第二」）。日文欄忠實保留原書字面並加註說明。",
-        "en": "Typesetting errors preserved verbatim in scans #73–74: '弾には' (for '禅には', Zen), '複式深呼吸' (for '腹式深呼吸', abdominal deep breathing — spelled correctly in the preceding paragraph), '何歩進退い' (for '何歩進退し'), and the second '第一……' in the Teaching Outline on p. 79 (clearly intended as '第二', Sanchin Dai Ni). Also preserved verbatim is p. 78 '飲み込みとき力を入る箇所'."
+        "ja": "原書p.78–79の誤植：「弾には」（→「禅には」）、「複式深呼吸」（→「腹式深呼吸」※直前の段落では正しく「腹式深呼吸」と表記）、「何歩進退い」（→「何歩進退し」）、およびp.79指導要領の2つ目の「第一……」（→「第二……」＝三戦第二）。またp.78第10段落「唾を飲み込みとき力を入る箇所」は原書表記通り。 さらに「顎筋」（→「頸筋／頚筋」か）および「顎の両側による」（→「にある」か）も原書表記通り。",
+        "zh": "原書第78–79頁排印誤植包含：「弾には」（應為「禅には」，禪）、「複式深呼吸」（應為「腹式深呼吸」，前一段印刷正確）、「何歩進退い」（應為「何歩進退し」），以及第79頁指導要領第二行誤重複印作「第一……」（實為「三戰第二」）。日文欄忠實保留原書字面並加註說明。 另第78頁「唾を飲み込みとき力を入る箇所」、「顎筋」（推測為「頸筋／頚筋」）及「顎の両側による」（推測為「にある」）亦依原書字面保留。",
+        "en": "Typesetting errors preserved verbatim on pp. 78–79: '弾には' (for '禅には', Zen), '複式深呼吸' (for '腹式深呼吸', abdominal deep breathing — spelled correctly in the preceding paragraph), '何歩進退い' (for '何歩進退し'), and the second '第一……' in the Teaching Outline on p. 79 (clearly intended as '第二', Sanchin Dai Ni). Also preserved verbatim is p. 78 '飲み込みとき力を入る箇所'. Also printed verbatim are '顎筋' (likely for '頸筋', neck muscles) and '顎の両側による' (likely for 'にある')."
       },
       "glossaryTerms": [
         {

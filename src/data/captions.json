@@ -4,10 +4,22 @@
     "category": "heritage",
     "year": 2001,
     "era": "undated",
-    "dateDisplay": { "ja": "2001年7月29日刊", "zh": "2001年7月29日出版", "en": "Published July 29, 2001" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
+    "dateDisplay": {
+      "ja": "2001年7月29日刊",
+      "zh": "2001年7月29日出版",
+      "en": "Published July 29, 2001"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
     "people": [],
-    "title": { "ja": "表紙『剛柔呑吐』", "zh": "布面精裝封面《剛柔呑吐》", "en": "Clothbound Cover: Goju Donto" },
+    "title": {
+      "ja": "表紙『剛柔呑吐』",
+      "zh": "布面精裝封面《剛柔呑吐》",
+      "en": "Clothbound Cover: Goju Donto"
+    },
     "caption": {
       "ja": "『宮里栄一先生三回忌追善記念誌』の紺色布張り表紙。箔押しで「剛柔呑吐」の四文字が刻まれている。",
       "zh": "《宮里榮一先生三回忌追善紀念誌》深藍色布面精裝封面，燙印「剛柔呑吐」四字。",
@@ -21,10 +33,22 @@
     "category": "heritage",
     "year": 2001,
     "era": "undated",
-    "dateDisplay": { "ja": "2001年7月29日刊", "zh": "2001年7月29日出版", "en": "Published July 29, 2001" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
+    "dateDisplay": {
+      "ja": "2001年7月29日刊",
+      "zh": "2001年7月29日出版",
+      "en": "Published July 29, 2001"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
     "people": [],
-    "title": { "ja": "背表紙（本体・函）", "zh": "書脊（精裝本與外函）", "en": "Volume Spines (Book & Slipcase)" },
+    "title": {
+      "ja": "背表紙（本体・函）",
+      "zh": "書脊（精裝本與外函）",
+      "en": "Volume Spines (Book & Slipcase)"
+    },
     "caption": {
       "ja": "『宮里栄一先生三回忌追善記念誌』および発行元「沖縄剛柔流空手道協会」を印した本体と外函の背表紙。",
       "zh": "印有《宮里榮一先生三回忌追善紀念誌》書名與發行單位「沖繩剛柔流空手道協會」之精裝書脊與函套。",
@@ -38,10 +62,24 @@
     "category": "heritage",
     "year": 1972,
     "era": "1970s",
-    "dateDisplay": { "ja": "1972年（50歳）", "zh": "1972年（50歲）", "en": "1972 (age 50)" },
-    "location": { "ja": "沖縄県那覇市安里・順道館前", "zh": "沖繩縣那霸市安里・順道館門前", "en": "Outside the Jundokan, Asato, Naha, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "順道館看板前の宮里栄一先生", "zh": "順道館木匾前的宮里榮一先生", "en": "Master Eiichi Miyazato beside the Jundokan Sign" },
+    "dateDisplay": {
+      "ja": "1972年（50歳）",
+      "zh": "1972年（50歲）",
+      "en": "1972 (age 50)"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里・順道館前",
+      "zh": "沖繩縣那霸市安里・順道館門前",
+      "en": "Outside the Jundokan, Asato, Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "順道館看板前の宮里栄一先生",
+      "zh": "順道館木匾前的宮里榮一先生",
+      "en": "Master Eiichi Miyazato beside the Jundokan Sign"
+    },
     "caption": {
       "ja": "「剛柔流 順道館」「剛柔流空手道協會本部」の木製看板の傍らに立つ宮里栄一先生（1972年、50歳）。",
       "zh": "五十歲的宮里榮一先生佇立於「剛柔流 順道館」與「剛柔流空手道協會本部」木製招牌旁（1972年攝）。",
@@ -55,10 +93,22 @@
     "category": "dojo",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳（2001年誌収録）", "zh": "拍攝年份不詳（收錄於2001年紀念誌）", "en": "Date unrecorded (published 2001)" },
-    "location": { "ja": "沖縄県那覇市安里・順道館", "zh": "沖繩縣那霸市安里・順道館", "en": "Jundokan Honbu Dojo, Asato, Naha, Okinawa" },
+    "dateDisplay": {
+      "ja": "撮影年不詳（2001年誌収録）",
+      "zh": "拍攝年份不詳（收錄於2001年紀念誌）",
+      "en": "Date unrecorded (published 2001)"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里・順道館",
+      "zh": "沖繩縣那霸市安里・順道館",
+      "en": "Jundokan Honbu Dojo, Asato, Naha, Okinawa"
+    },
     "people": [],
-    "title": { "ja": "順道館・館内・正面", "zh": "順道館・館內正面", "en": "Jundokan Interior — Front Wall (Shomen)" },
+    "title": {
+      "ja": "順道館・館内・正面",
+      "zh": "順道館・館內正面",
+      "en": "Jundokan Interior — Front Wall (Shomen)"
+    },
     "caption": {
       "ja": "神棚を中心に、宮城長順先生の胸像、歴代先賢の遺影、「究道無限」「心身自在」の扁額、対聯が並ぶ順道館の正面。",
       "zh": "順道館正面壁面：中央為神龕，左側陳列宮城長順先生胸像，兩側懸掛先賢遺照、楹聯，以及「究道無限」、「心身自在」兩幅匾額。",
@@ -72,10 +122,22 @@
     "category": "dojo",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳（2001年誌収録）", "zh": "拍攝年份不詳（收錄於2001年紀念誌）", "en": "Date unrecorded (published 2001)" },
-    "location": { "ja": "沖縄県那覇市安里・順道館", "zh": "沖繩縣那霸市安里・順道館", "en": "Jundokan Honbu Dojo, Asato, Naha, Okinawa" },
+    "dateDisplay": {
+      "ja": "撮影年不詳（2001年誌収録）",
+      "zh": "拍攝年份不詳（收錄於2001年紀念誌）",
+      "en": "Date unrecorded (published 2001)"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里・順道館",
+      "zh": "沖繩縣那霸市安里・順道館",
+      "en": "Jundokan Honbu Dojo, Asato, Naha, Okinawa"
+    },
     "people": [],
-    "title": { "ja": "順道館・館内・全景", "zh": "順道館・館內全景", "en": "Jundokan Interior — Full View" },
+    "title": {
+      "ja": "順道館・館内・全景",
+      "zh": "順道館・館內全景",
+      "en": "Jundokan Interior — Full View"
+    },
     "caption": {
       "ja": "高く光が差し込む木張り床の順道館道場全景。右側には道場訓と伝統鍛錬具（チーシー等）が並ぶ。",
       "zh": "寬敞明亮的順道館木地板道場全景，右側牆面懸掛道場訓，地面整齊排列石鎖（チーシー）等傳統鍛鍊器具。",
@@ -89,10 +151,22 @@
     "category": "dojo",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳（2001年誌収録）", "zh": "拍攝年份不詳（收錄於2001年紀念誌）", "en": "Date unrecorded (published 2001)" },
-    "location": { "ja": "沖縄県那覇市安里2-6-13", "zh": "沖繩縣那霸市安里 2-6-13", "en": "2-6-13 Asato, Naha, Okinawa" },
+    "dateDisplay": {
+      "ja": "撮影年不詳（2001年誌収録）",
+      "zh": "拍攝年份不詳（收錄於2001年紀念誌）",
+      "en": "Date unrecorded (published 2001)"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里2-6-13",
+      "zh": "沖繩縣那霸市安里 2-6-13",
+      "en": "2-6-13 Asato, Naha, Okinawa"
+    },
     "people": [],
-    "title": { "ja": "順道館・外・全景", "zh": "順道館・外觀全景", "en": "Jundokan Exterior — Full View" },
+    "title": {
+      "ja": "順道館・外・全景",
+      "zh": "順道館・外觀全景",
+      "en": "Jundokan Exterior — Full View"
+    },
     "caption": {
       "ja": "沖縄県那覇市安里2-6-13に建つ順道館本部の外観。玄関脇に木製看板とシーサーが据えられている。",
       "zh": "位於沖繩縣那霸市安里 2-6-13 的順道館本部建築外觀，大門旁懸掛木製招牌並鎮有沖繩風獅爺。",
@@ -106,10 +180,22 @@
     "category": "heritage",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳", "zh": "拍攝年份不詳", "en": "Date unrecorded" },
-    "location": { "ja": "沖縄剛柔流空手道協会関連", "zh": "沖繩剛柔流空手道協會典藏", "en": "Okinawa Goju-ryu Karatedo Kyokai collection" },
+    "dateDisplay": {
+      "ja": "撮影年不詳",
+      "zh": "拍攝年份不詳",
+      "en": "Date unrecorded"
+    },
+    "location": {
+      "ja": "沖縄剛柔流空手道協会関連",
+      "zh": "沖繩剛柔流空手道協會典藏",
+      "en": "Okinawa Goju-ryu Karatedo Kyokai collection"
+    },
     "people": [],
-    "title": { "ja": "武神像", "zh": "武神像", "en": "Statue of the Martial Deity (Bushin-zo)" },
+    "title": {
+      "ja": "武神像",
+      "zh": "武神像",
+      "en": "Statue of the Martial Deity (Bushin-zo)"
+    },
     "caption": {
       "ja": "片脚を高く上げ、陰陽の調和を宿す構えをとる武神像。第2章「歴史・系譜」冒頭に掲げられている。",
       "zh": "單腿高舉、展現陰陽動靜調和姿態的武神像，收錄於第二章〈歷史與系譜〉扉頁。",
@@ -123,10 +209,22 @@
     "category": "dojo",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳（2001年誌収録）", "zh": "拍攝年份不詳（收錄於2001年紀念誌）", "en": "Date unrecorded (published 2001)" },
-    "location": { "ja": "沖縄県那覇市安里・順道館玄関", "zh": "沖繩縣那霸市安里・順道館大門", "en": "Entrance of the Jundokan, Asato, Naha" },
+    "dateDisplay": {
+      "ja": "撮影年不詳（2001年誌収録）",
+      "zh": "拍攝年份不詳（收錄於2001年紀念誌）",
+      "en": "Date unrecorded (published 2001)"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里・順道館玄関",
+      "zh": "沖繩縣那霸市安里・順道館大門",
+      "en": "Entrance of the Jundokan, Asato, Naha"
+    },
     "people": [],
-    "title": { "ja": "沖縄剛柔流空手道協会・順道館 看板", "zh": "沖繩剛柔流空手道協會・順道館招牌", "en": "Current Jundokan & OGKK Signboards" },
+    "title": {
+      "ja": "沖縄剛柔流空手道協会・順道館 看板",
+      "zh": "沖繩剛柔流空手道協會・順道館招牌",
+      "en": "Current Jundokan & OGKK Signboards"
+    },
     "caption": {
       "ja": "順道館玄関に掲げられた「剛柔流 順道館」「剛柔流空手道協會本部」の二枚の看板。",
       "zh": "懸掛於順道館大門牆面的兩幅木製招牌：「剛柔流 順道館」與「剛柔流空手道協會本部」。",
@@ -140,10 +238,22 @@
     "category": "dojo",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "旧看板（製作年不詳）", "zh": "舊招牌（製作年份不詳）", "en": "Former signboard (date unrecorded)" },
-    "location": { "ja": "順道館（旧看板）", "zh": "順道館（舊招牌）", "en": "Jundokan (former signboard)" },
+    "dateDisplay": {
+      "ja": "旧看板（製作年不詳）",
+      "zh": "舊招牌（製作年份不詳）",
+      "en": "Former signboard (date unrecorded)"
+    },
+    "location": {
+      "ja": "順道館（旧看板）",
+      "zh": "順道館（舊招牌）",
+      "en": "Jundokan (former signboard)"
+    },
     "people": [],
-    "title": { "ja": "沖縄剛柔流空手道協会 旧看板", "zh": "沖繩剛柔流空手道協會舊招牌", "en": "Former OGKK Headquarters Signboard" },
+    "title": {
+      "ja": "沖縄剛柔流空手道協会 旧看板",
+      "zh": "沖繩剛柔流空手道協會舊招牌",
+      "en": "Former OGKK Headquarters Signboard"
+    },
     "caption": {
       "ja": "「剛柔流空手道協会本部」と力強く墨書された旧木製看板。",
       "zh": "以雄渾墨跡書寫「剛柔流空手道協會本部」之早期木製招牌。",
@@ -157,10 +267,24 @@
     "category": "calligraphy",
     "year": 1993,
     "era": "1990s",
-    "dateDisplay": { "ja": "1993年5月5日", "zh": "1993年5月5日", "en": "May 5, 1993" },
-    "location": { "ja": "順道館", "zh": "順道館", "en": "Jundokan" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "直筆色紙「法剛柔呑吐」", "zh": "宮里榮一先生親筆〈法剛柔呑吐〉", "en": "Calligraphy: Ho Goju Donto" },
+    "dateDisplay": {
+      "ja": "1993年5月5日",
+      "zh": "1993年5月5日",
+      "en": "May 5, 1993"
+    },
+    "location": {
+      "ja": "順道館",
+      "zh": "順道館",
+      "en": "Jundokan"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "直筆色紙「法剛柔呑吐」",
+      "zh": "宮里榮一先生親筆〈法剛柔呑吐〉",
+      "en": "Calligraphy: Ho Goju Donto"
+    },
     "caption": {
       "ja": "宮里栄一先生直筆の色紙。『拳之大要八句』より引かれ剛柔流の名の由来となった「法剛柔呑吐」。款記「一九九三年五月五日　順道館々長　宮里栄一」と朱印。",
       "zh": "宮里榮一先生親筆墨寶。引自《拳之大要八句》、亦為「剛柔流」派名由來之〈法剛柔呑吐〉，落款「一九九三年五月五日　順道館々長　宮里榮一」並鈐朱印。",
@@ -174,10 +298,24 @@
     "category": "calligraphy",
     "year": 1993,
     "era": "1990s",
-    "dateDisplay": { "ja": "1993年5月5日", "zh": "1993年5月5日", "en": "May 5, 1993" },
-    "location": { "ja": "順道館", "zh": "順道館", "en": "Jundokan" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "直筆色紙「謙虚」", "zh": "宮里榮一先生親筆〈謙虛〉", "en": "Calligraphy: Kenkyo (Humility)" },
+    "dateDisplay": {
+      "ja": "1993年5月5日",
+      "zh": "1993年5月5日",
+      "en": "May 5, 1993"
+    },
+    "location": {
+      "ja": "順道館",
+      "zh": "順道館",
+      "en": "Jundokan"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "直筆色紙「謙虚」",
+      "zh": "宮里榮一先生親筆〈謙虛〉",
+      "en": "Calligraphy: Kenkyo (Humility)"
+    },
     "caption": {
       "ja": "道場訓第一条にも掲げられた「謙虚」の二文字。款記「一九九三年五月五日　順道館々長　宮里栄一」。",
       "zh": "道場訓首條所揭示之「謙虛」二字，落款「一九九三年五月五日　順道館々長　宮里榮一」並鈐朱印。",
@@ -191,10 +329,24 @@
     "category": "calligraphy",
     "year": 1993,
     "era": "1990s",
-    "dateDisplay": { "ja": "1993年5月5日", "zh": "1993年5月5日", "en": "May 5, 1993" },
-    "location": { "ja": "順道館", "zh": "順道館", "en": "Jundokan" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "直筆色紙「究道無限」", "zh": "宮里榮一先生親筆〈究道無限〉", "en": "Calligraphy: Kyudo Mugen" },
+    "dateDisplay": {
+      "ja": "1993年5月5日",
+      "zh": "1993年5月5日",
+      "en": "May 5, 1993"
+    },
+    "location": {
+      "ja": "順道館",
+      "zh": "順道館",
+      "en": "Jundokan"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "直筆色紙「究道無限」",
+      "zh": "宮里榮一先生親筆〈究道無限〉",
+      "en": "Calligraphy: Kyudo Mugen"
+    },
     "caption": {
       "ja": "「道を究むるに限りなし」の精神を表した宮里栄一先生直筆の色紙。款記「一九九三年五月五日　順道館々長　宮里栄一」。",
       "zh": "展現「求道永無止境」精神之宮里榮一先生親筆色紙，落款「一九九三年五月五日　順道館々長　宮里榮一」並鈐朱印。",
@@ -208,10 +360,24 @@
     "category": "calligraphy",
     "year": 1957,
     "era": "1950s",
-    "dateDisplay": { "ja": "1957年晩春（丁酉）", "zh": "1957年晚春（丁酉）", "en": "Late spring 1957 (Hinoto-tori)" },
-    "location": { "ja": "順道館", "zh": "順道館", "en": "Jundokan" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "扁額「心身自在」", "zh": "匾額〈心身自在〉", "en": "Dojo Plaque: Shinshin Jizai" },
+    "dateDisplay": {
+      "ja": "1957年晩春（丁酉）",
+      "zh": "1957年晚春（丁酉）",
+      "en": "Late spring 1957 (Hinoto-tori)"
+    },
+    "location": {
+      "ja": "順道館",
+      "zh": "順道館",
+      "en": "Jundokan"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "扁額「心身自在」",
+      "zh": "匾額〈心身自在〉",
+      "en": "Dojo Plaque: Shinshin Jizai"
+    },
     "caption": {
       "ja": "1957年（丁酉）の順道館開館祝いに贈られ、旧道場・新道場ともに正面に掲げられた扁額「心身自在」。左側に「丁酉晩春為祝 宮里栄一君之 空手道場落成…」の献辞が見える。",
       "zh": "為祝賀1957年（丁酉年）順道館落成而致贈之〈心身自在〉匾額，歷經舊道場與新道場皆高懸於正面。左側落款隱約可見「丁酉晩春為祝 宮里栄一君之 空手道場落成」題辭。",
@@ -230,10 +396,22 @@
     "category": "calligraphy",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "揮毫年不詳", "zh": "題寫年份不詳", "en": "Date unrecorded" },
-    "location": { "ja": "順道館", "zh": "順道館", "en": "Jundokan" },
+    "dateDisplay": {
+      "ja": "揮毫年不詳",
+      "zh": "題寫年份不詳",
+      "en": "Date unrecorded"
+    },
+    "location": {
+      "ja": "順道館",
+      "zh": "順道館",
+      "en": "Jundokan"
+    },
     "people": [],
-    "title": { "ja": "扁額「究道無限」", "zh": "匾額〈究道無限〉", "en": "Dojo Plaque: Kyudo Mugen" },
+    "title": {
+      "ja": "扁額「究道無限」",
+      "zh": "匾額〈究道無限〉",
+      "en": "Dojo Plaque: Kyudo Mugen"
+    },
     "caption": {
       "ja": "順道館正面に掲げられた扁額「究道無限」。左側に「為宮里道場」の献辞と筆者の落款印がある。",
       "zh": "高懸於順道館正面之〈究道無限〉匾額，左側題有「為宮里道場」及書家落款。",
@@ -252,10 +430,22 @@
     "category": "calligraphy",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "順道館道場訓", "zh": "順道館道場訓", "en": "Jundokan Dojo Kun" },
-    "location": { "ja": "順道館", "zh": "順道館", "en": "Jundokan" },
+    "dateDisplay": {
+      "ja": "順道館道場訓",
+      "zh": "順道館道場訓",
+      "en": "Jundokan Dojo Kun"
+    },
+    "location": {
+      "ja": "順道館",
+      "zh": "順道館",
+      "en": "Jundokan"
+    },
     "people": [],
-    "title": { "ja": "道場訓（書額）", "zh": "道場訓（書額）", "en": "Calligraphy Plaque: Dojo Kun" },
+    "title": {
+      "ja": "道場訓（書額）",
+      "zh": "道場訓（書額）",
+      "en": "Calligraphy Plaque: Dojo Kun"
+    },
     "caption": {
       "ja": "順道館に掲げられた八箇条の道場訓。謙虚・適度な修行・工夫研究・沈着平静・摂生・質素・不慢心・永続を説く。",
       "zh": "懸掛於順道館內之八條道場訓毛筆書額，揭示謙虛、適度修行、認真鑽研、沉著平靜、攝生、質樸、不慢心與永不懈怠之道。",
@@ -269,10 +459,22 @@
     "category": "calligraphy",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "剛柔流伝統形一覧", "zh": "剛柔流傳統型一覧", "en": "Traditional Goju-ryu Kata List" },
-    "location": { "ja": "順道館", "zh": "順道館", "en": "Jundokan" },
+    "dateDisplay": {
+      "ja": "剛柔流伝統形一覧",
+      "zh": "剛柔流傳統型一覽",
+      "en": "Traditional Goju-ryu Kata List"
+    },
+    "location": {
+      "ja": "順道館",
+      "zh": "順道館",
+      "en": "Jundokan"
+    },
     "people": [],
-    "title": { "ja": "形の名称（書額）", "zh": "型之名稱（書額）", "en": "Calligraphy Plaque: Names of the Kata" },
+    "title": {
+      "ja": "形の名称（書額）",
+      "zh": "型之名稱（書額）",
+      "en": "Calligraphy Plaque: Names of the Kata"
+    },
     "caption": {
       "ja": "基本（三戰）、開手形（撃砕一・二、砕破、制引戦、四向戦、三十六手、十八手、久留頓破、十三手、壱百零八手）、閉手形（転掌）を記した書額。",
       "zh": "載列基本（三戰）、開手形（擊碎一・二、碎破、制引戰、四向戰、三十六手、十八手、久留頓破、十三手、壹百零八手）與閉手形（轉掌）之毛筆書額。",
@@ -286,10 +488,25 @@
     "category": "heritage",
     "year": 1949,
     "era": "1940s",
-    "dateDisplay": { "ja": "1949年", "zh": "1949年", "en": "1949" },
-    "location": { "ja": "沖縄（宮城長順先生道場）", "zh": "沖繩（宮城長順先生道場）", "en": "Okinawa (Chojun Miyagi's dojo)" },
-    "people": ["宮里栄一", "宮城長順"],
-    "title": { "ja": "宮城長順先生との組手", "zh": "與宮城長順先生對練組手", "en": "Kumite Practice with Master Chojun Miyagi" },
+    "dateDisplay": {
+      "ja": "1949年",
+      "zh": "1949年",
+      "en": "1949"
+    },
+    "location": {
+      "ja": "沖縄（宮城長順先生道場）",
+      "zh": "沖繩（宮城長順先生道場）",
+      "en": "Okinawa (Chojun Miyagi's dojo)"
+    },
+    "people": [
+      "宮里栄一",
+      "宮城長順"
+    ],
+    "title": {
+      "ja": "宮城長順先生との組手",
+      "zh": "與宮城長順先生對練組手",
+      "en": "Kumite Practice with Master Chojun Miyagi"
+    },
     "caption": {
       "ja": "剛柔流開祖・宮城長順先生（右）と若き宮里栄一先生（左、当時27歳頃）による歴史的な組手稽古の一瞬。師弟の緊迫感と信頼が刻まれた象徴的一枚。",
       "zh": "剛柔流開祖宮城長順先生（右）與青年時期的宮里榮一先生（左，約27歲）進行對練組手的珍貴瞬間，為見證師徒傳承的象徵性歷史影像。",
@@ -303,10 +520,25 @@
     "category": "heritage",
     "year": 1955,
     "era": "1950s",
-    "dateDisplay": { "ja": "1955年12月8日", "zh": "1955年12月8日", "en": "December 8, 1955" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["伊波康進", "宮里栄一"],
-    "title": { "ja": "故宮城長順先生追善剛柔流空手道大会", "zh": "故宮城長順先生追善剛柔流空手道大會大合照", "en": "Memorial Tournament Group Photo for Chojun Miyagi" },
+    "dateDisplay": {
+      "ja": "1955年12月8日",
+      "zh": "1955年12月8日",
+      "en": "December 8, 1955"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "伊波康進",
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "故宮城長順先生追善剛柔流空手道大会",
+      "zh": "故宮城長順先生追善剛柔流空手道大會大合照",
+      "en": "Memorial Tournament Group Photo for Chojun Miyagi"
+    },
     "caption": {
       "ja": "宮城長順先生逝去の約2年後に開かれた追善大会の記念集合写真。写真上部に「故宮城長順先生追善 剛柔流空手道大会 一九五五・十二・八」の銘。5列目（後列）右側から伊波康進先生、宮里栄一先生。",
       "zh": "宮城長順先生辭世約兩年後舉行之追善空手道大會全體合照，上方手書「故宮城長順先生追善 剛柔流空手道大会 一九五五・十二・八」。依原書說明，第五列（後排）自右起為伊波康進先生與宮里榮一先生。",
@@ -325,10 +557,24 @@
     "category": "training",
     "year": 1978,
     "era": "1970s",
-    "dateDisplay": { "ja": "1978年", "zh": "1978年", "en": "1978" },
-    "location": { "ja": "沖縄（順道館）", "zh": "沖繩（順道館）", "en": "Okinawa (Jundokan)" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "制引戦を演武", "zh": "演武〈制引戰〉", "en": "Performing Kata Seyunchin" },
+    "dateDisplay": {
+      "ja": "1978年",
+      "zh": "1978年",
+      "en": "1978"
+    },
+    "location": {
+      "ja": "沖縄（順道館）",
+      "zh": "沖繩（順道館）",
+      "en": "Okinawa (Jundokan)"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "制引戦を演武",
+      "zh": "演武〈制引戰〉",
+      "en": "Performing Kata Seyunchin"
+    },
     "caption": {
       "ja": "四股立を低く落とし、堂々とした構えで剛柔流の代表形「制引戦」を演武する宮里栄一先生（1978年）。",
       "zh": "宮里榮一先生以穩健低沉的四股立架勢演武剛柔流代表型〈制引戰〉（1978年）。",
@@ -342,10 +588,24 @@
     "category": "training",
     "year": 1983,
     "era": "1980s",
-    "dateDisplay": { "ja": "1983年8月", "zh": "1983年8月", "en": "August 1983" },
-    "location": { "ja": "奥武山体育館（沖縄県那覇市）", "zh": "奧武山體育館（沖繩縣那霸市）", "en": "Ounoyama Gymnasium, Naha, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "十三手を模範演武（奥武山体育館）", "zh": "全國空手道選手權大會示範演武〈十三手〉", "en": "Demonstration of Seisan at Ounoyama Gymnasium" },
+    "dateDisplay": {
+      "ja": "1983年8月",
+      "zh": "1983年8月",
+      "en": "August 1983"
+    },
+    "location": {
+      "ja": "奥武山体育館（沖縄県那覇市）",
+      "zh": "奧武山體育館（沖繩縣那霸市）",
+      "en": "Ounoyama Gymnasium, Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "十三手を模範演武（奥武山体育館）",
+      "zh": "全國空手道選手權大會示範演武〈十三手〉",
+      "en": "Demonstration of Seisan at Ounoyama Gymnasium"
+    },
     "caption": {
       "ja": "全日本空手道連盟剛柔会・全国空手道選手権大会において、十三手（セーサン）を模範演武する宮里栄一先生。",
       "zh": "於全日本空手道聯盟剛柔會全國空手道選手權大會（奧武山體育館）中示範演武〈十三手〉。",
@@ -359,13 +619,27 @@
     "category": "training",
     "year": 1954,
     "era": "1950s",
-    "dateDisplay": { "ja": "1954年", "zh": "1954年", "en": "1954" },
-    "location": { "ja": "沖縄", "zh": "沖繩", "en": "Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "砕破を稽古", "zh": "練習〈碎破〉", "en": "Training Kata Saifa" },
+    "dateDisplay": {
+      "ja": "1954年",
+      "zh": "1954年",
+      "en": "1954"
+    },
+    "location": {
+      "ja": "沖縄",
+      "zh": "沖繩",
+      "en": "Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "砕破を稽古",
+      "zh": "練習〈碎破〉",
+      "en": "Training Kata Saifa"
+    },
     "caption": {
       "ja": "上半身裸に白い稽古ズボンという往年の沖縄スタイルで、力強い蹴りと開手の動きを伴う「砕破」を稽古する宮里栄一先生（1954年）。",
-      "zh": "宮里榮一先生以戰前沖繩傳統赤膊短袴／白褲風格，專注演練剛柔流〈碎破〉（1954年）。",
+      "zh": "宮里榮一先生以昔日沖繩傳統赤膊配白褲之風格，專注演練剛柔流〈碎破〉（1954年）。",
       "en": "In traditional bare-chested Okinawan training fashion, Master Eiichi Miyazato practices kata Saifa in 1954."
     },
     "bookPage": "p. 32 (scan #32, top left)",
@@ -376,10 +650,24 @@
     "category": "training",
     "year": 1960,
     "era": "1960s",
-    "dateDisplay": { "ja": "1960年（原書表記：39歳）", "zh": "1960年（原書標記：39歲）", "en": "1960 (book notes age 39)" },
-    "location": { "ja": "琉球警察学校武道場", "zh": "琉球警察學校武道場", "en": "Ryukyu Police Academy Budo Hall" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "琉球警察学校武道場にて転掌を稽古", "zh": "於琉球警察學校武道場練習〈轉掌〉", "en": "Practicing Tensho at the Ryukyu Police Academy" },
+    "dateDisplay": {
+      "ja": "1960年（原書表記：39歳）",
+      "zh": "1960年（原書標記：39歲）",
+      "en": "1960 (book notes age 39)"
+    },
+    "location": {
+      "ja": "琉球警察学校武道場",
+      "zh": "琉球警察學校武道場",
+      "en": "Ryukyu Police Academy Budo Hall"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "琉球警察学校武道場にて転掌を稽古",
+      "zh": "於琉球警察學校武道場練習〈轉掌〉",
+      "en": "Practicing Tensho at the Ryukyu Police Academy"
+    },
     "caption": {
       "ja": "琉球警察学校の武道場において「転掌」を稽古する宮里栄一先生（1960年）。原書キャプションには数え年に基づくとみられる「39歳」と記されている。",
       "zh": "宮里榮一先生於琉球警察學校武道場鍛鍊閉手呼吸型〈轉掌〉（1960年攝；原書所載「39歲」疑為虛歲計算）。",
@@ -393,10 +681,24 @@
     "category": "training",
     "year": 1960,
     "era": "1960s",
-    "dateDisplay": { "ja": "1960年", "zh": "1960年", "en": "1960" },
-    "location": { "ja": "沖縄（道場庭）", "zh": "沖繩（道場庭園）", "en": "Okinawa (dojo garden)" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "金剛圏で鍛える", "zh": "以金剛圈鍛鍊體魄", "en": "Conditioning with the Kongoken" },
+    "dateDisplay": {
+      "ja": "1960年",
+      "zh": "1960年",
+      "en": "1960"
+    },
+    "location": {
+      "ja": "沖縄（道場庭）",
+      "zh": "沖繩（道場庭園）",
+      "en": "Okinawa (dojo garden)"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "金剛圏で鍛える",
+      "zh": "以金剛圈鍛鍊體魄",
+      "en": "Conditioning with the Kongoken"
+    },
     "caption": {
       "ja": "剛柔流伝統の重い鉄製鍛錬具「金剛圏」を構え、筋骨を鍛え上げる宮里栄一先生。背後には石の鍛錬具（チーシー）が並ぶ。",
       "zh": "宮里榮一先生手舉剛柔流傳統鐵環鍛鍊器「金剛圈」進行體能修練，後方可見排列整齊的石鎖（チーシー）。",
@@ -410,10 +712,24 @@
     "category": "training",
     "year": 1960,
     "era": "1960s",
-    "dateDisplay": { "ja": "1960年", "zh": "1960年", "en": "1960" },
-    "location": { "ja": "沖縄（武道場）", "zh": "沖繩（武道場）", "en": "Okinawa (budo hall)" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "柔道の稽古", "zh": "柔道練習", "en": "Judo Training" },
+    "dateDisplay": {
+      "ja": "1960年",
+      "zh": "1960年",
+      "en": "1960"
+    },
+    "location": {
+      "ja": "沖縄（武道場）",
+      "zh": "沖繩（武道場）",
+      "en": "Okinawa (budo hall)"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "柔道の稽古",
+      "zh": "柔道練習",
+      "en": "Judo Training"
+    },
     "caption": {
       "ja": "空手道のみならず講道館柔道の達人でもあった宮里栄一先生の豪快な投げ技。黒帯には「宮里」の刺繍が見える。",
       "zh": "宮里榮一先生不僅精通空手道，亦為講道館柔道高手；此幀捕捉其俐落豪邁的投技瞬間。",
@@ -427,10 +743,24 @@
     "category": "training",
     "year": 1950,
     "era": "1950s",
-    "dateDisplay": { "ja": "1950年", "zh": "1950年", "en": "1950" },
-    "location": { "ja": "沖縄（那覇地区対抗戦）", "zh": "沖繩（地區對抗柔道大會）", "en": "Okinawa (district judo tournament)" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "地区対抗柔道大会", "zh": "地區對抗柔道大會", "en": "Inter-District Judo Tournament" },
+    "dateDisplay": {
+      "ja": "1950年",
+      "zh": "1950年",
+      "en": "1950"
+    },
+    "location": {
+      "ja": "沖縄（那覇地区対抗戦）",
+      "zh": "沖繩（地區對抗柔道大會）",
+      "en": "Okinawa (district judo tournament)"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "地区対抗柔道大会",
+      "zh": "地區對抗柔道大會",
+      "en": "Inter-District Judo Tournament"
+    },
     "caption": {
       "ja": "1950年の地区対抗柔道大会で寝技・抑え込みを制する若き宮里栄一先生。背後の対戦表に「那覇」「宮里」の文字が見える。",
       "zh": "1950年地區對抗柔道大會中施展寢技壓制的青年宮里榮一先生，後方賽程表可見「那霸」隊及「宮里」之名。",
@@ -444,10 +774,25 @@
     "category": "family-work",
     "year": 1966,
     "era": "1960s",
-    "dateDisplay": { "ja": "1966年", "zh": "1966年", "en": "1966" },
-    "location": { "ja": "沖縄県那覇市安里・順道館（旧道場）庭", "zh": "沖繩縣那霸市安里・順道館（舊道場）庭園", "en": "Garden of the old Jundokan dojo, Asato, Naha" },
-    "people": ["宮里栄一", "宮里キク子"],
-    "title": { "ja": "家族と順道館（旧道場）庭にて", "zh": "與家人合影於順道館（舊道場）庭園", "en": "With Family in the Old Jundokan Garden" },
+    "dateDisplay": {
+      "ja": "1966年",
+      "zh": "1966年",
+      "en": "1966"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里・順道館（旧道場）庭",
+      "zh": "沖繩縣那霸市安里・順道館（舊道場）庭園",
+      "en": "Garden of the old Jundokan dojo, Asato, Naha"
+    },
+    "people": [
+      "宮里栄一",
+      "宮里キク子"
+    ],
+    "title": {
+      "ja": "家族と順道館（旧道場）庭にて",
+      "zh": "與家人合影於順道館（舊道場）庭園",
+      "en": "With Family in the Old Jundokan Garden"
+    },
     "caption": {
       "ja": "1966年、旧順道館の庭にて撮影された家族写真。前列に宮里栄一先生とキク子夫人、後列に子息・息女。",
       "zh": "1966年攝於順道館舊道場庭園之溫馨全家福。前排為宮里榮一先生與夫人菊子（キク子），後排為一對子女。",
@@ -461,10 +806,25 @@
     "category": "family-work",
     "year": 1994,
     "era": "1990s",
-    "dateDisplay": { "ja": "1994年", "zh": "1994年", "en": "1994" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一", "宮里キク子"],
-    "title": { "ja": "妻キク子と、武道功労章受章祝賀会", "zh": "與夫人菊子於武道功勞章受章祝賀會", "en": "With Wife Kikuko at the Budo Meritorious Award Celebration" },
+    "dateDisplay": {
+      "ja": "1994年",
+      "zh": "1994年",
+      "en": "1994"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一",
+      "宮里キク子"
+    ],
+    "title": {
+      "ja": "妻キク子と、武道功労章受章祝賀会",
+      "zh": "與夫人菊子於武道功勞章受章祝賀會",
+      "en": "With Wife Kikuko at the Budo Meritorious Award Celebration"
+    },
     "caption": {
       "ja": "1994年1月の武道功労章受章を祝う祝賀会にて、和装の夫人キク子氏とグラスを傾ける宮里栄一先生。",
       "zh": "1994年慶祝獲頒日本武道功勞章之祝賀會上，宮里榮一先生與身著和服的夫人菊子（キク子）舉杯同慶。",
@@ -478,14 +838,28 @@
     "category": "family-work",
     "year": 1971,
     "era": "1970s",
-    "dateDisplay": { "ja": "1971年1月（48歳）", "zh": "1971年1月（48歲）", "en": "January 1971 (age 48)" },
-    "location": { "ja": "沖縄・琉球警察学校", "zh": "沖繩・琉球警察學校", "en": "Ryukyu Police Academy, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "警察学校にて（48歳）", "zh": "於警察學校（48歲）", "en": "At the Police Academy (Age 48)" },
+    "dateDisplay": {
+      "ja": "1971年1月（48歳）",
+      "zh": "1971年1月（48歲）",
+      "en": "January 1971 (age 48)"
+    },
+    "location": {
+      "ja": "沖縄・琉球警察学校",
+      "zh": "沖繩・琉球警察學校",
+      "en": "Ryukyu Police Academy, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "警察学校にて（48歳）",
+      "zh": "於警察學校（48歲）",
+      "en": "At the Police Academy (Age 48)"
+    },
     "caption": {
       "ja": "警察本部車両の前で制服警官たちと撮影された記念写真（1971年1月、48歳）。宮里先生は前列左から2人目にスーツ姿で写る。",
-      "zh": "1971年1月攝於警察本部公務車前之團體合影（宮里榮一先生時年48歲，著西裝蹲列於前排左起第二位）。",
-      "en": "Group photograph outside the Police Academy with officers in front of police headquarters buses in January 1971, when Master Miyazato was 48. He is seated in the front row, second from the left, wearing a suit."
+      "zh": "1971年1月攝於警察本部公務巴士前之團體合影（宮里榮一先生時年48歲，著西裝蹲列於前排左起第二位）。",
+      "en": "Group photograph outside the Police Academy with officers in front of police headquarters buses in January 1971, when Master Miyazato was 48. He is crouching in the front row, second from the left, wearing a suit."
     },
     "bookPage": "p. 35 (scan #35)",
     "originalCaptionJa": "警察学校にて　1971年1月（48歳）"
@@ -495,10 +869,29 @@
     "category": "karate",
     "year": 1997,
     "era": "1990s",
-    "dateDisplay": { "ja": "1997年3月", "zh": "1997年3月", "en": "March 1997" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["比知屋義夫", "宮里栄一", "伊波康進", "安田哲之助", "入部真一", "幸地春雄"],
-    "title": { "ja": "第18回沖縄剛柔流空手道選手権大会・幹部整列", "zh": "第18屆沖繩剛柔流空手道協會選手權大會幹部合影", "en": "18th OGKK Championships — Senior Officials" },
+    "dateDisplay": {
+      "ja": "1997年3月",
+      "zh": "1997年3月",
+      "en": "March 1997"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "比知屋義夫",
+      "宮里栄一",
+      "伊波康進",
+      "安田哲之助",
+      "入部真一",
+      "幸地春雄"
+    ],
+    "title": {
+      "ja": "第18回沖縄剛柔流空手道選手権大会・幹部整列",
+      "zh": "第18屆沖繩剛柔流空手道協會選手權大會幹部合影",
+      "en": "18th OGKK Championships — Senior Officials"
+    },
     "caption": {
       "ja": "1997年3月開催の第18回大会における協会幹部。左より比知屋義夫、宮里栄一、伊波康進、安田哲之助、入部真一、幸地春雄の各氏。",
       "zh": "1997年3月第18屆大會會場上的協會核心幹部，由左至右為比知屋義夫、宮里榮一、伊波康進、安田哲之助、入部真一、幸地春雄。",
@@ -512,10 +905,24 @@
     "category": "karate",
     "year": 1997,
     "era": "1990s",
-    "dateDisplay": { "ja": "1997年3月", "zh": "1997年3月", "en": "March 1997" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "第18回大会・宮里栄一先生挨拶", "zh": "第18屆大會・宮里榮一先生致詞", "en": "18th OGKK Championships — Address by Master Miyazato" },
+    "dateDisplay": {
+      "ja": "1997年3月",
+      "zh": "1997年3月",
+      "en": "March 1997"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "第18回大会・宮里栄一先生挨拶",
+      "zh": "第18屆大會・宮里榮一先生致詞",
+      "en": "18th OGKK Championships — Address by Master Miyazato"
+    },
     "caption": {
       "ja": "沖縄剛柔流空手道協会の旗を背に、第18回選手権大会で挨拶する宮里栄一先生（1997年3月）。",
       "zh": "1997年3月，宮里榮一先生於沖繩剛柔流空手道協會會旗前，在第18屆選手權大會中致詞。",
@@ -529,10 +936,25 @@
     "category": "karate",
     "year": 1997,
     "era": "1990s",
-    "dateDisplay": { "ja": "1997年3月", "zh": "1997年3月", "en": "March 1997" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["村松真孝", "宮里栄一"],
-    "title": { "ja": "第18回大会・挨拶 村松真孝氏", "zh": "第18屆大會・村松真孝氏致詞", "en": "18th OGKK Championships — Remarks by Muramatu Masataka" },
+    "dateDisplay": {
+      "ja": "1997年3月",
+      "zh": "1997年3月",
+      "en": "March 1997"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "村松真孝",
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "第18回大会・挨拶 村松真孝氏",
+      "zh": "第18屆大會・村松真孝氏致詞",
+      "en": "18th OGKK Championships — Remarks by Muramatu Masataka"
+    },
     "caption": {
       "ja": "第18回沖縄剛柔流空手道選手権大会で挨拶する村松真孝（Muramatu Masataka）氏。後方で見守る宮里栄一先生。",
       "zh": "村松真孝（Muramatu Masataka）先生於第18屆沖繩剛柔流空手道選手權大會上致詞，後方為宮里榮一先生。",
@@ -546,10 +968,24 @@
     "category": "karate",
     "year": 1996,
     "era": "1990s",
-    "dateDisplay": { "ja": "1996年3月", "zh": "1996年3月", "en": "March 1996" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "第17回沖縄剛柔流空手道選手権大会", "zh": "第17屆沖繩剛柔流空手道協會選手權大會", "en": "17th OGKK Championships — Dais" },
+    "dateDisplay": {
+      "ja": "1996年3月",
+      "zh": "1996年3月",
+      "en": "March 1996"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "第17回沖縄剛柔流空手道選手権大会",
+      "zh": "第17屆沖繩剛柔流空手道協會選手權大會",
+      "en": "17th OGKK Championships — Dais"
+    },
     "caption": {
       "ja": "1996年3月に開催された第17回沖縄剛柔流空手道協会選手権大会の大会役員席。中央「大会会長」席に宮里栄一先生。",
       "zh": "1996年3月舉行之第17屆沖繩剛柔流空手道協會選手權大會主席臺，中央「大會會長」席為宮里榮一先生。",
@@ -563,10 +999,26 @@
     "category": "karate",
     "year": 1996,
     "era": "1990s",
-    "dateDisplay": { "ja": "1996年6月", "zh": "1996年6月", "en": "June 1996" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一", "渡慶次真榮", "金城棟正"],
-    "title": { "ja": "那覇市市政功労賞受賞祝賀会", "zh": "那霸市市政功勞獎獲獎祝賀會", "en": "Naha Municipal Meritorious Service Award Celebration" },
+    "dateDisplay": {
+      "ja": "1996年6月",
+      "zh": "1996年6月",
+      "en": "June 1996"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一",
+      "渡慶次真榮",
+      "金城棟正"
+    ],
+    "title": {
+      "ja": "那覇市市政功労賞受賞祝賀会",
+      "zh": "那霸市市政功勞獎獲獎祝賀會",
+      "en": "Naha Municipal Meritorious Service Award Celebration"
+    },
     "caption": {
       "ja": "那覇市市政功労賞受賞祝賀会にて、長年の友人である渡慶次真榮（Tokeshi shinei）氏、金城棟正（Kinjyo Tousei）氏と並ぶ宮里栄一先生。",
       "zh": "那霸市市政功勞獎祝賀會上，宮里榮一先生與摯友渡慶次真榮（Tokeshi shinei）、金城棟正（Kinjyo Tousei）並列留影（1996年6月）。",
@@ -580,12 +1032,28 @@
     "category": "karate",
     "year": 1988,
     "era": "1980s",
-    "dateDisplay": { "ja": "1988年3月", "zh": "1988年3月", "en": "March 1988" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["照屋幸栄", "知念真三", "平田清栄"],
-    "title": { "ja": "順道館開設35周年記念選手権大会・役員席", "zh": "順道館開設35週年紀念大會本部役員席", "en": "Jundokan 35th Anniversary Championships — Tournament Desk" },
+    "dateDisplay": {
+      "ja": "1988年3月",
+      "zh": "1988年3月",
+      "en": "March 1988"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "照屋幸栄",
+      "知念真三",
+      "平田清栄"
+    ],
+    "title": {
+      "ja": "順道館開設35周年記念選手権大会・役員席",
+      "zh": "順道館開設35週年紀念大會本部役員席",
+      "en": "Jundokan 35th Anniversary Championships — Tournament Desk"
+    },
     "caption": {
-      "ja": "本部・審判長・監査長の席に並ぶ左から照屋幸栄氏、知念真三氏、平田清栄氏（1988年3月）。",
+      "ja": "監査長・審判長・本部の席に並ぶ左から照屋幸栄氏、知念真三氏、平田清栄氏（1988年3月）。",
       "zh": "順道館開設35週年紀念選手權大會本部席，由左至右為監査長照屋幸榮、審判長知念真三與本部平田清榮（1988年3月）。",
       "en": "Tournament officials seated at the head table during the Jundokan 35th Anniversary Championships in March 1988 (left to right): Koei Teruya (Chief Auditor), Shinzo Chinen (Chief Referee), and Seiei Hirata (Headquarters)."
     },
@@ -597,14 +1065,28 @@
     "category": "karate",
     "year": 1988,
     "era": "1980s",
-    "dateDisplay": { "ja": "1988年3月", "zh": "1988年3月", "en": "March 1988" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "順道館開設35周年記念選手権大会・壇上", "zh": "順道館開設35週年紀念大會主席臺", "en": "Jundokan 35th Anniversary Championships — Stage" },
+    "dateDisplay": {
+      "ja": "1988年3月",
+      "zh": "1988年3月",
+      "en": "March 1988"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "順道館開設35周年記念選手権大会・壇上",
+      "zh": "順道館開設35週年紀念大會主席臺",
+      "en": "Jundokan 35th Anniversary Championships — Stage"
+    },
     "caption": {
-      "ja": "日の丸およびAJKO・沖縄剛柔流空手道協会の旗のもと開かれた記念選手権大会の壇上（1988年3月）。",
-      "zh": "1988年3月順道館開設35週年紀念選手權大會主席臺，後方懸掛日章旗、AJKO旗及協會旗幟。",
-      "en": "The officials' stage beneath the Japanese, AJKO, and OGKK flags at the Jundokan 35th Anniversary Championships in March 1988."
+      "ja": "日の丸およびFAJKO・沖縄剛柔流空手道協会の旗のもと開かれた記念選手権大会の壇上（1988年3月）。",
+      "zh": "1988年3月順道館開設35週年紀念選手權大會主席臺，後方懸掛日章旗、FAJKO旗及協會旗幟。",
+      "en": "The officials' stage beneath the Japanese, FAJKO, and OGKK flags at the Jundokan 35th Anniversary Championships in March 1988."
     },
     "bookPage": "p. 38 (scan #38, top)",
     "originalCaptionJa": "順道館開設35周年記念選手権大会　1988年3月"
@@ -614,14 +1096,32 @@
     "category": "karate",
     "year": 1988,
     "era": "1980s",
-    "dateDisplay": { "ja": "1988年3月20日", "zh": "1988年3月20日", "en": "March 20, 1988" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["伊波康進", "田崎厚牛", "宮里栄一", "新崎常雄", "幸地春雄"],
-    "title": { "ja": "順道館開設35周年記念祝賀会・表彰状授与", "zh": "順道館開設35週年紀念祝賀會授證", "en": "Jundokan 35th Anniversary Banquet — Award Presentations" },
+    "dateDisplay": {
+      "ja": "1988年3月20日",
+      "zh": "1988年3月20日",
+      "en": "March 20, 1988"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "伊波康進",
+      "田崎厚牛",
+      "宮里栄一",
+      "新崎常雄",
+      "幸地春雄"
+    ],
+    "title": {
+      "ja": "順道館開設35周年記念祝賀会・表彰状授与",
+      "zh": "順道館開設35週年紀念祝賀會授證",
+      "en": "Jundokan 35th Anniversary Banquet — Award Presentations"
+    },
     "caption": {
       "ja": "1988年3月20日（写真右下に「88 3 20」の日付印字）の記念祝賀会。左より伊波康進、田崎厚牛氏、宮里栄一、新崎常雄氏、幸地春雄氏。",
       "zh": "1988年3月20日（照片右下角留有「88 3 20」日期印記）紀念祝賀會合影。由左至右為伊波康進、田崎厚牛、宮里榮一、新崎常雄、幸地春雄。",
-      "en": "Award presentation on March 20, 1988 (note the '88 3 20' camera date stamp confirming the same day as the OGKK 10th Dan certificate). Left to right: Iha Kousin, Atsushi Tasaki, Eiichi Miyazato, Tsuneo Arasaki, and Haruo Kochi."
+      "en": "Award presentation on March 20, 1988 (note the '88 3 20' camera date stamp confirming the same day as the OGKK 10th Dan certificate). Left to right: Iha Kousin, Tasaki (田崎厚牛), Eiichi Miyazato, Tsuneo Arasaki, and Haruo Kochi."
     },
     "bookPage": "p. 38 (scan #38, bottom)",
     "originalCaptionJa": "順道館開設35周年記念祝賀会　伊波康進、田崎厚牛氏、宮里栄一、新崎常雄氏、幸地春雄氏　1988年3月",
@@ -636,14 +1136,30 @@
     "category": "karate",
     "year": 1988,
     "era": "1980s",
-    "dateDisplay": { "ja": "1988年3月", "zh": "1988年3月", "en": "March 1988" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮平勝哉", "宮里栄一", "田崎厚牛"],
-    "title": { "ja": "祝賀会・宮平勝哉氏、宮里栄一先生、田崎厚牛氏", "zh": "祝賀會・宮平勝哉、宮里榮一與田崎厚牛合影", "en": "Anniversary Banquet — With Miyahira Katsuya & Tasaki" },
+    "dateDisplay": {
+      "ja": "1988年3月",
+      "zh": "1988年3月",
+      "en": "March 1988"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮平勝哉",
+      "宮里栄一",
+      "田崎厚牛"
+    ],
+    "title": {
+      "ja": "祝賀会・宮平勝哉氏、宮里栄一先生、田崎厚牛氏",
+      "zh": "祝賀會・宮平勝哉、宮里榮一與田崎厚牛合影",
+      "en": "Anniversary Banquet — With Miyahira Katsuya & Tasaki"
+    },
     "caption": {
       "ja": "順道館開設35周年記念祝賀会にて。左より宮平勝哉（Miyahira Katsuya）氏、宮里栄一先生、田崎厚牛氏。",
       "zh": "順道館開設35週年紀念祝賀會上，左起為小林流名家宮平勝哉（Miyahira Katsuya）、宮里榮一先生與田崎厚牛先生。",
-      "en": "At the March 1988 anniversary banquet (left to right): Katsuya Miyahira (Shorin-ryu Shidokan founder), Eiichi Miyazato, and Atsushi Tasaki."
+      "en": "At the March 1988 anniversary banquet (left to right): Katsuya Miyahira (Shorin-ryu Shidokan founder), Eiichi Miyazato, and Tasaki (田崎厚牛)."
     },
     "bookPage": "p. 39 (scan #39, top)",
     "originalCaptionJa": "順道館開設35周年記念祝賀会　左より、宮平勝哉氏、宮里栄一、田崎厚牛氏　1988年3月"
@@ -653,10 +1169,24 @@
     "category": "karate",
     "year": 1988,
     "era": "1980s",
-    "dateDisplay": { "ja": "1988年3月", "zh": "1988年3月", "en": "March 1988" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "順道館創立35周年記念祝賀会・式典", "zh": "順道館創立35週年紀念祝賀會典禮", "en": "Jundokan 35th Anniversary Ceremony" },
+    "dateDisplay": {
+      "ja": "1988年3月",
+      "zh": "1988年3月",
+      "en": "March 1988"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "順道館創立35周年記念祝賀会・式典",
+      "zh": "順道館創立35週年紀念祝賀會典禮",
+      "en": "Jundokan 35th Anniversary Ceremony"
+    },
     "caption": {
       "ja": "1988年3月、順道館創立35周年記念祝賀会における表彰・贈呈のひとこま（原書は「創立」表記）。",
       "zh": "1988年3月順道館創立35週年紀念祝賀會上的頒獎儀式現場（原書此處作「創立」）。",
@@ -670,14 +1200,28 @@
     "category": "karate",
     "year": 1988,
     "era": "1980s",
-    "dateDisplay": { "ja": "1988年3月", "zh": "1988年3月", "en": "March 1988" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "順道館開設35周年記念選手権大会・全景", "zh": "順道館開設35週年紀念選手權大會全景", "en": "Jundokan 35th Anniversary Championships — Wide View" },
+    "dateDisplay": {
+      "ja": "1988年3月",
+      "zh": "1988年3月",
+      "en": "March 1988"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "順道館開設35周年記念選手権大会・全景",
+      "zh": "順道館開設35週年紀念選手權大會全景",
+      "en": "Jundokan 35th Anniversary Championships — Wide View"
+    },
     "caption": {
-      "ja": "「大会相談役・大会顧問・大会会長・大会副会長・大会委員長」の札が並ぶ1988年3月記念大会の檀上全景。",
+      "ja": "「大会相談役・大会顧問・大会会長・大会副会長・大会委員長」の札が並ぶ1988年3月記念大会の壇上全景。",
       "zh": "1988年3月紀念大會主席臺全景，前列整齊擺放「大會相談役、大會顧問、大會會長、大會副會長、大會委員長」名牌。",
-      "en": "A wide angle of the tournament dais at the March 1988 Jundokan 35th Anniversary Championships, seated beneath the association banners."
+      "en": "A wide view of officials seated on the tournament dais beneath the association banners and role placards (Advisor, Counselor, President, Vice President, and Chair) at the March 1988 Jundokan 35th Anniversary Championships."
     },
     "bookPage": "p. 40 (scan #40, top)",
     "originalCaptionJa": "順道館開設35周年記念選手権大会　1988年3月"
@@ -687,14 +1231,30 @@
     "category": "karate",
     "year": 1988,
     "era": "1980s",
-    "dateDisplay": { "ja": "1988年3月", "zh": "1988年3月", "en": "March 1988" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["宮里栄一", "平田清栄", "田崎厚牛"],
-    "title": { "ja": "祝賀会・宮里栄一先生、平田清栄氏、田崎厚牛氏", "zh": "祝賀會・宮里榮一、平田清榮與田崎厚牛合影", "en": "Anniversary Banquet — Miyazato, Hirata Seiei & Tasaki" },
+    "dateDisplay": {
+      "ja": "1988年3月",
+      "zh": "1988年3月",
+      "en": "March 1988"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "宮里栄一",
+      "平田清栄",
+      "田崎厚牛"
+    ],
+    "title": {
+      "ja": "祝賀会・宮里栄一先生、平田清栄氏、田崎厚牛氏",
+      "zh": "祝賀會・宮里榮一、平田清榮與田崎厚牛合影",
+      "en": "Anniversary Banquet — Miyazato, Hirata Seiei & Tasaki"
+    },
     "caption": {
       "ja": "順道館開設35周年記念祝賀会にて。左より宮里栄一先生、平田清栄氏（のち協会事務局長・香港榮心館の師系）、田崎厚牛氏。",
       "zh": "順道館開設35週年紀念祝賀會珍貴合影。左起宮里榮一先生、平田清榮先生（沖繩剛柔流空手道協會事務局長、香港榮心館恩師），以及田崎厚牛先生。",
-      "en": "At the March 1988 anniversary banquet (left to right): Master Eiichi Miyazato, Seiei Hirata (later OGKK Secretary-General and teacher in the Hong Kong Eishinkan lineage), and Atsushi Tasaki."
+      "en": "At the March 1988 anniversary banquet (left to right): Master Eiichi Miyazato, Seiei Hirata (later OGKK Secretary-General and teacher in the Hong Kong Eishinkan lineage), and Tasaki (田崎厚牛)."
     },
     "bookPage": "p. 40 (scan #40, bottom)",
     "originalCaptionJa": "順道館開設35周年記念祝賀会　左より、宮里栄一、平田清栄、田崎厚牛氏　1988年3月"
@@ -704,10 +1264,25 @@
     "category": "karate",
     "year": 1987,
     "era": "1980s",
-    "dateDisplay": { "ja": "1987年", "zh": "1987年", "en": "1987" },
-    "location": { "ja": "沖縄県（海邦国体）", "zh": "沖繩縣（海邦國體）", "en": "Okinawa (Kaiho National Sports Festival)" },
-    "people": ["宮里栄一", "宮平勝哉"],
-    "title": { "ja": "海邦国体・宮平勝哉氏と", "zh": "海邦國體・與宮平勝哉先生握手", "en": "Kaiho Kokutai — With Master Katsuya Miyahira" },
+    "dateDisplay": {
+      "ja": "1987年",
+      "zh": "1987年",
+      "en": "1987"
+    },
+    "location": {
+      "ja": "沖縄県（海邦国体）",
+      "zh": "沖繩縣（海邦國體）",
+      "en": "Okinawa (Kaiho National Sports Festival)"
+    },
+    "people": [
+      "宮里栄一",
+      "宮平勝哉"
+    ],
+    "title": {
+      "ja": "海邦国体・宮平勝哉氏と",
+      "zh": "海邦國體・與宮平勝哉先生握手",
+      "en": "Kaiho Kokutai — With Master Katsuya Miyahira"
+    },
     "caption": {
       "ja": "1987年の第42回国民体育大会（海邦国体）において、固く握手を交わす宮里栄一先生と宮平勝哉氏。",
       "zh": "1987年第42屆日本國民體育大會（海邦國體）期間，宮里榮一先生與小林流宗師宮平勝哉先生親切握手致意。",
@@ -721,10 +1296,27 @@
     "category": "karate",
     "year": 1987,
     "era": "1980s",
-    "dateDisplay": { "ja": "1987年", "zh": "1987年", "en": "1987" },
-    "location": { "ja": "沖縄県（第42回国民体育大会会場）", "zh": "沖繩縣（第42屆國民體育大會會場）", "en": "42nd National Sports Festival Venue, Okinawa" },
-    "people": ["宮里栄一", "島袋賢栄", "照屋幸栄", "中曽根健三"],
-    "title": { "ja": "海邦国体・空手道競技会役員", "zh": "海邦國體空手道競技會幹部合影", "en": "Kaiho Kokutai — Karatedo Competition Officials" },
+    "dateDisplay": {
+      "ja": "1987年",
+      "zh": "1987年",
+      "en": "1987"
+    },
+    "location": {
+      "ja": "沖縄県（第42回国民体育大会会場）",
+      "zh": "沖繩縣（第42屆國民體育大會會場）",
+      "en": "42nd National Sports Festival Venue, Okinawa"
+    },
+    "people": [
+      "宮里栄一",
+      "島袋賢栄",
+      "照屋幸栄",
+      "中曽根健三"
+    ],
+    "title": {
+      "ja": "海邦国体・空手道競技会役員",
+      "zh": "海邦國體空手道競技會幹部合影",
+      "en": "Kaiho Kokutai — Karatedo Competition Officials"
+    },
     "caption": {
       "ja": "第42回国民体育大会空手道競技会（海邦国体）にて。宮里栄一先生（着席）とともに島袋賢栄、照屋幸栄、中曽根健三の各氏。",
       "zh": "第42屆國民體育大會空手道競技會會場，就座者為宮里榮一先生，站立左起為島袋賢榮、照屋幸榮與中曾根健三。",
@@ -738,10 +1330,24 @@
     "category": "karate",
     "year": 1980,
     "era": "1980s",
-    "dateDisplay": { "ja": "1980年", "zh": "1980年", "en": "1980" },
-    "location": { "ja": "沖縄県", "zh": "沖繩縣", "en": "Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "第1回全沖縄剛柔流空手道選手権大会", "zh": "第1屆全沖繩剛柔流空手道選手權大會合照", "en": "1st All-Okinawa Goju-ryu Karatedo Championships" },
+    "dateDisplay": {
+      "ja": "1980年",
+      "zh": "1980年",
+      "en": "1980"
+    },
+    "location": {
+      "ja": "沖縄県",
+      "zh": "沖繩縣",
+      "en": "Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "第1回全沖縄剛柔流空手道選手権大会",
+      "zh": "第1屆全沖繩剛柔流空手道選手權大會合照",
+      "en": "1st All-Okinawa Goju-ryu Karatedo Championships"
+    },
     "caption": {
       "ja": "「第一回全沖縄剛柔流空手道選手権大会」の横断幕のもと、少年から一般の選手・役員が一堂に会した記念集合写真（1980年）。",
       "zh": "「第一回全沖縄剛柔流空手道選手権大会」橫額下，少年與成年選手及協會役員齊聚一堂的歷史大合照（1980年）。",
@@ -755,10 +1361,24 @@
     "category": "karate",
     "year": 1976,
     "era": "1970s",
-    "dateDisplay": { "ja": "1976年", "zh": "1976年", "en": "1976" },
-    "location": { "ja": "静岡県・栄道館", "zh": "靜岡縣・榮道館", "en": "Eidokan Dojo, Shizuoka Prefecture" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "栄道館（静岡）にて三戦を指導", "zh": "於靜岡榮道館指導〈三戰〉", "en": "Teaching Sanchin at Eidokan, Shizuoka" },
+    "dateDisplay": {
+      "ja": "1976年",
+      "zh": "1976年",
+      "en": "1976"
+    },
+    "location": {
+      "ja": "静岡県・栄道館",
+      "zh": "靜岡縣・榮道館",
+      "en": "Eidokan Dojo, Shizuoka Prefecture"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "栄道館（静岡）にて三戦を指導",
+      "zh": "於靜岡榮道館指導〈三戰〉",
+      "en": "Teaching Sanchin at Eidokan, Shizuoka"
+    },
     "caption": {
       "ja": "1976年、静岡県の栄道館を訪れ、門下生に「三戦」を直接指導する宮里栄一先生。",
       "zh": "1976年，宮里榮一先生親臨靜岡縣榮道館，指導門生修練剛柔流核心〈三戰〉。",
@@ -772,14 +1392,29 @@
     "category": "karate",
     "year": 1995,
     "era": "1990s",
-    "dateDisplay": { "ja": "1995年", "zh": "1995年", "en": "1995" },
-    "location": { "ja": "スペイン・順道館", "zh": "西班牙・順道館", "en": "Jundokan Spain" },
-    "people": ["宮里栄一", "翁長良一"],
-    "title": { "ja": "スペイン順道館にて", "zh": "於西班牙順道館", "en": "At Jundokan Spain" },
+    "dateDisplay": {
+      "ja": "1995年",
+      "zh": "1995年",
+      "en": "1995"
+    },
+    "location": {
+      "ja": "スペイン・順道館",
+      "zh": "西班牙・順道館",
+      "en": "Jundokan Spain"
+    },
+    "people": [
+      "宮里栄一",
+      "翁長良一"
+    ],
+    "title": {
+      "ja": "スペイン順道館にて",
+      "zh": "於西班牙順道館",
+      "en": "At Jundokan Spain"
+    },
     "caption": {
-      "ja": "1995年、スペイン順道館訪問時の記念写真。中央に宮里栄一先生、左隣に翁長良一（Onaga Ryoichi）先生。",
-      "zh": "1995年訪問西班牙順道館紀念合影，中央為宮里榮一先生，其左為翁長良一（Onaga Ryoichi）先生。",
-      "en": "Master Eiichi Miyazato (center) visiting Jundokan Spain in 1995, flanked on his right by Ryoichi Onaga (Onaga Ryoichi) and senior instructors."
+      "ja": "1995年、スペイン順道館訪問時の記念写真。中央に宮里栄一先生、向かって左隣に翁長良一（Onaga Ryoichi）先生。",
+      "zh": "1995年訪問西班牙順道館紀念合影，中央為宮里榮一先生，其右（畫面左側）為翁長良一（Onaga Ryoichi）先生。",
+      "en": "Master Eiichi Miyazato (center) visiting Jundokan Spain in 1995, flanked on his right by Onaga Ryoichi and senior instructors."
     },
     "bookPage": "p. 43 (scan #43, top)",
     "originalCaptionJa": "スペイン順道館にて　1995年"
@@ -789,10 +1424,25 @@
     "category": "karate",
     "year": 1976,
     "era": "1970s",
-    "dateDisplay": { "ja": "1976年2月", "zh": "1976年2月", "en": "February 1976" },
-    "location": { "ja": "沖縄（順道館）", "zh": "沖繩（順道館）", "en": "Okinawa (Jundokan)" },
-    "people": ["宮里栄一", "翁長良一"],
-    "title": { "ja": "翁長良一氏（スペイン在）と", "zh": "與旅居西班牙的翁長良一先生合影", "en": "With Onaga Ryoichi (Spain)" },
+    "dateDisplay": {
+      "ja": "1976年2月",
+      "zh": "1976年2月",
+      "en": "February 1976"
+    },
+    "location": {
+      "ja": "沖縄（順道館）",
+      "zh": "沖繩（順道館）",
+      "en": "Okinawa (Jundokan)"
+    },
+    "people": [
+      "宮里栄一",
+      "翁長良一"
+    ],
+    "title": {
+      "ja": "翁長良一氏（スペイン在）と",
+      "zh": "與旅居西班牙的翁長良一先生合影",
+      "en": "With Onaga Ryoichi (Spain)"
+    },
     "caption": {
       "ja": "スペインで剛柔流の普及に尽力した翁長良一（Onaga Ryoichi）先生と順道館にて（1976年2月）。",
       "zh": "1976年2月，於順道館與遠赴西班牙弘揚剛柔流的翁長良一（Onaga Ryoichi）先生合影。",
@@ -806,10 +1456,24 @@
     "category": "dojo",
     "year": 1970,
     "era": "1970s",
-    "dateDisplay": { "ja": "1970年", "zh": "1970年", "en": "1970" },
-    "location": { "ja": "沖縄県那覇市安里・順道館（新道場）", "zh": "沖繩縣那霸市安里・順道館（新道場）", "en": "New Jundokan Dojo, Asato, Naha" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "順道館（新道場）落成祝賀・門弟一同", "zh": "順道館新道場落成祝賀・門生合影", "en": "Completion Celebration of the New Jundokan Dojo" },
+    "dateDisplay": {
+      "ja": "1970年",
+      "zh": "1970年",
+      "en": "1970"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里・順道館（新道場）",
+      "zh": "沖繩縣那霸市安里・順道館（新道場）",
+      "en": "New Jundokan Dojo, Asato, Naha"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "順道館（新道場）落成祝賀・門弟一同",
+      "zh": "順道館新道場落成祝賀・門生合影",
+      "en": "Completion Celebration of the New Jundokan Dojo"
+    },
     "caption": {
       "ja": "1970年、新しく落成した順道館道場内にて「究道無限」「心身自在」の扁額を背に祝う門弟一同。",
       "zh": "1970年新順道館落成之際，門下弟子齊聚於「究道無限」與「心身自在」匾額前共慶落成。",
@@ -823,10 +1487,24 @@
     "category": "karate",
     "year": 1967,
     "era": "1960s",
-    "dateDisplay": { "ja": "1967年2月", "zh": "1967年2月", "en": "February 1967" },
-    "location": { "ja": "沖縄県", "zh": "沖繩縣", "en": "Okinawa" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "全沖縄空手道連盟結成大会", "zh": "全沖繩空手道聯盟成立大會合照", "en": "Founding Assembly of the All-Okinawa Karatedo Federation" },
+    "dateDisplay": {
+      "ja": "1967年2月",
+      "zh": "1967年2月",
+      "en": "February 1967"
+    },
+    "location": {
+      "ja": "沖縄県",
+      "zh": "沖繩縣",
+      "en": "Okinawa"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "全沖縄空手道連盟結成大会",
+      "zh": "全沖繩空手道聯盟成立大會合照",
+      "en": "Founding Assembly of the All-Okinawa Karatedo Federation"
+    },
     "caption": {
       "ja": "1967年2月の全沖縄空手道連盟結成大会における記念集合写真。前列右から2番目が宮里栄一先生。",
       "zh": "1967年2月全沖繩空手道聯盟成立大會大合照。前排右起第二位為宮里榮一先生。",
@@ -840,10 +1518,25 @@
     "category": "dojo",
     "year": 1957,
     "era": "1950s",
-    "dateDisplay": { "ja": "1957年", "zh": "1957年", "en": "1957" },
-    "location": { "ja": "沖縄県那覇市安里・順道館（旧道場）", "zh": "沖繩縣那霸市安里・順道館（舊道場）", "en": "Original Jundokan Dojo, Asato, Naha" },
-    "people": ["伊波康進", "宮里栄一"],
-    "title": { "ja": "順道館（旧道場）にて伊波康進と", "zh": "順道館（舊道場）內與伊波康進先生合影", "en": "With Iha Kousin at the Original Jundokan" },
+    "dateDisplay": {
+      "ja": "1957年",
+      "zh": "1957年",
+      "en": "1957"
+    },
+    "location": {
+      "ja": "沖縄県那覇市安里・順道館（旧道場）",
+      "zh": "沖繩縣那霸市安里・順道館（舊道場）",
+      "en": "Original Jundokan Dojo, Asato, Naha"
+    },
+    "people": [
+      "伊波康進",
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "順道館（旧道場）にて伊波康進と",
+      "zh": "順道館（舊道場）內與伊波康進先生合影",
+      "en": "With Iha Kousin at the Original Jundokan"
+    },
     "caption": {
       "ja": "1957年の順道館開設の年、真新しい「心身自在」の扁額の下で。左が伊波康進（Iha Kousin）先生、中央が宮里栄一先生。",
       "zh": "1957年順道館創館當年，於新懸掛的〈心身自在〉匾額下方合影。左為伊波康進（Iha Kousin）先生，中為宮里榮一先生（右為未具名門生）。",
@@ -857,10 +1550,27 @@
     "category": "heritage",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳", "zh": "拍攝年份不詳", "en": "Date unrecorded" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["渡口政吉", "宮里栄一", "八木明徳", "宮城長順"],
-    "title": { "ja": "宮城長順先生胸像受領の際（渡口政吉氏、八木明徳氏と）", "zh": "受領宮城長順先生胸像之際（與渡口政吉、八木明德合影）", "en": "Receiving the Bust of Chojun Miyagi (with Toguchi & Yagi)" },
+    "dateDisplay": {
+      "ja": "撮影年不詳",
+      "zh": "拍攝年份不詳",
+      "en": "Date unrecorded"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "渡口政吉",
+      "宮里栄一",
+      "八木明徳",
+      "宮城長順"
+    ],
+    "title": {
+      "ja": "宮城長順先生胸像受領の際（渡口政吉氏、八木明徳氏と）",
+      "zh": "受領宮城長順先生胸像之際（與渡口政吉、八木明德合影）",
+      "en": "Receiving the Bust of Chojun Miyagi (with Toguchi & Yagi)"
+    },
     "caption": {
       "ja": "開祖・宮城長順先生の銅製胸像を前に、剛柔流の高弟たちが集った記念写真。左から渡口政吉氏、宮里栄一先生、八木明徳氏（右端の人物は原書未記載）。",
       "zh": "在剛柔流開祖宮城長順先生銅像前，高徒齊聚留影。左起為渡口政吉、宮里榮一先生、八木明德（最右側人物原書未註明姓名）。",
@@ -879,10 +1589,27 @@
     "category": "heritage",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳", "zh": "拍攝年份不詳", "en": "Date unrecorded" },
-    "location": { "ja": "沖縄県", "zh": "沖繩縣", "en": "Okinawa" },
-    "people": ["比嘉佑直", "兼島信助", "新垣淑重", "宮里栄一"],
-    "title": { "ja": "比嘉佑直氏、兼島信助氏、新垣淑重氏、宮里栄一", "zh": "與比嘉佑直、兼島信助、新垣淑重等前輩合影", "en": "With Masters Higa, Kaneshima & Arakaki" },
+    "dateDisplay": {
+      "ja": "撮影年不詳",
+      "zh": "拍攝年份不詳",
+      "en": "Date unrecorded"
+    },
+    "location": {
+      "ja": "沖縄県",
+      "zh": "沖繩縣",
+      "en": "Okinawa"
+    },
+    "people": [
+      "比嘉佑直",
+      "兼島信助",
+      "新垣淑重",
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "比嘉佑直氏、兼島信助氏、新垣淑重氏、宮里栄一",
+      "zh": "與比嘉佑直、兼島信助、新垣淑重等前輩合影",
+      "en": "With Masters Higa, Kaneshima & Arakaki"
+    },
     "caption": {
       "ja": "沖縄空手界の先達たちと杯を交わす宮里栄一先生。原書キャプションは「左より、比嘉佑直氏、兼島信助氏、新垣淑重氏、宮里栄一」と記すが、写真には5名が写っており、右端の人物は未記載。",
       "zh": "宮里榮一先生與沖繩空手界前輩舉杯同聚。原書圖說載為「左起：比嘉佑直、兼島信助、新垣淑重、宮里榮一」，惟畫面中實有五人，最右側戴眼鏡打領帶之人士原書未具名。",
@@ -901,10 +1628,25 @@
     "category": "karate",
     "year": 1954,
     "era": "1950s",
-    "dateDisplay": { "ja": "1954年", "zh": "1954年", "en": "1954" },
-    "location": { "ja": "沖縄県", "zh": "沖繩縣", "en": "Okinawa" },
-    "people": ["伊波康進", "宮里栄一"],
-    "title": { "ja": "伊波康進氏と（1954年）", "zh": "與伊波康進先生合影（1954年）", "en": "With Iha Kousin (1954)" },
+    "dateDisplay": {
+      "ja": "1954年",
+      "zh": "1954年",
+      "en": "1954"
+    },
+    "location": {
+      "ja": "沖縄県",
+      "zh": "沖繩縣",
+      "en": "Okinawa"
+    },
+    "people": [
+      "伊波康進",
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "伊波康進氏と（1954年）",
+      "zh": "與伊波康進先生合影（1954年）",
+      "en": "With Iha Kousin (1954)"
+    },
     "caption": {
       "ja": "若き日の伊波康進（Iha Kousin）先生（左）と宮里栄一先生（右）。師・宮城長順先生逝去の翌年、1954年の親しい一コマ。",
       "zh": "恩師宮城長順先生辭世翌年（1954年），年輕的伊波康進（Iha Kousin）先生（左）與宮里榮一先生（右）之輕鬆留影。",
@@ -918,10 +1660,25 @@
     "category": "karate",
     "year": 1953,
     "era": "1950s",
-    "dateDisplay": { "ja": "1953年", "zh": "1953年", "en": "1953" },
-    "location": { "ja": "沖縄県", "zh": "沖繩縣", "en": "Okinawa" },
-    "people": ["宮里栄一", "玉城盛源"],
-    "title": { "ja": "玉城盛源氏と（1953年）", "zh": "與玉城盛源氏合影（1953年）", "en": "With Seigen Tamaki (1953)" },
+    "dateDisplay": {
+      "ja": "1953年",
+      "zh": "1953年",
+      "en": "1953"
+    },
+    "location": {
+      "ja": "沖縄県",
+      "zh": "沖繩縣",
+      "en": "Okinawa"
+    },
+    "people": [
+      "宮里栄一",
+      "玉城盛源"
+    ],
+    "title": {
+      "ja": "玉城盛源氏と（1953年）",
+      "zh": "與玉城盛源氏合影（1953年）",
+      "en": "With Seigen Tamaki (1953)"
+    },
     "caption": {
       "ja": "1953年撮影、左に宮里栄一先生、右に玉城盛源氏。",
       "zh": "1953年合影，左為宮里榮一先生，右為玉城盛源氏。",
@@ -935,10 +1692,26 @@
     "category": "karate",
     "year": 1995,
     "era": "1990s",
-    "dateDisplay": { "ja": "1995年5月", "zh": "1995年5月", "en": "May 1995" },
-    "location": { "ja": "沖縄県那覇市", "zh": "沖繩縣那霸市", "en": "Naha, Okinawa" },
-    "people": ["金城棟正", "宮里栄一", "伊波康進"],
-    "title": { "ja": "金城棟正氏、伊波康進氏と", "zh": "與金城棟正、伊波康進先生小聚", "en": "With Kinjyo Tousei & Iha Kousin (1995)" },
+    "dateDisplay": {
+      "ja": "1995年5月",
+      "zh": "1995年5月",
+      "en": "May 1995"
+    },
+    "location": {
+      "ja": "沖縄県那覇市",
+      "zh": "沖繩縣那霸市",
+      "en": "Naha, Okinawa"
+    },
+    "people": [
+      "金城棟正",
+      "宮里栄一",
+      "伊波康進"
+    ],
+    "title": {
+      "ja": "金城棟正氏、伊波康進氏と",
+      "zh": "與金城棟正、伊波康進先生小聚",
+      "en": "With Kinjyo Tousei & Iha Kousin (1995)"
+    },
     "caption": {
       "ja": "1995年5月、オリオンビールを囲んで語り合う旧友たち。左より金城棟正（Kinjyo Tousei）氏、宮里栄一先生、伊波康進（Iha Kousin）先生。",
       "zh": "1995年5月，三位多年老友相聚暢談。左起為金城棟正（Kinjyo Tousei）、宮里榮一先生與伊波康進（Iha Kousin）先生。",
@@ -952,10 +1725,26 @@
     "category": "karate",
     "year": 1990,
     "era": "1990s",
-    "dateDisplay": { "ja": "1990年5月", "zh": "1990年5月", "en": "May 1990" },
-    "location": { "ja": "沖縄県", "zh": "沖繩縣", "en": "Okinawa" },
-    "people": ["喜納吉徳", "宮里栄一", "金城棟正"],
-    "title": { "ja": "喜納吉徳氏（左）、金城棟正氏（右）と", "zh": "與喜納吉德（左）、金城棟正（右）合影", "en": "With Yoshitoku Kina & Kinjyo Tousei (1990)" },
+    "dateDisplay": {
+      "ja": "1990年5月",
+      "zh": "1990年5月",
+      "en": "May 1990"
+    },
+    "location": {
+      "ja": "沖縄県",
+      "zh": "沖繩縣",
+      "en": "Okinawa"
+    },
+    "people": [
+      "喜納吉徳",
+      "宮里栄一",
+      "金城棟正"
+    ],
+    "title": {
+      "ja": "喜納吉徳氏（左）、金城棟正氏（右）と",
+      "zh": "與喜納吉德（左）、金城棟正（右）合影",
+      "en": "With Yoshitoku Kina & Kinjyo Tousei (1990)"
+    },
     "caption": {
       "ja": "1990年5月撮影。左に協会相談役の喜納吉徳氏、中央に宮里栄一先生、右に金城棟正（Kinjyo Tousei）氏。",
       "zh": "1990年5月留影，左為協會相談役喜納吉德，中為宮里榮一先生，右為金城棟正（Kinjyo Tousei）。",
@@ -969,10 +1758,25 @@
     "category": "karate",
     "year": 1990,
     "era": "1990s",
-    "dateDisplay": { "ja": "1990年", "zh": "1990年", "en": "1990" },
-    "location": { "ja": "沖縄県八重山諸島", "zh": "沖繩縣八重山群島", "en": "Yaeyama Islands, Okinawa" },
-    "people": ["照屋幸栄", "宮里栄一"],
-    "title": { "ja": "照屋幸栄氏と八重山にて", "zh": "與照屋幸榮先生於八重山", "en": "With Koei Teruya in Yaeyama" },
+    "dateDisplay": {
+      "ja": "1990年",
+      "zh": "1990年",
+      "en": "1990"
+    },
+    "location": {
+      "ja": "沖縄県八重山諸島",
+      "zh": "沖繩縣八重山群島",
+      "en": "Yaeyama Islands, Okinawa"
+    },
+    "people": [
+      "照屋幸栄",
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "照屋幸栄氏と八重山にて",
+      "zh": "與照屋幸榮先生於八重山",
+      "en": "With Koei Teruya in Yaeyama"
+    },
     "caption": {
       "ja": "1990年、南国のヤシの木を背景に、照屋幸栄氏（左）と帽子姿の宮里栄一先生（右）。",
       "zh": "1990年於八重山南國棕櫚樹前，照屋幸榮先生（左）與戴禮帽的宮里榮一先生（右）留影。",
@@ -986,10 +1790,24 @@
     "category": "karate",
     "year": 1999,
     "era": "1990s",
-    "dateDisplay": { "ja": "1999年6月", "zh": "1999年6月", "en": "June 1999" },
-    "location": { "ja": "北海道釧路市", "zh": "北海道釧路市", "en": "Kushiro, Hokkaido" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "第23回北海道大会（釧路）", "zh": "第23屆北海道大會（釧路）", "en": "23rd Hokkaido Tournament Banquet, Kushiro" },
+    "dateDisplay": {
+      "ja": "1999年6月",
+      "zh": "1999年6月",
+      "en": "June 1999"
+    },
+    "location": {
+      "ja": "北海道釧路市",
+      "zh": "北海道釧路市",
+      "en": "Kushiro, Hokkaido"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "第23回北海道大会（釧路）",
+      "zh": "第23屆北海道大會（釧路）",
+      "en": "23rd Hokkaido Tournament Banquet, Kushiro"
+    },
     "caption": {
       "ja": "ご逝去の半年前、1999年6月に北海道釧路で開催された第23回北海道大会懇親会での宮里栄一先生（前列右から2番目）。",
       "zh": "辭世前半年（1999年6月），宮里榮一先生親赴北海道釧路出席第23屆北海道大會交流宴會（前排右起第二位）。",
@@ -1003,10 +1821,24 @@
     "category": "karate",
     "year": 1987,
     "era": "1980s",
-    "dateDisplay": { "ja": "1987年12月", "zh": "1987年12月", "en": "December 1987" },
-    "location": { "ja": "台湾（台北・中正紀念堂前 ※原書表記は「高尾」）", "zh": "臺灣（臺北・中正紀念堂前；原書誤印「高尾」）", "en": "Taipei, Taiwan (Chiang Kai-shek Memorial Hall; book prints '高尾')" },
-    "people": ["宮里栄一"],
-    "title": { "ja": "台湾・順道館親善旅行", "zh": "臺灣順道館親善訪問旅行", "en": "Jundokan Goodwill Tour to Taiwan" },
+    "dateDisplay": {
+      "ja": "1987年12月",
+      "zh": "1987年12月",
+      "en": "December 1987"
+    },
+    "location": {
+      "ja": "台湾（台北・中正紀念堂前 ※原書表記は「高尾」）",
+      "zh": "臺灣（臺北・中正紀念堂前；原書誤印「高尾」）",
+      "en": "Taipei, Taiwan (Chiang Kai-shek Memorial Hall; book prints '高尾')"
+    },
+    "people": [
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "台湾・順道館親善旅行",
+      "zh": "臺灣順道館親善訪問旅行",
+      "en": "Jundokan Goodwill Tour to Taiwan"
+    },
     "caption": {
       "ja": "1987年12月の順道館親善旅行。原書は「台湾・高尾」と記しているが、写真の背景は台北市の中正紀念堂である。",
       "zh": "1987年12月順道館臺灣親善訪問團合影。原書圖說印為「台湾・高尾」，惟建築物實為位於臺北市之中正紀念堂。",
@@ -1025,13 +1857,28 @@
     "category": "karate",
     "year": null,
     "era": "undated",
-    "dateDisplay": { "ja": "撮影年不詳（追悼文掲載）", "zh": "拍攝年份不詳（載於追悼文）", "en": "Date unrecorded (with tribute)" },
-    "location": { "ja": "沖縄（順道館）", "zh": "沖繩（順道館）", "en": "Okinawa (Jundokan)" },
-    "people": ["マイク・マンキュウソ", "宮里栄一"],
-    "title": { "ja": "マイク・マンキュウソ氏と宮里栄一先生", "zh": "麥可・曼庫索（Michael Mancuso）與宮里榮一先生", "en": "Michael Mancuso with Master Eiichi Miyazato" },
+    "dateDisplay": {
+      "ja": "撮影年不詳（追悼文掲載）",
+      "zh": "拍攝年份不詳（載於追悼文）",
+      "en": "Date unrecorded (with tribute)"
+    },
+    "location": {
+      "ja": "沖縄（順道館）",
+      "zh": "沖繩（順道館）",
+      "en": "Okinawa (Jundokan)"
+    },
+    "people": [
+      "マイク・マンキュウソ",
+      "宮里栄一"
+    ],
+    "title": {
+      "ja": "マイク・マンキュウソ氏と宮里栄一先生",
+      "zh": "麥可・曼庫索（Michael Mancuso）與宮里榮一先生",
+      "en": "Michael Mancuso with Master Eiichi Miyazato"
+    },
     "caption": {
       "ja": "追悼文『我が師／OUR SENSEI』（p.20）に添えられた、米国門弟マイク・マンキュウソ（Michael Mancuso）氏と宮里栄一先生の記念写真。",
-      "zh": "附錄於追悼文〈我師／OUR SENSEI〉（原書第20頁）之合照：美國弟子麥可・曼庫索（Michael Mancuso）與宮里榮一先生。",
+      "zh": "附錄於追悼文〈吾師／OUR SENSEI〉（原書第20頁）之合照：美國弟子麥可・曼庫索（Michael Mancuso）與宮里榮一先生。",
       "en": "Michael Mancuso (left) and Master Eiichi Miyazato (right), accompanying Mancuso's bilingual tribute 'Our Sensei' on p. 20 of the memorial volume."
     },
     "bookPage": "p. 20 (scan #22, bottom)",
