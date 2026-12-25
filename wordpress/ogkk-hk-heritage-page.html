@@ -33,7 +33,7 @@ position:relative;width:auto;max-width:none;margin-left:calc(50% - 50vw);margin-
 .esx-name i{display:block;font-style:normal;color:#b6c1e6;font-size:10.5px;letter-spacing:.14em;margin-top:3px;white-space:nowrap}
 .esx-hd .btn{padding:11px 24px;font-size:14px}
 .esx-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.15);scrollbar-width:none;-ms-overflow-style:none}
-.esx-menu::-webkit-scrollbar{display:none}
+.esx-menu::-webkit-scrollbar{display:none;width:0;height:0}
 .esx-menu a{color:#dbe2f5;font-size:13.5px;font-weight:600;padding:8px 15px;border-radius:999px;letter-spacing:.05em;white-space:nowrap;transition:.2s}
 .esx-menu a:hover{color:#fff;background:rgba(255,255,255,.13)}
 .esx-menu a.on{color:#1d1406;background:linear-gradient(135deg,#dcb96f,#bd9141);font-weight:700}
@@ -41,17 +41,21 @@ position:relative;width:auto;max-width:none;margin-left:calc(50% - 50vw);margin-
 .esx-soc a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;min-width:34px;min-height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.45);color:#fff;transition:.25s;flex-shrink:0}
 .esx-soc a:hover{border-color:#fff;background:rgba(255,255,255,.15);transform:translateY(-1px)}
 .esx-soc svg{width:17px;height:17px;fill:#fff;display:block}
-@media(max-width:560px){
-  .esx-hd-top{gap:10px}
-  .esx-brand{gap:8px}
-  .esx-logo{width:34px;height:34px;flex:0 0 34px}
-  .esx-gj{width:32px;height:32px;flex:0 0 32px}
-  .esx-name b{font-size:14.5px;letter-spacing:.1em}
-  .esx-name i{font-size:9px;letter-spacing:.04em}
-  .esx-hd .btn{padding:9px 15px;font-size:12.5px}
-  .esx-menu{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
-  .esx-menu a{padding:7px 12px;font-size:13px}
-  .esx-soc{display:none}
+@media(max-width:680px){
+  .esx-her,.esx-s,.esx-app,.esx-st,.esx-tr{scroll-margin-top:108px}
+  .esx .esx-hd .in{padding:8px 12px 6px}
+  .esx-hd-top{gap:8px;flex-wrap:nowrap}
+  .esx-vl{height:24px}
+  .esx-brand{gap:6px;flex:1 1 auto;min-width:0;overflow:hidden}
+  .esx-logo{width:28px;height:28px;flex:0 0 28px}
+  .esx-gj{width:26px;height:26px;flex:0 0 26px;border-radius:5px}
+  .esx-name{min-width:0;overflow:hidden}
+  .esx-name b{font-size:14px;letter-spacing:.1em;line-height:1.2}
+  .esx-name i{font-size:9.5px;letter-spacing:.03em;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .esx-hd .btn{padding:6px 12px;font-size:12px;letter-spacing:.03em;flex-shrink:0}
+  .esx-menu{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:2px;margin-top:6px;padding-top:6px;padding-bottom:1px;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 0%,#000 90%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 90%,transparent 100%)}
+  .esx-menu a{padding:5px 10px;font-size:12.5px;letter-spacing:.03em;flex-shrink:0}
+  .esx-soc{display:none !important}
 }
 
 /* Hero (matches ogkk-hk.org hero gradient & diamond badges) */
