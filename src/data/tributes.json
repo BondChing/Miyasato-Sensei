@@ -1,0 +1,632 @@
+[
+  {
+    "id": "iha-kousin",
+    "bookPage": 13,
+    "sourceImage": "#15",
+    "title": {
+      "ja": "想い出",
+      "zh": "回憶",
+      "en": "Memories"
+    },
+    "authors": [
+      {
+        "nameJa": "伊波 康進",
+        "nameZh": "伊波康進",
+        "romaji": "Iha Kousin",
+        "role": {
+          "ja": "沖縄剛柔流空手道協会会長",
+          "zh": "沖繩剛柔流空手道協會會長",
+          "en": "President, Okinawa Goju-ryu Karatedo Kyokai"
+        },
+        "portrait": "/images/portraits/author-iha-kousin.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "平成11年12月11日、突然！あまりにも突然の先生の冥府へのお旅立ちから、早2年の歳月が経ちました。こゝに先生の三年祭を催すにあたり、先生から戴いた意義ある御教示、並びに共に過した苦楽の思い出を偲び、報恩の誠を以って、先生との関りを掻い摘まんで書き記したいと思います。",
+        "昭和15年頃だったと記憶して居りますが、先生の一中時代の「エイチー」と空手柔道の猛者で所謂、「チューバー」と名声を馳せさせて居られた頃、一中だけでなく、吾が商業学校にまで、「エイチー」に憧れた、空手家を夢見て居るワンパクがずいぶん居りました。",
+        "ある日、“「エイチー」は毎日新県道（現国際通り）を登下校して居るよ！”との話を聞いて、ワンパク連が2、3人揃って牧志ウガンのムイ小の上に隠れて、遠目にも憧れの人の英姿を一目見んものと、一時間余も待ち伏せ？した事がありました。",
+        "時が経ち宮城長順先生の下に、正式に入門して暫く経った頃（昭和16年頃）、宮里栄一先生が入隊の為、台南師範を退かれて長順先生の下に帰って来られたのでありました。",
+        "長順先生から紹介され、初対面の挨拶を交わした時、（私としては初対面ではなかったつもり）、「しめたあ！」とほくそ笑んだものでした、それから連日、栄一先生に鍛えて戴く日々を送りました。学生の部の稽古が終えても帰らずに栄一先生の来られるのを待って、一般の先輩方に交って最終時間迄、鍛えて戴きました。栄一先生につっ飛ばされてはぶつかり、又つっ飛ばされると云う風に、それこそ想像もつかぬ位、きつい厳しい鍛え方乍らも、希望に満ちた鍛練が毎日続きました。しかしあまりにも力の差があり過ぎて、“これで私に空手の本物の修行が出来るだろうか？”と不安で意気消沈し、思い余って長順先生に「ワーガン空手、ナイビーがヤーサイ」申し上げた処、長順先生は笑みを浮べ乍ら、「お前にはお前の生かすべき能力があるのではないか！その能力を百％生かし切れれば、それで良いではないか！」と励ましの御教示戴き、正に暗中に光明と云った感じがし、翌日から気を取り直して栄一先生がビックリされる位にぶつかって行って稽古をつけて戴く様になり、凡て1年余り、それこそ血の滲む様な連夜の稽古のお陰で何とか日の目を見る様になりました。",
+        "お陰で長順先生からも認めて戴ける様になり、昭和17年の数回に亘る政府高官の御前で諸先生方に交り中学生として個人演武を御高覧に入れる栄に浴する事が出来ました。その頃、栄一先生始め先輩の方々は殆んど軍隊に行かれて若者では私共しか残って居なかった関係もありましたが、有難い極みでした。今日の私があるのは、第一に宮城長順先生、第二に宮里栄一先生のお陰であると常々肝に銘じて居る次第です。",
+        "昭和28年、長順先生急逝後、長順先生宅の庭道場で後継者として宮里栄一先生が指導に当られた時、亦昭和44年、沖縄剛柔流空手道協会、設立以来、県外、国外の指導行にもお供し、宮里先生の補佐役として、微力乍ら盡させて戴き、陰に陽に御指導を賜りまして此処迄育てゝ下さった御恩は決して忘れません。",
+        "これからは、これ迄の御恩に報いるべく後輩の指導育成に力めて行く所存であります。"
+      ],
+      "zh": [
+        "平成十一年（一九九九年）十二月十一日，先生驟然赴冥，轉眼已屆兩載。值此舉辦先生三回忌法事之際，緬懷昔日聆受之珍貴教誨，以及共同度過之甘苦歲月，謹懷報恩之赤誠，將與先生結緣之往事略述於此。",
+        "猶記昭和十五年（一九四〇年）左右，先生就讀沖繩縣立第一中學（一中），以「エイチー」（Eichii）之名聞名遐邇，乃是空手與柔道兼擅之猛將，堪稱眾口相傳之「チューバー」（沖繩語：強者、好漢）。彼時不僅一中，就連我所就讀之商業學校，亦有不少憧憬「エイチー」、懷抱空手家夢想之頑皮少年。",
+        "某日聽聞：「『エイチー』每天都走新縣道（今國際通）上下學呢！」我們兩三個頑童便結伴躲在牧志御嶽的小山丘上，只為遠遠一睹心中偶像之英姿，竟足足「埋伏」了一個多小時。",
+        "光陰荏苒，待我正式拜入宮城長順先生門下後不久（昭和十六年［一九四一年］前後），宮里榮一先生因入伍服役而自台南師範學校返鄉，回到長順先生身邊。",
+        "經長順先生引見、彼此行初見之禮時（於我而言倒並非初見），心中暗自竊喜：「太好了！」自此便日復一日受榮一先生親自錘鍊。每當學生部練習結束，我總留守道場等候榮一先生到來，混在成人師兄群中一路練到最後一刻。被榮一先生撞飛了再衝上去、衝上去又再撞飛，如此周而復始；那般嚴酷之程度簡直難以想像，卻每日都洋溢著希望。然而彼此實力懸殊過甚，我漸生不安與氣餒，暗想：「憑我這樣，真能修得真正的空手嗎？」情急之下，便以沖繩方言向長順先生訴苦：「像我這般的空手，當真練得成嗎？」長順先生聞言微笑，勉勵我道：「你不是自有屬於你的長處嗎？只要能將自身能力發揮到百分之百，便已足夠！」這番教示宛如暗夜明燈。翌日我便重振精神，奮力迎上，令榮一先生都大感驚訝；就這般歷經一年有餘、每晚近乎泣血之苦修，終於得以稍見曙光。",
+        "蒙此鍛鍊，我也獲長順先生肯定，於昭和十七年（一九四二年）間，數度得以中學生之身列席諸位前輩之間，在政府高官面前單獨演武獻藝，誠屬無上榮幸。雖說當時以榮一先生為首之師兄們大多應召從軍，年輕輩僅餘我等數人，然能獲此機緣，實感銘五內。今日之我能有所成就，首賴宮城長順先生，次賴宮里榮一先生之栽培，此恩我常銘刻於心。",
+        "昭和二十八年（一九五三年）長順先生驟逝後，宮里榮一先生以繼承者身分在長順先生宅邸之庭園道場主持指導；又自昭和四十四年（一九六九年）沖繩剛柔流空手道協會成立以來，我常隨行赴縣外與海外指導，忝任榮一先生助手，略盡綿薄之力。承蒙先生無論台前幕後悉心提攜、培育至今日之大恩，我永誌不忘。",
+        "今後我當秉持報恩之心，竭力投身後進之指導與培育。"
+      ],
+      "en": [
+        "Two years have quickly passed since December 11, 1999, when Sensei departed so suddenly—far too suddenly—for the world beyond. On this occasion of his third-year memorial observance, I wish to recall the meaningful teachings he bestowed upon me and the joys and hardships we shared, setting down in brief the story of our bond out of a sincere heart of gratitude.",
+        "As I recall, around 1940, when Sensei was known as “Eichii” during his days at First Middle School, he had already made a formidable name for himself in both karate and judo as a true chūbā—an Okinawan word for a powerhouse fighter. Not only at First Middle School, but even over at my Commercial School, there were plenty of rascally boys who admired “Eichii” and dreamed of becoming karateka.",
+        "One day, hearing that “Eichii walks along the New Prefectural Road (now Kokusai Street) to and from school every day!”, two or three of us mischievous lads hid atop the little hillock of Makishi Ugan (sacred grove) and lay in “ambush” for over an hour, hoping just to catch a distant glimpse of the hero we looked up to.",
+        "Time passed, and shortly after I formally became a student under Sensei Chojun Miyagi (around 1941), Sensei Eiichi Miyazato left Tainan Normal School to enlist in the military and returned to train once again under Sensei Miyagi.",
+        "When Sensei Miyagi introduced us and we exchanged greetings as though meeting for the first time (though for my part it hardly felt like the first!), I chuckled to myself, “I’ve got him now!” From that day onward, I spent day after day being forged by Sensei Eiichi Miyazato. Even after the student session ended, I stayed behind without going home, waiting for Sensei Miyazato to arrive so that I could join the senior adult students and train straight through to the very last hour. He sent me flying and I charged back in, only to be sent flying once again. It was unimaginably harsh and grueling training, yet every single day was filled with hope. Still, the gap between our strength was so vast that I grew anxious and discouraged, wondering, “Can I ever truly study real karate like this?” Overwhelmed, I confessed to Sensei Chojun Miyagi in Okinawan dialect: “Wāgan karate, naibī ga yāsai?” (“With karate like mine, can I possibly make it?”). Smiling gently, Sensei Miyagi encouraged me: “Do you not have your own abilities to bring to life? If you give one hundred percent of what you have, isn’t that enough?” His words struck me like a light in the dark. The very next day I rallied my spirits and threw myself into practice with such ferocity that even Sensei Miyazato was startled. After more than a full year of nightly training so fierce it felt as though blood would seep through, I finally began to see the light of day.",
+        "Thanks to that forging, Sensei Miyagi came to recognize my efforts, and in 1942 I had the great honor, while still a middle school student, of performing an individual demonstration alongside senior instructors before visiting government dignitaries on several occasions. In truth, most of the older seniors, including Sensei Miyazato, had by then gone off to the military leaving only us youngsters behind, yet it remains a blessing beyond measure. I always keep engraved in my heart that whatever I am today I owe first to Sensei Chojun Miyagi, and second to Sensei Eiichi Miyazato.",
+        "After Sensei Miyagi’s sudden passing in 1953, when Sensei Eiichi Miyazato assumed instruction as his successor in the garden dojo of the Miyagi residence—and again since the founding of the Okinawa Goju-ryu Karatedo Kyokai in 1969—I accompanied him on teaching trips outside Okinawa and overseas, serving in my humble way as his assistant. I shall never forget the debt of gratitude I owe him for guiding and raising me, both openly and behind the scenes, to where I stand today.",
+        "Going forward, I am determined to devote myself to instructing and nurturing the generations to follow, so that I may repay in some measure all that he gave to me."
+      ]
+    },
+    "excerpt": {
+      "ja": "今日の私があるのは、第一に宮城長順先生、第二に宮里栄一先生のお陰であると常々肝に銘じて居る次第です。",
+      "zh": "今日之我能有所成就，首賴宮城長順先生，次賴宮里榮一先生之栽培，此恩我常銘刻於心。",
+      "en": "I always keep engraved in my heart that whatever I am today I owe first to Sensei Chojun Miyagi, and second to Sensei Eiichi Miyazato."
+    },
+    "relatedPhotoIds": [
+      "karate-1954-01-with-iha",
+      "karate-1957-01-old-dojo-iha",
+      "ch2-1955-01-miyagi-memorial-group",
+      "karate-1997-01-18th-ogkk-panel"
+    ]
+  },
+  {
+    "id": "miyazato-yoshihiro",
+    "bookPage": 14,
+    "sourceImage": "#16",
+    "title": {
+      "ja": "父の思い出",
+      "zh": "追憶父親",
+      "en": "Memories of My Father"
+    },
+    "authors": [
+      {
+        "nameJa": "宮里 善博",
+        "nameZh": "宮里善博",
+        "romaji": "Miyazato Yoshihiro",
+        "role": {
+          "ja": "順道館 宮里空手道場館長",
+          "zh": "順道館 宮里空手道場館長",
+          "en": "Director, Jundokan Miyazato Karate Dojo"
+        },
+        "portrait": "/images/portraits/author-miyazato-yoshihiro.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "父は、一昨年夏頃に体調を崩し、一旦は退院したものの再び11月に倒れ入院、しばらく後に帰らぬ人となってしまった。なまじ体が頑健なために自信があったのか、また、空手人生を貫いてきた人だけに、多少の痛みを我慢していたせいか、病院とは縁がなく、気を失うまで自分から入院するとは言わない人であった。体のことには、特に頑固で周りが言っても聞かないことが、死を早めることになってしまったのか。私も早めの診察等を強く勧めなかったことが悔やまれる。病床でも励ます立場の私を、逆に「仕事はどうか、そうか忙しいか、がんばれ」と励ましてくれた言葉がまだ頭から離れない。",
+        "私の記憶では、小学校2年から空手道場の一角での家族生活であった。父は、警察官として職場で柔道・空手を教え、帰宅してからも弟子に空手を教えるという生活のため、家族の会話も少なく、それが、なおさらその存在を大きく重いものにしていた。そういう父の存在と、なまじ道場で暮らしていたせいか、小学・中学・高校と道場で空手の稽古をするものの、少年期の父への反抗心もあり、本気で取り組むには至らなかった。大学へ行くため沖縄を離れて、18年間は本土での暮らしで、沖縄に帰ってからは一緒に生活していたが、父は、相変わらずの空手一筋で、早朝に稽古し、夜には道場の二階で弟子・友人と酒を酌み交わし談笑していた、多くの弟子たちに囲まれて充実した晩年を送ったことと思う。早朝稽古には、なぜか母も健康のためと称して、いっしょに？体操をしていたのが不思議な光景であった。",
+        "私としては、父に対する孝行はほとんどできなかったが、剛柔流空手の同門の志とともに、父の残した順道館を、少しでも長く続けていくことでそれに代えようと思っている。"
+      ],
+      "zh": [
+        "父親於前年夏季身體不適，一度出院，然十一月再度病倒入院，未幾便與世長辭。或許仗著素來體格強健，又或許一生貫徹空手之道，慣於隱忍些許疼痛，他平日從不沾醫院，直到昏厥前絕口不肯主動住院。在身體健康這件事上，他格外固執，旁人怎麼勸也不聽，莫非因此加速了離去？我也深感懊悔，當初未曾更堅決地催他及早診療。即便在病榻之上，本該由我寬慰鼓勵他，反倒是他勉勵我：「工作還好嗎？這樣啊，很忙嗎？加油啊！」那句話至今仍縈繞在我腦海。",
+        "在我的記憶裡，自小學二年級起，全家人便棲身於空手道場的一隅。父親身為警官，上班時教授柔道與空手，返家後又繼續教導弟子空手，家裡鮮少閒話家常；正因如此，他在我心中越發顯得高大而厚重。或許正是面對這樣的父親，加上本身就住在道場裡，小學、中學、高中雖也在道場跟著練空手，卻懷著少年對父親的叛逆心理，始終未能全心投入。後來為了升學離開沖繩，在日本本土生活了十八載，返沖後才再度同住。父親依舊一心撲在空手上，清晨獨自練習，入夜則在道場二樓與弟子摯友對酌談笑。想來在眾多弟子圍繞下，他的晚年應當十分充實。清晨練功時，母親不知為何總以養生為名，「一起」做起體操來，那倒是一幅奇妙的畫面。",
+        "對我而言，昔日幾乎未能對父親盡多少孝道；今後唯願與剛柔流空手同門諸志士一道，讓父親留下的順道館盡可能長久地傳承下去，聊以告慰他在天之靈。"
+      ],
+      "en": [
+        "My father fell ill around the summer of the year before last; though he was briefly discharged from the hospital, he collapsed again in November, was readmitted, and passed away not long afterward. Perhaps because he had been blessed with such a robust constitution—or because, having lived his entire life through karate, he simply endured minor pain—he had nothing to do with hospitals and would never agree to be admitted until he actually lost consciousness. He was especially stubborn about his own body and deaf to those around him; I sometimes wonder if that hastened his passing. I regret that I did not press him harder to see a doctor earlier. Even as he lay in his hospital bed, when I should have been the one cheering him on, it was he who encouraged me instead: “How is work? I see, busy, are you? Keep at it.” Those words still refuse to leave my mind.",
+        "In my memories, from the second grade of elementary school onward, our family lived in a corner of the karate dojo. As a police officer, my father taught judo and karate at work, and after coming home he went right back to teaching karate to his students. Because of that life, there was little conversation at home, which made his presence feel all the larger and weightier. Living right inside the dojo under such a father, I did train there through elementary school, middle school, and high school—yet with a boy’s rebelliousness toward his father, I never threw myself into it wholeheartedly. I left Okinawa for university and spent eighteen years living on the mainland. After returning to Okinawa, we lived together again, and my father was as single-minded about karate as ever: training early in the morning, and in the evenings pouring drinks and laughing with his students and friends on the second floor of the dojo. Surrounded by so many disciples, I believe he spent fulfilling later years. Strangely enough, during those early-morning sessions, my mother too would join in—claiming it was for her health—doing calisthenics alongside him, which made for a curious sight.",
+        "I feel that I was scarcely able to show my father proper filial devotion while he lived. Together with the dedicated fellowship of Goju-ryu karate, I hope to offer in its place my effort to keep the Jundokan that my father left behind alive for as long as possible."
+      ]
+    },
+    "excerpt": {
+      "ja": "剛柔流空手の同門の志とともに、父の残した順道館を、少しでも長く続けていくことでそれに代えようと思っている。",
+      "zh": "唯願與剛柔流空手同門諸志士一道，讓父親留下的順道館盡可能長久地傳承下去，聊以告慰他在天之靈。",
+      "en": "Together with the dedicated fellowship of Goju-ryu karate, I hope to keep the Jundokan that my father left behind alive for as long as possible."
+    },
+    "relatedPhotoIds": [
+      "family-1966-01-old-dojo-garden",
+      "family-1994-01-wife-kikuchi-award",
+      "karate-1970-01-new-dojo-completion"
+    ]
+  },
+  {
+    "id": "miyahira-katsuya",
+    "bookPage": 15,
+    "sourceImage": "#17",
+    "title": {
+      "ja": "追悼のことば",
+      "zh": "追悼辭",
+      "en": "Words of Condolence"
+    },
+    "authors": [
+      {
+        "nameJa": "宮平 勝哉",
+        "nameZh": "宮平勝哉",
+        "romaji": "Miyahira Katsuya",
+        "role": {
+          "ja": "沖縄県空手道連盟顧問",
+          "zh": "沖繩縣空手道聯盟顧問",
+          "en": "Advisor, Okinawa Prefecture Karatedo Federation"
+        },
+        "portrait": "/images/portraits/author-miyahira-katsuya.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "本日、故宮里栄一先生の三回忌追悼演武大会が開催されるに当り心から哀悼の意を表します。",
+        "先生は、空手界の重鎮であり、これから先生のご活躍が期待された矢先に急逝されましたことは、空手界にとっても大きな損失であり、残念であります。",
+        "先生は、沖縄県空手道連盟の会長を永年務められ、多くの業績を残されたのでありますが、特に沖縄で開催された海邦国体では理事長として活躍され、空手道を優勝させたことは、空手道発祥の地としての面目を保つことができました。",
+        "次に恩師宮城長順先生とその師東恩納寛量先生の顕彰碑を那覇市松山公園に建立したことは、大変苦労の結果実現したと聞いている。",
+        "先生は、その業績が認められ、平成6年には日本武道協議会から武道功労賞を受け、更に平成9年には那覇市政功労賞を受けられました。",
+        "先生と小生は、全日本空手道連盟の相談役として毎年国体に参加してきたのであるが、先生逝去後は一人で行く気にもならず参加していません。",
+        "本日の追悼演武大会には、米国出張中のため参加できませんが、遥か米国の空から本大会のご成功と剛柔流空手道のご発展を祈念し、追悼のことばといたします。"
+      ],
+      "zh": [
+        "今日值故宮里榮一先生三回忌追悼演武大會隆重舉行之際，謹致最深切之哀悼。",
+        "先生乃空手界泰斗重鎮，正當眾人殷盼先生繼續施展抱負之際驟然離世，實乃空手界莫大之損失，令人不勝惋惜。",
+        "先生長年擔任沖繩縣空手道聯盟會長，建樹良多；尤於沖繩舉辦之「海邦國體」（沖繩國民體育大會）期間，以理事長身分運籌帷幄，率領沖繩空手道勇奪優勝，克盡空手道發源地之榮光。",
+        "復聞先生為恩師宮城長順先生與其師東恩納寬量先生於那霸市松山公園建立顯彰碑一事，歷盡千辛萬苦方得實現。",
+        "先生之卓越功績廣獲肯定，平成六年（一九九四年）榮獲日本武道協議會頒發武道功勞賞，更於平成九年榮膺那霸市政功勞賞。",
+        "昔日先生與鄙人身為全日本空手道聯盟相談役，每年皆聯袂出席國民體育大會；自先生仙逝以來，我再無興致獨自前往，至今未曾再出席。",
+        "今日追悼演武大會適逢鄙人赴美公幹，未克親臨參與，謹於遙遠之美國天空下，祈願本大會圓滿成功、剛柔流空手道昌隆發展，聊以為追悼之辭。"
+      ],
+      "en": [
+        "On this day, as the third-year memorial demonstration is held for the late Sensei Eiichi Miyazato, I offer my heartfelt condolences.",
+        "Sensei was a towering pillar of the karate world, and his sudden passing just when so much more was hoped of him is a tremendous loss and a source of deep sorrow for all of us.",
+        "He served for many years as President of the Okinawa Prefecture Karatedo Federation and left behind countless achievements. Above all, during the Kaiho Kokutai (National Sports Festival) hosted in Okinawa, he distinguished himself as Chief Director and led the karate team to overall victory—upholding the honor of the birthplace of karate.",
+        "I have also heard what great hardship and persistence it took to realize the monument erected in Matsuyama Park, Naha, honoring his teacher, Sensei Chojun Miyagi, and Sensei Miyagi’s teacher, Sensei Kanryo Higaonna.",
+        "In recognition of these contributions, he received the Budo Meritorious Award from the Nippon Budo Council in 1994 (Heisei 6), and further received the Naha Municipal Distinguished Service Award in Heisei 9 (1997).",
+        "Sensei and I used to attend the National Sports Festival together every year as advisors to the Japan Karatedo Federation; since his passing, I have not felt the heart to go alone and have stopped attending.",
+        "Although business travel in the United States prevents me from attending today’s memorial demonstration in person, from beneath the distant American sky I pray for the success of this gathering and the continued flourishing of Goju-ryu karate, offering these words in remembrance."
+      ]
+    },
+    "excerpt": {
+      "ja": "先生と小生は、全日本空手道連盟の相談役として毎年国体に参加してきたのであるが、先生逝去後は一人で行く気にもならず参加していません。",
+      "zh": "昔日先生與鄙人身為全日本空手道聯盟相談役，每年皆聯袂出席國民體育大會；自先生仙逝以來，我再無興致獨自前往。",
+      "en": "Sensei and I used to attend the National Sports Festival together every year; since his passing, I have not felt the heart to go alone."
+    },
+    "relatedPhotoIds": [
+      "karate-1987-01-kaiho-miyahira",
+      "karate-1987-02-kaiho-kokutai-officials",
+      "karate-1988-04-35th-miyahira-tasaki"
+    ],
+    "editorNote": {
+      "ja": "文中では那覇市政功労賞を「平成9年」（1997年）と記していますが、p.26の年譜およびp.30掲載の表彰状原本はいずれも「平成八年五月二十日」（1996年5月20日）となっています。",
+      "zh": "文中記那霸市政功勞賞頒於「平成九年」（一九九七年），然第二十六頁年譜及第三十頁獎狀原件均載明為「平成八年五月二十日」（一九九六年五月二十日）。原文照錄不改。",
+      "en": "The essay dates the Naha Municipal Distinguished Service Award to Heisei 9 (1997), whereas both the biography (p. 26) and the actual certificate reproduced on p. 30 record May 20, 1996 (Heisei 8). The printed text is preserved verbatim."
+    }
+  },
+  {
+    "id": "iraha-choketu",
+    "bookPage": 16,
+    "sourceImage": "#18",
+    "title": {
+      "ja": "追善の辞",
+      "zh": "追善辭",
+      "en": "Memorial Tribute"
+    },
+    "authors": [
+      {
+        "nameJa": "伊良波 長傑",
+        "nameZh": "伊良波長傑",
+        "romaji": "Iraha Choketu",
+        "role": {
+          "ja": "沖縄県空手道連盟副会長",
+          "zh": "沖繩縣空手道聯盟副會長",
+          "en": "Vice President, Okinawa Prefecture Karatedo Federation"
+        },
+        "portrait": "/images/portraits/author-iraha-choketu.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "雲を凌いで帝々とそびえる樹木、高くそそり立つ幹、広がる枝にもまさるどっしりと逞しい根があってこそ、どんな暴風や豪雨にもたじろぐことがない。宮里先生は正に大木の根のように盤石で、曲がったことが嫌いな清廉潔白で、一日確信をもって決めた事柄については他人の助言には妥協せず、決定する頑固一徹主義に徹した面もあった。",
+        "60有余年も空手道一筋に精進し、警察学校でも空手、柔道の教師として懸命に指導し、貢献なされ、空手道の真髄を極め、多くの武道家より人望を一身に集めた人物である。",
+        "先生とは終戦直後みなと村楚辺に定住していた時代からの長年にわたる交誼を賜っていた。常に気迫充実し頑健であった先生の突然の逝去に接し、大きなダメージをうけた。",
+        "なかんずく今でも脳裏に焼きついている教訓は「伊良波さん常に謙虚にして礼儀を重じ武道精神を念頭におき、青少年の健全育成のため頑張って下さい」といわれた事である。",
+        "7月29日の県立武道館における宮里栄一先生の三年忌に際し、追善空手道演武大会が盛大に開催されることにあたり、先生が長年にわたり空手道発展普及、青少年健全育成のため尽力され貢献されたことは、筆舌につくせない大きな功績である。当日は海外からも数多の門弟が参加するとの由、欣悦の極みに浴しています。"
+      ],
+      "zh": [
+        "凌雲參天之巨樹，唯因擁有遠勝高聳樹幹與繁茂枝葉之堅實深根，方能無懼於任何狂風暴雨。宮里先生正如大樹之根般穩如磐石，為人清廉耿直、疾惡如仇；凡經深思確信而決斷之事，絕不因旁人進言而妥協，亦有其貫徹到底之剛毅脾性。",
+        "先生六十餘年來專心致志於空手道，亦於警察學校竭誠擔任空手、柔道教官，貢獻卓著，既窮究空手道真髓，復深獲眾多武道家敬重。",
+        "自戰後初期定居於「港村楚邊」（Minatomura Sobe）之歲月起，我便有幸與先生締交多年。素來氣魄飽滿、身體硬朗之先生驟然辭世，令我深受打擊。",
+        "尤令我至今仍銘記腦海之訓勉，乃是先生當年叮囑：「伊良波先生，請始終保持謙虛，重視禮儀，心懷武道精神，為青少年的健全成長繼續努力。」",
+        "適逢七月二十九日於沖繩縣立武道館舉行宮里榮一先生三回忌追善空手道演武大會，先生長年致力於空手道之推廣發展與青少年健全培育，功績之大實非筆墨所能形容。欣聞當日海外亦有眾多門生蒞臨參與，實感無限歡慰。"
+      ],
+      "en": [
+        "Only when a towering tree rising into the clouds rests upon roots sturdier and deeper than even its lofty trunk and spreading branches can it stand unshaken through every tempest and downpour. Sensei Miyazato was truly as unyielding as the roots of a great tree—upright, spotless in integrity, intolerant of anything crooked, and possessing a steadfast, single-minded resolve that refused to compromise on any decision once he had arrived at it with conviction.",
+        "For more than sixty years he devoted himself wholly to karatedo, also serving diligently as a karate and judo instructor at the police academy. Having mastered the very essence of karatedo, he commanded the deep respect and admiration of countless martial artists.",
+        "I was blessed with a long friendship with Sensei dating back to the years just after the war, when we resided in Sobe, Minatomura. Learning of the sudden passing of a man who had always been so vigorous, spirited, and robust came as a heavy blow.",
+        "Above all, the admonition still etched vividly in my memory is what he once told me: “Mr. Iraha, always remain humble, value courtesy, keep the spirit of budo foremost in your mind, and keep working hard for the wholesome upbringing of our youth.”",
+        "On the occasion of the third-year memorial demonstration to be grandly held at the Okinawa Prefectural Budokan on July 29 in honor of Sensei Eiichi Miyazato, the immense contributions he made over so many years to spreading karatedo and nurturing young people are beyond words to describe. Hearing that numerous disciples will attend even from overseas fills me with the deepest joy."
+      ]
+    },
+    "excerpt": {
+      "ja": "「伊良波さん常に謙虚にして礼儀を重じ武道精神を念頭におき、青少年の健全育成のため頑張って下さい」",
+      "zh": "「伊良波先生，請始終保持謙虛，重視禮儀，心懷武道精神，為青少年的健全成長繼續努力。」",
+      "en": "“Mr. Iraha, always remain humble, value courtesy, keep the spirit of budo foremost in your mind, and keep working hard for the wholesome upbringing of our youth.”"
+    },
+    "relatedPhotoIds": [
+      "work-1971-01-police-academy",
+      "train-1950-01-judo-tournament"
+    ],
+    "editorNote": {
+      "ja": "原本1段落目の「帝々と」は「亭々と」、「一日確信」は「一旦確信」、4段落目の「重じ」は「重んじ」の誤植・表記ゆれと思われますが、原文のまま採録しています。",
+      "zh": "原書第一段「帝々と」當為「亭々と」（巍然高聳貌）、「一日確信」當為「一旦確信」；第四段「重じ」當為「重んじ」之簡略或誤植。日文原文忠實錄入，中英譯文依文意譯出。",
+      "en": "In paragraph 1, “帝々と” appears to be a typesetting slip for “亭々と” (towering loftily), and “一日確信” for “一旦確信” (once convinced); in paragraph 4, “重じ” stands for “重んじ”. The original printed Japanese is preserved verbatim."
+    }
+  },
+  {
+    "id": "tokeshi-kinjyo",
+    "bookPage": 17,
+    "sourceImage": "#19",
+    "title": {
+      "ja": "友を偲ぶ",
+      "zh": "懷念故友",
+      "en": "Remembering a Friend"
+    },
+    "authors": [
+      {
+        "nameJa": "渡慶次 真榮",
+        "nameZh": "渡慶次真榮",
+        "romaji": "Tokeshi shinei",
+        "role": {
+          "ja": "友人",
+          "zh": "摯友",
+          "en": "Friend"
+        },
+        "portrait": "/images/portraits/author-tokeshi-shinei.webp"
+      },
+      {
+        "nameJa": "金城 棟正",
+        "nameZh": "金城棟正",
+        "romaji": "Kinjyo Tousei",
+        "role": {
+          "ja": "友人",
+          "zh": "摯友",
+          "en": "Friend"
+        },
+        "portrait": "/images/portraits/author-kinjyo-tousei.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "未だ信じられない気持ちです。「はい真栄」と呼びかけられる様な錯覚をさえおこします。自分のことより友人の健康の心配ばかりして居りました。私も幾度世話になった事か。他人の事より以上に自分自身の体に留意して居れば、こんなに早く先に逝くことはなかったと心から悔やまれてならない。",
+        "思えば私が1ヶ月近く若狭のH医院に入院した時、社長を任されて居た運輸会社の事務所から休日を含めて毎朝欠かさず新聞を持って来てくれた。普通では考えられない気の配りを身に沁みて今更の如く感じられてならない。交友のお陰で道場の行事に便乗して台湾、大阪、京都等旅行させて貰った。交友の広さで楽しい想い出として残って居ります。亡くなって最も淋しい思いをして居るのは金城棟正氏ではなかろうか。",
+        "幼い時からの永い付き合いであり、亡くなる直前まで毎朝、末吉の自宅に迎えに行き、午前中を利用してあちこちドライブしたらしい。晩は晩で一杯、兄弟以上の言葉どおり刎頸（フンケイ）の交りだったと思う。棟正氏は、せめて85歳位まで一緒に生きて欲しかったと時々愚痴をこぼして居ります。",
+        "沖映の宮城嗣吉社長も栄一氏を非常に信頼して居り、時々消息を尋ねられたりしたが、同氏も6月3日に亡くなった。今頃は、天国で会っているかもしれません。",
+        "私達友人の大半も逝ってしまった。向こうで皆揃ってどんな話をして居るだろうか。",
+        "何時の日か又逢う日をたのしみに、それまで冥福を祈るばかりである。"
+      ],
+      "zh": [
+        "至今仍感到難以置信，甚至不時產生錯覺，彷彿又聽見他喚著：「喂，真榮！」他總是牽掛朋友的健康更甚於自己，我也曾蒙他照料過無數回。若他能像關心別人一樣多留意自己的身體，定不致如此早早先行離去，思之令人痛惜不已。",
+        "回想昔日我在若狹的H醫院住院近一個月時，他從自己擔任社長的運輸公司辦公室出發，包括假日亦不間斷，每天早晨必為我送來報紙。這份尋常難得之體貼，如今回想更覺刻骨銘心。託這段情誼之福，我也曾順道隨道場活動同遊台灣、大阪、京都等地。他交遊廣闊，為我們留下了許多歡快回憶。而在他離世後最感孤寂之人，想來莫過於金城棟正先生吧。",
+        "二人自幼相識、情誼深厚，據聞直到臨終前不久，金城先生仍每朝前往末吉住處接他，趁著上午驅車四處兜風；入夜則共酌一杯，可謂勝似親兄弟、名副其實之「刎頸之交」。棟正先生至今仍不時感嘆，盼能與他攜手至少活到八十五歲左右。",
+        "沖映的宮城嗣吉社長亦極為信賴榮一先生，生前不時打聽他的近況；然嗣吉社長也已於六月三日仙逝。此時此刻，他們或許已在天國重逢了吧。",
+        "我們這群老友多半已陸續辭世。齊聚在彼端的他們，此刻又在聊些什麼呢？",
+        "期待他日重逢之際，在此之前，唯願故友安息冥福。"
+      ],
+      "en": [
+        "I still cannot bring myself to believe it. I even catch myself imagining I hear him call out, “Hey, Shinei!” He worried more about his friends’ health than about his own, and I lost count of how many times I was indebted to his care. I am filled with deep regret that had he only watched over his own body as attentively as he looked after others, he would never have gone ahead of us so soon.",
+        "I still remember how, when I was hospitalized for nearly a month at Clinic H in Wakasa, he came straight from the office of the transport company he headed to bring me the morning newspaper every single day without fail, holidays included. That kind of thoughtfulness, rare in ordinary life, touches me even more deeply now in hindsight. Thanks to our friendship, I was also able to tag along on dojo trips to Taiwan, Osaka, Kyoto, and elsewhere. Through the breadth of his friendships, he left behind so many joyful memories. Surely no one feels his absence more keenly than Mr. Tousei Kinjyo.",
+        "They were lifelong companions from childhood. I am told that right up until shortly before his passing, Mr. Kinjyo picked him up every morning at his home in Sueyoshi and spent the forenoon driving about here and there; in the evenings they shared a drink together—closer than brothers, truly a friendship unto death (funkei no majiwari). Mr. Kinjyo sometimes murmurs wistfully that he wishes they could have lived on together until at least eighty-five.",
+        "President Shikichi Miyagi of Okiei also placed deep trust in Eiichi and used to ask after him from time to time; he too passed away on June 3. Perhaps the two of them are meeting again in heaven right now.",
+        "Most of our circle of friends have already passed on. I wonder what stories they are all sharing together on the other side.",
+        "Looking forward to the day we meet again, until then I can only pray for his peaceful repose."
+      ]
+    },
+    "excerpt": {
+      "ja": "晩は晩で一杯、兄弟以上の言葉どおり刎頸（フンケイ）の交りだったと思う。",
+      "zh": "入夜則共酌一杯，可謂勝似親兄弟、名副其實之「刎頸之交」。",
+      "en": "In the evenings they shared a drink together—closer than brothers, truly a friendship unto death."
+    },
+    "relatedPhotoIds": [
+      "karate-1987-03-taiwan-goodwill",
+      "karate-1990-01-kina-kinjyo",
+      "karate-1995-02-kinjyo-iha"
+    ],
+    "editorNote": {
+      "ja": "渡慶次真榮・金城棟正両氏の連名で掲載されていますが、本文は渡慶次真榮氏の視点から故人と金城棟正氏との交友を描いています。ローマ字表記は原本通り「Tokeshi shinei」「Kinjyo Tousei」としています。",
+      "zh": "本篇由渡慶次真榮與金城棟正兩位連名刊登，內文係以渡慶次真榮之視角記述故友與金城棟正之深交。羅馬字依原書印製寫作「Tokeshi shinei」、「Kinjyo Tousei」。",
+      "en": "Jointly credited to both Tokeshi shinei and Kinjyo Tousei, the essay is narrated in the first-person voice of Shinei Tokeshi reflecting on his and Tousei Kinjyo’s lifelong friendship with Sensei Miyazato. Printed romanizations (“Tokeshi shinei”, “Kinjyo Tousei”) are preserved verbatim."
+    }
+  },
+  {
+    "id": "muramatu-masataka",
+    "bookPage": 18,
+    "sourceImage": "#20",
+    "title": {
+      "ja": "故宮里栄一先生との出会い",
+      "zh": "與故宮里榮一先生之相遇",
+      "en": "My Encounter with the Late Sensei Eiichi Miyazato"
+    },
+    "authors": [
+      {
+        "nameJa": "村松 真孝",
+        "nameZh": "村松真孝",
+        "romaji": "Muramatu Masataka",
+        "role": {
+          "ja": "栄道館館長",
+          "zh": "榮道館館長",
+          "en": "Director, Eidokan"
+        },
+        "portrait": "/images/portraits/author-muramatu-masataka.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "昭和41年、沖縄がまだ日本に復帰していない頃、私は初めて沖縄に来ました。静岡県から来た私には、ローマ字の看板、見る物、食べる物等すべてが刺激的でまるで外国に来たような思いでした。",
+        "来沖の目的は空手の修業で、故宮里栄一先生の道場・順道館に入門が許可され、毎朝夕稽古を続けることになりました。当時も稽古は厳しく、又毎日が道場の拭き掃除、トイレの清掃等は門下生が数名集まれば、道場の日課でもありました。その厳しさが何回となく故郷に帰りたいと、私を動向させる日々でした。",
+        "厳しい稽古を続けやっと初段の昇段審査を受験し認定された時の喜びは、生涯忘れることは出来ません。また、門下生との親交も厚くなり、以来今日までお付き合いをさせていただいております。",
+        "喜ばしいことに、昭和45年順道館道場が新築され、それに伴い故宮里栄一先生が「村松君は道場の2階に宿泊しなさい」と言葉を掛けて下さったので、それから道場の2階で寝起きをすることになりました。この日から日々の稽古はより厳しさを増して、朝夕と稽古をさせていただきました。毎朝の道場の掃除、夜の門限等、本当に厳しさは増すばかりでした。",
+        "34年間、沖縄で「沖縄剛柔流空手道」を学び、併せてこと私があるのも、故宮里栄一先生との出会いがあったからだと想い常々感謝しております。先生からは空手ばかりでなく、いかに人生を自然体に生きるかを言葉でなく、先生の背中を拝見しながらご教授頂いたと思います。",
+        "昭和51年に帰省し6月に微力ながら、静岡県富士宮市に「栄道館」を開設し、門下生を指導することになりましたが、以来毎年宮里先生が来静され、門下生を指導なさったことは、私にとって大きな収穫であります。先生が亡くなって、はじめてなにか、武人としてまた人間としての生き様をご教授いただいたような気がします。宮里先生から教えを受けた一人として、沖縄剛柔流空手道を微力ながら私の門下生をはじめ、後世に残していくことが私の使命と思い、これからも精進していく所存でございます。",
+        "宮里先生のご冥福を心よりお祈りいたします。"
+      ],
+      "zh": [
+        "昭和四十一年（一九六六年），沖繩尚未復歸日本之際，我初次踏上沖繩。對於來自靜岡縣的我而言，滿街羅馬字招牌、眼前所見與入口所嚐，一切皆如此新鮮刺激，彷彿身處異國。",
+        "我此行目的乃為修習空手，幸蒙獲准拜入故宮里榮一先生之順道館，從此早晚持續練習。當時訓練極為嚴格，只要有幾位門生聚齊，每日擦拭道場地板、清掃洗手間便成為道場日常功課。那般嚴峻不知幾度令我心生動搖，恨不得立刻收拾行囊返鄉。",
+        "咬牙熬過苦練，終於得以報考初段昇段審查並獲認可的那份喜悅，我此生永難忘懷。同時我與同門情誼亦日漸深厚，直至今日仍往來密切。",
+        "可喜的是，昭和四十五年（一九七〇年）順道館新道場落成，故宮里榮一先生對我說：「村松君，你就住到道場二樓吧！」自此我便在道場二樓起居生活。從那天起，每日訓練益發嚴格，朝夕不停；每朝打掃道場、夜間嚴守門禁，紀律果真只有越發嚴峻。",
+        "三十四年間，我於沖繩修習「沖繩剛柔流空手道」，而今日之我能有所成，皆拜與故宮里榮一先生相遇之賜，每念及此，常懷感激。從先生身上我學到的不僅是空手技術，更是如何以自然之態立身處世——那並非言語說教，而是仰望先生背影所得之身教。",
+        "昭和五十一年（一九七六年）我返鄉後，於六月在靜岡縣富士宮市勉力創立「榮道館」，開始指導門生。此後每年宮里先生皆親臨靜岡指導弟子，對我實為莫大收穫。直至先生離世後，我才彷彿真正領悟他所傳授的武人與做人之道。身為曾受宮里先生親炙之弟子，我深感將沖繩剛柔流空手道微薄而堅定地傳給門下及後世，乃是自己之使命，今後亦將持續精進。",
+        "謹以至誠，祈願宮里先生安息冥福。"
+      ],
+      "en": [
+        "In 1966, while Okinawa had not yet reverted to Japan, I came to the island for the very first time. To a newcomer from Shizuoka Prefecture, the Roman-lettered signs, everything I saw, and everything I ate felt electric—as though I had arrived in a foreign land.",
+        "My purpose in coming to Okinawa was to train in karate. I was granted permission to enter Jundokan, the dojo of the late Sensei Eiichi Miyazato, and began practicing every morning and evening. Training was severe even then, and whenever a few students gathered, wiping down the dojo floor and cleaning the restrooms were daily duties. That harshness shook my resolve countless times and tempted me to return home.",
+        "I will never forget the joy I felt when, after persevering through that grueling training, I finally sat for and passed the examination for first-dan black belt. My bonds with fellow students also deepened, and I have remained close to them to this very day.",
+        "Happily, in 1970 the new Jundokan dojo was built, and Sensei Miyazato graciously told me, “Muramatsu, you may live on the second floor of the dojo.” From then on, I slept and woke on the second floor. Starting that very day, daily training grew stricter still, morning and night. With morning cleaning duties, evening curfews, and all the rest, the discipline only grew more demanding.",
+        "For thirty-four years I learned Okinawa Goju-ryu Karatedo from Okinawa, and I am constantly grateful that who I am today is owed to my encounter with Sensei Eiichi Miyazato. From him I learned not only karate, but how to live life naturally and without pretense—taught not by words, but by watching Sensei’s back as he walked ahead.",
+        "In 1976 I returned to my hometown, and in June opened “Eidokan” in Fujinomiya, Shizuoka Prefecture, to begin teaching my own students. That Sensei Miyazato traveled to Shizuoka every year thereafter to instruct them was an immense blessing for me. Only after Sensei passed away did it truly dawn on me how deeply he had taught me the way of a martial artist and the way of living as a human being. As one who received his instruction, I consider it my mission to pass on Okinawa Goju-ryu Karatedo, however humbly, to my students and to future generations, and I intend to keep striving onward.",
+        "From the bottom of my heart, I pray for Sensei Miyazato’s peaceful repose."
+      ]
+    },
+    "excerpt": {
+      "ja": "先生からは空手ばかりでなく、いかに人生を自然体に生きるかを言葉でなく、先生の背中を拝見しながらご教授頂いたと思います。",
+      "zh": "從先生身上我學到的不僅是空手技術，更是如何以自然之態立身處世——那並非言語說教，而是仰望先生背影所得之身教。",
+      "en": "From him I learned not only karate, but how to live life naturally—taught not by words, but by watching Sensei’s back."
+    },
+    "relatedPhotoIds": [
+      "karate-1970-01-new-dojo-completion",
+      "karate-1976-01-eidokan-sanchin",
+      "karate-1997-03-18th-ogkk-muramatu-speech"
+    ],
+    "editorNote": {
+      "ja": "原本2段落目の「動向させる」は「動揺させる」、5段落目の「併せてこと私があるのも」は「併せて今日（今）私があるのも」等の誤植と思われますが、原文を忠実に採録しています。",
+      "zh": "原書第二段「動向させる」當為「動揺させる」（動搖）之誤植；第五段「併せてこと私があるのも」疑為「併せて今日（今）私があるのも」之誤植。日文原文照錄，中英譯文依文意譯出。",
+      "en": "In paragraph 2, “動向させる” appears to be a slip for “動揺させる” (shake one’s resolve), and in paragraph 5 “併せてこと私があるのも” appears to be a slip for “今／今日私があるのも” (that I am who I am today). The printed Japanese is preserved verbatim."
+    }
+  },
+  {
+    "id": "onaga-ryoichi",
+    "bookPage": 19,
+    "sourceImage": "#21",
+    "title": {
+      "ja": "師の思い出",
+      "zh": "懷念恩師",
+      "en": "Memories of My Teacher"
+    },
+    "authors": [
+      {
+        "nameJa": "翁長 良一",
+        "nameZh": "翁長良一",
+        "romaji": "Onaga Ryoichi",
+        "role": {
+          "ja": "スペイン順道館館長",
+          "zh": "西班牙順道館館長",
+          "en": "Director, Jundokan Spain"
+        },
+        "portrait": "/images/portraits/author-onaga-ryoichi.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "私が順道館に入門したのは瓦屋時代の18、19歳の時に親友の知念真三に紹介されて入門しました。入門1日目にして先輩に一通りの準備運動、突き、蹴り、受けの基礎を休む暇もなく腕立て伏せ50回、腹筋運動50回、足の屈伸運動100回と、あまりの厳しさにぶっ倒れそうになり、大変な道場に入門したと後悔しながら家路についたものです。",
+        "当時の稽古方法というのは今と変わらないのですが、稽古の厳しさ、激しさは大変なものでした。道場には厳しい大先輩が大勢おりましたので、一歩道場に足を踏み入れるともう神経がピリピリしながら、自分達は道場の片隅で先輩の稽古を見ながら稽古したものです。",
+        "また、先輩に三戦をシメられると肩から血が滲み出るくらいシメられ、カキューをすると腕の皮が剥げるまでさせられて、翌日、また、カキューをさせられたときには、涙が出そうになる位痛いのを我慢したものです。また、組手をすると本気で突かれるし、蹴られるし、しょっちゅう殴られているばっかりで先輩は怖いものでした。それでも道場にはスペインに行く迄1回も休んだことは無かったと思います。自分ではハッキリ覚えておりませんが、台風の日にも道場に行き、宮里先生に怒られ追い返されたことがあったと、知念真三がよく笑って話しておりました。",
+        "自分が初段か弐段位の時に、道場には毎日同じ時間に行っておりましたので、宮里先生によく初心者を指導するように言われて指導しておりましたが、あるとき指導するのが嫌になり、更衣室の片隅に隠れてだれか有段者が来るのを待っているところを宮里先生に見つかり、「翁長君、初心者を指導するのはお前の将来の為になるんだ。また、初心者から色々と学ぶことが有る。」と説教されました。その先生のお言葉と、諸先輩方の厳しいご指導によって、若いにもかかわらず、外国に行って指導稽古がスムーズに進めることができました。宮里先生、そして諸先輩方のお陰だと感謝致しております。",
+        "大変厳しい先生ではありましたが、ある反面、面倒見がよく自分が妻子を連れて里帰りしたときには、よく先生にドライブに誘われて昼食や夕食をご馳走になったものです。また、スペインに帰るときにはわざわざ空港迄見送りにいらっしゃって戴いたり、人情味あふれる、やさしい先生の笑顔が昨日のようでなりません。",
+        "これからも宮里先生の教えを守り、伝統空手を未来に継承させる信念をもって沖縄剛柔流空手道協会順道館の普及発展に努めたいと思います。",
+        "宮里先生　やすらかにお休み下さい。"
+      ],
+      "zh": [
+        "我是在順道館瓦屋時期、年僅十八九歲時，由摯友知念真三介紹入門的。入門第一天，師兄便帶著我毫無喘息地做完一整套暖身與出拳、踢腿、格擋基礎，緊接著伏地挺身五十下、仰臥起坐五十下、深蹲屈伸一百下，嚴酷得差點昏倒；返家路上，我滿心後悔自己竟進了這麼一間要命的道場。",
+        "那時的練習方法與今日並無二致，但訓練之嚴格與猛烈卻非比尋常。道場裡聚集著眾多嚴厲的大前輩，只要一踏進道場，神經便瞬間緊繃起來，我們只敢縮在道場角落，邊偷看前輩們練習邊默默跟著練。",
+        "而且每當讓師兄檢視「三戰」（Sanchin）拍打身體時，總被打到肩膀滲血；練習「推手」（Kakie）則磨到手腕脫皮，翌日再被迫練推手時，痛得差點掉下眼淚也得咬牙忍耐。對打（組手）時更是真打實踢，成天挨揍，師兄們實在可怕極了。即便如此，直到我遠赴西班牙之前，我想自己竟未曾曠課過一次。連我自己都記不清了，知念真三常笑著提起，說我連颱風天都跑去道場，結果遭宮里先生訓斥一頓、趕回家去。",
+        "我仍在初段或貳段時，由於每日總是準時報到，宮里先生常要我指導初學者。有一次我實在厭煩教新人，便躲進更衣室角落等別的有段者進來接手，不料竟被先生逮個正著。先生嚴肅告誡我：「翁長君，指導初學者是為了你將來著想；而且，從初學者身上也能學到許多東西。」正因先生那席話，加上諸位前輩之嚴厲指導，我方能於年輕之齡遠赴異國順利開展教學。對此我深感感激宮里先生及諸位前輩。",
+        "先生固然極為嚴厲，然另一方面卻又格外體貼照拂。每當我攜妻兒返鄉探親，先生總會邀我們兜風，熱情款待午餐或晚餐；臨返回西班牙時，他還特地親赴機場送行。先生那充滿人情味之慈祥笑容，至今猶如昨日。",
+        "今後我將秉持守護宮里先生遺訓、將傳統空手傳承未來的信念，持續致力於沖繩剛柔流空手道協會順道館之推廣與發展。",
+        "宮里先生，願您安息。"
+      ],
+      "en": [
+        "I first entered Jundokan back during the Kawara-ya era, when I was eighteen or nineteen years old, introduced by my close friend Shinzo Chinen. On my very first day, a senior student ran me through warm-ups, basic punches, kicks, and blocks without a moment’s pause, followed by fifty push-ups, fifty sit-ups, and one hundred squats. It was so brutal I nearly collapsed, and I trudged home regretting what a terrifying dojo I had joined.",
+        "The training methods back then were no different from today, yet the sheer severity and intensity were extraordinary. The dojo was full of stern older seniors; the instant I stepped through the doorway my nerves jumped on edge, and we youngsters practiced in the corners while watching the seniors train.",
+        "When a senior checked and struck my body during Sanchin, my shoulders would be hit hard enough to draw blood; during kakie (sticky-hand drills), we rubbed our forearms raw until the skin peeled off, and when made to do kakie again the next day, I gritted my teeth through pain that nearly brought tears to my eyes. In kumite, we were punched and kicked in earnest and beaten constantly—the seniors terrified us. Yet even so, until I left for Spain I do not believe I missed a single day of practice. I do not clearly remember it myself, but Shinzo Chinen often laughs and recalls that I even showed up at the dojo on a typhoon day, only to be scolded by Sensei Miyazato and chased back home.",
+        "When I was a shodan or nidan, because I arrived at the dojo at the exact same hour every day, Sensei Miyazato often told me to instruct the beginners. One time I grew fed up with teaching and hid in a corner of the changing room waiting for another black belt to appear—only for Sensei Miyazato to catch me red-handed. He lectured me: “Onaga, teaching beginners is for your own future. Besides, there is much you can learn from beginners.” Thanks to those words from Sensei and the rigorous guidance of my seniors, even as a young man I was able to go abroad and carry out my teaching smoothly. I remain deeply grateful to Sensei Miyazato and all my seniors.",
+        "Stern though Sensei was, he had another, deeply caring side. Whenever I brought my wife and children home to Okinawa to visit, he would often invite us out for a drive and treat us to lunch or dinner. And when it was time to return to Spain, he would go all the way to the airport to see us off. That gentle, warmhearted smile of his feels as vivid as yesterday.",
+        "From here onward, I intend to dedicate myself to the spread and growth of Okinawa Goju-ryu Karatedo Kyokai Jundokan, holding fast to the conviction of guarding Sensei Miyazato’s teachings and handing down traditional karate to the future.",
+        "Sensei Miyazato, please rest in peace."
+      ]
+    },
+    "excerpt": {
+      "ja": "「翁長君、初心者を指導するのはお前の将来の為になるんだ。また、初心者から色々と学ぶことが有る。」",
+      "zh": "「翁長君，指導初學者是為了你將來著想；而且，從初學者身上也能學到許多東西。」",
+      "en": "“Onaga, teaching beginners is for your own future. Besides, there is much you can learn from beginners.”"
+    },
+    "relatedPhotoIds": [
+      "karate-1976-02-onaga-spain",
+      "karate-1995-01-spain-jundokan"
+    ]
+  },
+  {
+    "id": "michael-mancuso",
+    "bookPage": 20,
+    "sourceImage": "#22",
+    "title": {
+      "ja": "我が師",
+      "zh": "吾師",
+      "en": "OUR SENSEI"
+    },
+    "authors": [
+      {
+        "nameJa": "マイク・マンキュウソ",
+        "nameZh": "麥克・曼庫索",
+        "romaji": "Michael Mancuso",
+        "role": {
+          "ja": "順道館門下生・友人",
+          "zh": "順道館門下生・摯友",
+          "en": "Student & Friend"
+        },
+        "portrait": "/images/portraits/author-michael-mancuso.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "我々の師であられた宮里先生は、強くまた強靭な力でありながら思いやりの深い師でありました。",
+        "先生は、師でありましたが、友としての情愛も示されました。",
+        "先生は、私に沖縄剛柔流の最も基本的な心構えを3つ教示されました。すなわち、心と体を鍛えよということと、そして、沖縄の人々の心を理解せよと教示されました。先生は、我々に特別なものを創造されました。私たちは、師が導かれた夢を全員で協力して、実現しなければなりません。",
+        "宮里先生の想い出は、我々の心に永遠に生き続けていくでしょう。",
+        "あなたの忠実な弟子であり、友であった。\nマイク・マンキュウソ"
+      ],
+      "zh": [
+        "身為吾輩之師的宮里先生，既剛強堅韌，又是一位極富體貼之心之良師。",
+        "先生固然是師長，亦同時展現出摯友般之深情厚誼。",
+        "先生曾向我傳授沖繩剛柔流最根本之三項心法：亦即鍛鍊心志、鍛鍊體魄，以及理解沖繩人民之心靈。先生為我們締造了非凡之珍寶；我們全體必須攜手同心，實現師父所指引之夢想。",
+        "宮里先生的回憶，將永遠活在我們心中。",
+        "您忠實的學生與友人\n麥克・曼庫索（Michael Mancuso）"
+      ],
+      "en": [
+        "Sensei Miyazato was our leader. He was strong and firm but very considerate. He was a teacher to many but a friend to all.",
+        "Sensei Miyazato taught me the meaning of Okinawan goju-ryu and that is made up of three basic things; they are training of the mind, training of the body and an understanding of the Okinawan heart.",
+        "Sensei Miyazato created something special for all of us, we must all work together to keep his dream alive.",
+        "The memory of Sensei Miyazato will live on in our hearts forever.",
+        "Your faithful student and friend\nMichael Mancuso"
+      ]
+    },
+    "excerpt": {
+      "ja": "心と体を鍛えよということと、そして、沖縄の人々の心を理解せよと教示されました。",
+      "zh": "亦即鍛鍊心志、鍛鍊體魄，以及理解沖繩人民之心靈。",
+      "en": "They are training of the mind, training of the body and an understanding of the Okinawan heart."
+    },
+    "relatedPhotoIds": [
+      "karate-nd-03-michael-mancuso-miyazato"
+    ],
+    "editorNote": {
+      "ja": "本篇は原本20頁に日本語訳と英語原文（OUR SENSEI）の双方が掲載されているため、日英ともに原本表記・改行を忠実に採録しています。",
+      "zh": "本篇於原書第二十頁並列刊載日文譯文與英文原文（OUR SENSEI），日、英版本均依原書逐字保留。英文段落劃分與日文略異（英文第1段含括日文第1至第2段，日文第3段對應英文第2至第3段），敬請對照閱讀。",
+      "en": "Both the English original (“OUR SENSEI”) and the Japanese translation are printed on page 20 and are preserved verbatim here. Note that paragraph grouping differs slightly between the printed English and Japanese (English paragraph 1 covers Japanese paragraphs 1–2; Japanese paragraph 3 corresponds to English paragraphs 2–3)."
+    }
+  },
+  {
+    "id": "norimoto-kyo",
+    "bookPage": 21,
+    "sourceImage": "#23",
+    "title": {
+      "ja": "宮里栄一先生を偲んで",
+      "zh": "緬懷宮里榮一先生",
+      "en": "In Memory of Sensei Eiichi Miyazato"
+    },
+    "authors": [
+      {
+        "nameJa": "則元 京",
+        "nameZh": "則元京",
+        "romaji": "Norimoto Kyo",
+        "role": {
+          "ja": "京都順道館館長",
+          "zh": "京都順道館館長",
+          "en": "Director, Kyoto Jundokan"
+        },
+        "portrait": "/images/portraits/author-norimoto-kyo.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "空手の修行を初めて5年目の1966年8月4日〜13日の間、念願が叶って、夢に見た憧れの沖縄の順道館で、宮里栄一先生から直接ご指導を仰ぐことができました。天井、壁面、床面に木材が内装された道場の正面中央には、武神の木像が置かれていました。その上には、「心身自在」の書が、左右には、東恩納寛量、宮城長順両先生の写真が掛けられ、それらの下には、等身大の鏡がはめ込まれていました。道場の左手は、庭になっていて、巻藁が並んでいました。右手は、ガラス戸となっていて、上には、名札や器具運動の写真、型の名称など多くのものが掛けられていました。正面の対面には、「究道無限」の書、修行心得が掛けられており、向かって右手には、お手洗と入口がありました。",
+        "夕方になると、門下生が次々と来て、自主的に黙々と修行に励み、去って行きました。これが夜遅くまで、連日続きました。空手が生活の一部に自然に取り込まれていて、これが空手修行のあるべき姿だと強く感じ、深く感銘を受けました。帰る前日に、審査をしていただき、三十六手に続き三戦の型を何度も繰り返し吟味していただきました。此の上無い満足感を味わいましたが、厳しくて死ぬ思いでもありました。審査の後、「則元君飲みなさい」と、先生から差し出していただいたビールの味は、言語に絶しました。",
+        "以後、何度となく門下生とともに順道館に修行に来させていただきました。その間、道場は、現在のものに建て替えられました。練習をしていると、2階から上がって来なさいと先生からよく声をかけられました。いつも空手衣姿でソファーに腰掛けられておられました。そして、「則元君、修行は、何時でも何処でもできる。折角沖縄に来たのだから、門下生に南部戦跡と海を見せなさい」が先生の口癖でした。また、波之上の金松と平和通りの市場の2階でよくご馳走になりました。長順先生のこと、空手の型のことなど多くの事についてお話していただきました。その折り、「空手を職業としてはいけない、生計を立てる職業を持って、修行は、その余暇に精神と肉体を鍛えるためにしなさい」と、よく言われました。先生からは、いつも懐の深さと、暖かさと、厳しさを感じてきました。",
+        "先生が逝かれてから何度か順道館に来させていただきましたが、道場に足を踏み入れる度に、空手衣姿の先生が2階から降りてこられて、「則元君元気か」とおっしゃって下さるような錯覚に陥ります。先生は、いつもわれわれを優しく、厳しく見守って下さっています。先生のご冥福をお祈りいたします。"
+      ],
+      "zh": [
+        "在我開始修習空手道第五年——一九六六年八月四日至十三日間，終於得償夙願，在夢寐以求之沖繩順道館直接聆受宮里榮一先生指導。那間天花板、牆面與地板全以木料構築之舊道場，正面中央供奉著武神木像，上方懸掛「心身自在」墨寶，左右並掛東恩納寬量、宮城長順兩位先生之遺影，其下則嵌有一面等身大鏡。道場左側為庭園，整齊排立著卷藁；右側為玻璃拉門，門楣上方掛滿門生名牌、器具鍛鍊照片以及型之名稱等物。正面對牆懸有「究道無限」匾書及修行心得，面對該側之右手邊則為洗手間與出入口。",
+        "每至傍晚，門下弟子便陸續前來，各自默默專注修煉，練畢便悄然離去；如是情景日日延續至深夜。空手自然融入日常生活之中，令我深切體悟「這才是空手修行應有之面貌」，深受感動。臨行前一日，先生為我舉行審查，在「三十六手」（Sanseru）之後又接連反覆細審「三戰」（Sanchin）之型。那份滿足感無可比擬，然過程之嚴峻亦幾令人窒息。審查結束後，先生遞來一杯啤酒說道：「則元君，喝吧！」那口啤酒之滋味，實非筆墨所能形容。",
+        "此後，我屢次率領門下弟子赴順道館修習，期間道場也改建為今日之建築。練習之際，先生常從二樓喚我們上去，他總是身著空手道服端坐於沙發上。先生的口頭禪便是：「則元君，修行何時何地都能做；難得來到沖繩，要帶門生去看看南部戰跡與大海啊。」此外，我們亦常受邀至波之上的「金松」及平和通市場二樓作客，聆聽先生暢談長順先生往事及空手型之奧義。席間他常告誡：「不可把空手當作職業。要有謀生之正業，空手修行則是利用餘暇鍛鍊精神與肉體。」在先生身上，我始終感受到一份寬廣、溫暖而又嚴謹之氣度。",
+        "自先生仙逝以來，我亦曾數度重返順道館；每回踏入道場，總恍然生出錯覺，彷彿身著道服之先生仍會自二樓緩步而下，喚一聲：「則元君，可還安好？」先生始終溫柔而嚴格地守護著我們。謹祈願先生安息冥福。"
+      ],
+      "en": [
+        "In my fifth year of karate training, from August 4 to 13, 1966, my long-cherished dream came true: I received direct instruction from Sensei Eiichi Miyazato at Okinawa’s Jundokan. At the front center of that dojo—finished inside with wood across ceiling, walls, and floor—stood a wooden statue of Bushin (the martial deity). Above it hung the calligraphy “Shinshin Jizai” (Mind and Body at Ease), flanked on left and right by portraits of Sensei Kanryo Higaonna and Sensei Chojun Miyagi, with a full-length mirror set beneath them. To the left of the dojo stretched a garden lined with makiwara striking posts. To the right were glass doors, above which hung wooden nameplates, photographs of conditioning apparatus exercises, lists of kata names, and many other items. Facing the front wall hung the calligraphy “Kyudo Mugen” (Endless Pursuit of the Way) and the training precepts, with the restroom and entrance to the right.",
+        "As evening fell, students arrived one after another, quietly and earnestly devoting themselves to practice on their own initiative, and then departed. This went on night after night until late. Karate was woven naturally into the fabric of daily life; I felt strongly that this was the true form karate training ought to take, and was deeply moved. On the day before my departure, Sensei gave me an examination, closely scrutinizing my Sanchin again and again after Sanseru (Sanjūrokute). I felt an unmatched sense of fulfillment, yet the rigor of it nearly brought me to the edge of death. When Sensei handed me a beer afterward and said, “Drink up, Norimoto,” the taste of that beer was beyond words.",
+        "Thereafter I brought my students to train at Jundokan again and again, and in the meantime the dojo was rebuilt into its present building. While we practiced, Sensei often called down from the second floor telling us to come up. He always sat on the sofa wearing his karategi. “Norimoto, you can train anytime and anywhere. Since you have come all this way to Okinawa, take your students to see the southern war memorials and the sea,” was his favorite saying. He also generously treated us many times at Kinmatsu in Naminoue and on the second floor of the Heiwa-dori market, speaking at length about Sensei Miyagi, about kata, and about many other things. On such occasions he often told us, “Do not make karate your livelihood. Hold a profession to earn your living, and train in your spare time to forge your spirit and body.” In Sensei I always felt a great depth of character, warmth, and strictness.",
+        "Since Sensei’s passing I have visited Jundokan several times, and each time I step inside I fall under the illusion that Sensei, wearing his karategi, is about to come down from the second floor and say, “How are you doing, Norimoto?” He is always watching over us, gently yet strictly. I pray for his peaceful repose."
+      ]
+    },
+    "excerpt": {
+      "ja": "「空手を職業としてはいけない、生計を立てる職業を持って、修行は、その余暇に精神と肉体を鍛えるためにしなさい」",
+      "zh": "「不可把空手當作職業。要有謀生之正業，空手修行則是利用餘暇鍛鍊精神與肉體。」",
+      "en": "“Do not make karate your livelihood. Hold a profession to earn your living, and train in your spare time to forge your spirit and body.”"
+    },
+    "relatedPhotoIds": [
+      "family-1966-01-old-dojo-garden",
+      "karate-1970-01-new-dojo-completion"
+    ],
+    "editorNote": {
+      "ja": "原本1段落目の「初めて5年目」は「始めて5年目」の誤植と思われますが、原文を忠実に採録しています。",
+      "zh": "原書第一段「初めて5年目」當為「始めて5年目」（開始第五年）之誤植，原文照錄。",
+      "en": "In paragraph 1, “初めて5年目” is a printed homophone slip for “始めて5年目” (“in my fifth year since beginning training”). The Japanese text is preserved verbatim."
+    }
+  },
+  {
+    "id": "yogi-yuusuke",
+    "bookPage": 22,
+    "sourceImage": "#24",
+    "title": {
+      "ja": "宮里先生を偲ぶ",
+      "zh": "追念宮里先生",
+      "en": "Remembering Sensei Miyazato"
+    },
+    "authors": [
+      {
+        "nameJa": "與儀 雄介",
+        "nameZh": "與儀雄介",
+        "romaji": "Yogi Yuusuke",
+        "role": {
+          "ja": "沖縄剛柔流空手道協会 北海道本部館長",
+          "zh": "沖繩剛柔流空手道協會 北海道本部館長",
+          "en": "Director, Hokkaido Headquarters, Okinawa Goju-ryu Karatedo Kyokai"
+        },
+        "portrait": "/images/portraits/author-yogi-yuusuke.webp"
+      }
+    ],
+    "paragraphs": {
+      "ja": [
+        "曇り日が続く釧路の空に青空が浮かんだ平成11年6月13日は、第23回北海道大会を観戦した宮里先生を空港まで見送る北海道の門下生にとっては今生の別れの日となりました、それから半年後に先生御逝去の報にせつするとは誰が想像したでありましょうか？",
+        "先生が初めて北海道に御指導に来られたのは、昭和52年11月の晩秋の候であり、沖縄剛柔流空手道を北国に根付かせた記念すべき道場「剛武館」の創設10周年記念演武大会に参加して頂いた時でありました。",
+        "以来都合三回の来道を通じ、我々北海道の門下生は御指導を頂き、「順道館」の25周年・45周年の演武大会には、北海道門下生も出場させて頂く栄誉も賜りました。",
+        "距離的には遠い沖縄と北海道でありますが、心は大変近い処として御指導を受けてまいりましただけに、先生の御逝去は残念でなりません。",
+        "本日、先生の追善演武大会には北海道より三十名以上が参列しております。",
+        "此れから北海道剛柔を背負う若い門下生も多数同行しており、その元気な姿を宮里先生に是非ご覧に入れたく演武大会に参加しております。",
+        "我が順道館に入門して40年の年月が経ようとしております。旧順道館の床拭きから始めた修行時代より今日まで、先生より受けた幾多の御指導の御恩を少しでもお返しできればと北海道に沖縄剛柔流を広めて参りまして、門下生も徐々にそして確実に成長しております。",
+        "生涯継続の空手道であることを改めて心に誓い、北海道門下生と共に今後とも精進する決意であります。"
+      ],
+      "zh": [
+        "連日陰霾之釧路天空忽現晴朗湛藍——平成十一年（一九九九年）六月十三日，北海道眾門生送別蒞臨觀禮第廿三屆北海道大會之宮里先生至機場，不料竟成今生永訣。試問誰能料到，短短半年之後竟會接獲先生辭世之噩耗？",
+        "先生初次蒞臨北海道指導，乃在昭和五十二年（一九七七年）十一月晚秋時節，應邀參與令沖繩剛柔流空手道於北國扎根之紀念性道場「剛武館」創設十週年紀念演武大會。",
+        "自此先生前後三度蒞道，親自指導我等北海道門生；而在「順道館」廿五週年及四十五週年演武大會上，北海道門生亦蒙賜榮幸登台獻藝。",
+        "沖繩與北海道在地理上雖相隔千里，然於心靈之間始終近在咫尺、親承教誨；故對先生驟逝，實感無盡遺憾。",
+        "今日先生之追善演武大會，北海道特派三十餘人共襄盛舉。",
+        "同行者尚有眾多將來肩負北海道剛柔流重任之年輕門生，我們殷切期盼能藉此演武大會，讓宮里先生親眼看見他們朝氣蓬勃之英姿。",
+        "回首拜入順道館以來，轉眼將屆四十載。自昔日在舊順道館擦拭地板之修業歲月迄至今日，我始終懷著報答先生萬一栽培之恩的心情，在北海道推廣沖繩剛柔流，門下子弟亦正穩健而踏實地成長。",
+        "謹再次於心中立誓恪守「生涯空手」之道，決心與北海道全體門生一同繼續精進不懈。"
+      ],
+      "en": [
+        "June 13, 1999—a day when blue sky finally broke above Kushiro after a stretch of overcast weather—turned out to be our final earthly farewell as Hokkaido disciples saw Sensei Miyazato off at the airport after he watched the 23rd Hokkaido Championships. Who could ever have imagined that just half a year later we would receive word of his passing?",
+        "The first time Sensei came to teach in Hokkaido was in late autumn, November 1977, when he graciously attended the 10th-anniversary demonstration of Gobukan, the landmark dojo that took root for Okinawa Goju-ryu Karatedo in the northern land.",
+        "Through three visits to Hokkaido in total, our disciples received his direct guidance, and Hokkaido students were also granted the honor of performing in Jundokan’s 25th- and 45th-anniversary demonstrations.",
+        "Though Okinawa and Hokkaido lie far apart in distance, our hearts always stayed close under his guidance—which makes Sensei’s passing all the harder to bear.",
+        "Today, more than thirty participants from Hokkaido are in attendance at Sensei’s memorial demonstration.",
+        "Many young students who will carry Hokkaido Goju-ryu forward are joining us, eager to show their spirited forms before Sensei Miyazato.",
+        "Nearly forty years have passed since I first entered Jundokan. From the days when my training began by wiping down the floors of the old Jundokan until today, I have spread Okinawa Goju-ryu across Hokkaido hoping to repay even a fraction of the countless lessons I received from Sensei, and our students have grown steadily and surely.",
+        "Renewing my vow that karatedo is a lifelong pursuit, I resolve to continue striving forward alongside all our Hokkaido disciples."
+      ]
+    },
+    "excerpt": {
+      "ja": "距離的には遠い沖縄と北海道でありますが、心は大変近い処として御指導を受けてまいりました。",
+      "zh": "沖繩與北海道在地理上雖相隔千里，然於心靈之間始終近在咫尺、親承教誨。",
+      "en": "Though Okinawa and Hokkaido lie far apart in distance, our hearts always stayed close under his guidance."
+    },
+    "relatedPhotoIds": [
+      "karate-1999-01-hokkaido-23rd"
+    ],
+    "editorNote": {
+      "ja": "原本3段落目は「25周年・45周年」と記されていますが、順道館開設は1957年、本書刊行は2001年であるため、40周年（1997年）の誤植と思われます（原文のまま採録）。",
+      "zh": "原書第三段印作「25周年・45周年」，然順道館創設於一九五七年、本書刊行於二〇〇一年，四十五週年（二〇〇二年）尚未屆滿，疑為「40周年」（一九九七年）之誤植。日文原文忠實錄入。",
+      "en": "Paragraph 3 prints “25th and 45th anniversaries.” Because Jundokan opened in 1957 and this book was published in 2001, “45th” is likely a slip for the 40th anniversary (1997). The original printed text is preserved verbatim."
+    }
+  }
+]

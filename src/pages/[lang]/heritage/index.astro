@@ -1,0 +1,426 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SectionHeading from '../../../components/SectionHeading.astro';
+import LineageTree from '../../../components/LineageTree.astro';
+import ZoomLightbox from '../../../components/ZoomLightbox.astro';
+import {
+  dojoKunKata,
+  historyData,
+  lineageData,
+  organizationData,
+  tournamentsData,
+} from '../../../lib/data';
+import { LOCALES, UI, tText } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/types';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+
+const founderEntries: any[] = Array.isArray(historyData?.foundersBiographiesAndPrecepts?.entries)
+  ? historyData.foundersBiographiesAndPrecepts.entries
+  : [];
+
+const dojoKunPrecepts: any[] = Array.isArray(dojoKunKata?.dojoKun?.precepts)
+  ? dojoKunKata.dojoKun.precepts
+  : [];
+
+const kataCategories: any[] = Array.isArray(dojoKunKata?.kataList?.categories)
+  ? dojoKunKata.kataList.categories
+  : [];
+
+const orgGroups: any[] = Array.isArray(organizationData?.groups)
+  ? organizationData.groups
+  : [];
+
+const adultAthletes: any[] = Array.isArray(tournamentsData?.adults?.athletes)
+  ? tournamentsData.adults.athletes
+  : [];
+
+const youthAthletes: any[] = Array.isArray(tournamentsData?.youth?.athletes)
+  ? tournamentsData.youth.athletes
+  : [];
+
+function renderParagraphs(raw: any): string[] {
+  if (!raw) return [];
+  if (Array.isArray(raw)) return raw.map((x) => (typeof x === 'string' ? x : tText(x, locale))).filter(Boolean);
+  if (typeof raw === 'object') {
+    const arr = raw[locale] || raw.ja || raw.en || raw.zh;
+    if (Array.isArray(arr)) return arr.map(String);
+    if (typeof arr === 'string') return [arr];
+  }
+  if (typeof raw === 'string') return [raw];
+  return [];
+}
+
+function memberDisplayName(m: any): string {
+  if (locale === 'zh') return m.nameZh || m.nameJa || m.romaji || '';
+  if (locale === 'ja') return m.nameJa || m.nameZh || m.romaji || '';
+  return m.romaji || m.nameJa || m.nameZh || '';
+}
+---
+
+<BaseLayout
+  locale={locale}
+  title={tText(UI.nav.heritage, locale)}
+  description={tText(UI.heritage.subtitle, locale)}
+>
+  <section class="border-b border-sumi/10 bg-washi-deep">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 py-14 sm:py-20 space-y-3">
+      <p class="text-[12px] tracking-[0.12em] text-stone">{tText(UI.heritage.eyebrow, locale)}</p>
+      <h1 class="font-display text-[34px] sm:text-[44px] font-medium leading-[1.16] text-sumi">
+        {tText(UI.heritage.title, locale)}
+      </h1>
+      <p class="font-reading text-[15.5px] leading-[1.85] text-graphite max-w-2xl pt-1">
+        {tText(UI.heritage.subtitle, locale)}
+      </p>
+
+      <nav class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-6 text-[13px] text-graphite" aria-label="Section links">
+        <a href="#history" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.heritage.historyTitle, locale)}</a>
+        <a href="#founders" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.heritage.foundersTitle, locale)}</a>
+        <a href="#dojo-kun" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.heritage.dojoKunTitle, locale)}</a>
+        <a href="#lineage" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.heritage.lineageTitle, locale)}</a>
+        <a href="#organization" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.heritage.orgChartTitle, locale)}</a>
+        <a href="#tournaments" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.heritage.tournamentsTitle, locale)}</a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- HISTORY & OGKK HISTORY -->
+  <section id="history" class="w-full py-16 sm:py-22 border-b border-sumi/10 bg-washi scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-12">
+      <SectionHeading eyebrow="pp. 51–52" title={tText(UI.heritage.historyTitle, locale)} />
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+        <article class="space-y-4">
+          <h3 class="font-display text-[22px] font-medium text-sumi border-b border-sumi/18 pb-2.5">
+            {tText(historyData?.gojuRyuHistory?.title, locale)}
+          </h3>
+          <div class="font-reading prose-editorial text-graphite">
+            {renderParagraphs(historyData?.gojuRyuHistory?.paragraphs).map((p) => <p>{p}</p>)}
+          </div>
+        </article>
+
+        <article class="space-y-4">
+          <h3 class="font-display text-[22px] font-medium text-sumi border-b border-sumi/18 pb-2.5">
+            {tText(historyData?.ogkkHistory?.title, locale)}
+          </h3>
+          <div class="font-reading prose-editorial text-graphite">
+            {renderParagraphs(historyData?.ogkkHistory?.paragraphs).map((p) => <p>{p}</p>)}
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDERS, BUSHIN STATUE & JUNDOKAN SIGNS -->
+  <section id="founders" class="w-full py-16 sm:py-22 border-b border-sumi/10 bg-washi-deep scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-12">
+      <SectionHeading
+        eyebrow="pp. 53–57"
+        title={tText(historyData?.foundersBiographiesAndPrecepts?.title, locale) || tText(UI.heritage.foundersTitle, locale)}
+      />
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-7 space-y-10">
+          {founderEntries.map((f: any) => (
+            <div class="space-y-4 border-b border-sumi/12 pb-8 last:border-b-0 last:pb-0">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-display text-[22px] font-medium text-sumi">{tText(f.name, locale)}</h3>
+                {f.yearsPrinted && <span class="text-[12.5px] text-stone tabular-nums">{tText(f.yearsPrinted, locale)}</span>}
+              </div>
+              <div class="font-reading prose-editorial text-graphite text-[15px]">
+                {renderParagraphs(f.biography).map((p) => <p>{p}</p>)}
+              </div>
+              {f.precept && (
+                <blockquote class="border-l border-sumi/35 pl-5 py-1 text-[15px] font-cjk-serif text-sumi leading-relaxed">
+                  {tText(f.precept, locale)}
+                </blockquote>
+              )}
+            </div>
+          ))}
+        </div>
+
+        <div class="lg:col-span-5 space-y-6">
+          <button
+            type="button"
+            data-lightbox-item={JSON.stringify({ id: 'bushin-statue', src: '/images/artifacts/bushin-statue.webp', title: locale === 'zh' ? '武神像' : locale === 'ja' ? '武神像' : 'Bushin Statue', caption: '' })}
+            class="group block w-full text-left cursor-zoom-in space-y-2.5"
+          >
+            <div class="aspect-[3/4] max-h-[420px] mx-auto overflow-hidden bg-washi border border-sumi/10 flex items-center justify-center p-2">
+              <img src="/images/artifacts/bushin-statue.webp" alt="Bushin Statue" class="max-h-full max-w-full object-contain group-hover:opacity-90 transition-opacity" loading="lazy" decoding="async" />
+            </div>
+            <p class="font-display text-[14.5px] text-sumi">{locale === 'zh' ? '武神像（原書 p. 54）' : locale === 'ja' ? '武神像（原書 p. 54）' : 'Bushin Statue (p. 54)'}</p>
+          </button>
+
+          <div class="grid grid-cols-2 gap-5 pt-2">
+            {[
+              { id: 'jundokan-signs-current', src: '/images/artifacts/jundokan-signs-current.webp', title: { zh: '順道館現行看板', en: 'Current Signs', ja: '現在の看板' } },
+              { id: 'jundokan-sign-old', src: '/images/artifacts/jundokan-sign-old.webp', title: { zh: '舊道場看板', en: 'Old Sign', ja: '旧道場の看板' } },
+            ].map((art) => (
+              <button
+                type="button"
+                data-lightbox-item={JSON.stringify({ id: art.id, src: art.src, title: tText(art.title, locale), caption: '' })}
+                class="group text-left cursor-zoom-in space-y-2"
+              >
+                <div class="aspect-[1/2] overflow-hidden bg-[#ECE7DB] border border-sumi/10 flex items-center justify-center p-1.5">
+                  <img src={art.src} alt={tText(art.title, locale)} class="max-h-full max-w-full object-contain group-hover:opacity-90 transition-opacity" loading="lazy" decoding="async" />
+                </div>
+                <p class="text-[13px] text-graphite text-center">{tText(art.title, locale)}</p>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOJO KUN & TRADITIONAL KATA -->
+  <section id="dojo-kun" class="w-full py-16 sm:py-22 border-b border-sumi/10 bg-washi scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-12">
+      <SectionHeading eyebrow="p. 59" title={tText(UI.heritage.dojoKunTitle, locale)} />
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+        <div class="space-y-8">
+          <div class="space-y-5">
+            <h3 class="font-display text-[22px] font-medium text-sumi border-b border-sumi/18 pb-2.5">
+              {tText(dojoKunKata?.dojoKun?.title, locale) || (locale === 'zh' ? '道場訓' : locale === 'ja' ? '道場訓' : 'Dojo Kun')}
+            </h3>
+            <ol class="divide-y divide-sumi/8 font-reading">
+              {dojoKunPrecepts.map((rule: any) => (
+                <li class="py-3 flex items-start gap-4 text-[14.5px] leading-relaxed">
+                  <span class="text-[12px] text-stone tabular-nums shrink-0 pt-1">
+                    {rule.number}
+                  </span>
+                  <div class="space-y-0.5">
+                    <p class="text-sumi">{tText(rule, locale)}</p>
+                    {locale !== 'ja' && rule.ja && <p class="font-cjk-serif text-[12.5px] text-stone">{rule.ja}</p>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <button
+            type="button"
+            data-lightbox-item={JSON.stringify({ id: 'dojo-kun', src: '/images/calligraphy/dojo-kun.webp', title: locale === 'en' ? 'Dojo Kun Calligraphy (p. 59)' : '道場訓（原書 p. 59）' })}
+            class="block w-full border border-sumi/10 bg-washi-deep p-2 cursor-zoom-in hover:opacity-92 transition-opacity"
+          >
+            <img src="/images/calligraphy/dojo-kun.webp" alt="Dojo Kun original calligraphy" class="w-full h-auto" loading="lazy" decoding="async" />
+          </button>
+        </div>
+
+        <div class="space-y-8">
+          <div class="space-y-6">
+            <h3 class="font-display text-[22px] font-medium text-sumi border-b border-sumi/18 pb-2.5">
+              {tText(dojoKunKata?.kataList?.title, locale) || (locale === 'zh' ? '形の名稱' : locale === 'ja' ? '形の名称' : 'Traditional Kata')}
+            </h3>
+            <div class="space-y-6">
+              {kataCategories.map((cat: any) => (
+                <div class="space-y-2">
+                  <h4 class="text-[12px] text-stone tracking-[0.08em]">
+                    {tText(cat.title, locale)}
+                  </h4>
+                  <ul class="divide-y divide-sumi/8">
+                    {(Array.isArray(cat.katas) ? cat.katas : []).map((k: any) => (
+                      <li class="py-2.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4">
+                        <div class="flex flex-wrap items-baseline gap-2.5">
+                          <span class="font-cjk-serif text-[16px] text-sumi">
+                            {locale === 'zh' ? (k.zh || k.ja) : k.ja}
+                          </span>
+                          {k.romaji && <span class="text-[12.5px] text-stone">{k.romaji}</span>}
+                        </div>
+                        {k.meaning && (
+                          <span class="text-[12.5px] text-graphite font-reading">{tText(k.meaning, locale)}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+          <button
+            type="button"
+            data-lightbox-item={JSON.stringify({ id: 'kata-names', src: '/images/calligraphy/kata-names.webp', title: locale === 'en' ? 'Kata Names Calligraphy (p. 59)' : '形の名称（原書 p. 59）' })}
+            class="block w-full border border-sumi/10 bg-washi-deep p-2 cursor-zoom-in hover:opacity-92 transition-opacity"
+          >
+            <img src="/images/calligraphy/kata-names.webp" alt="Kata Names original calligraphy" class="w-full h-auto" loading="lazy" decoding="async" />
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE LINEAGE TREE -->
+  <section id="lineage" class="w-full py-16 sm:py-22 border-b border-sumi/10 bg-washi-deep scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-8">
+      <SectionHeading
+        eyebrow="p. 60"
+        title={tText(UI.heritage.lineageTitle, locale)}
+        subtitle={locale === 'zh' ? '宮里榮一先生直傳 33 位門弟及 8 個第三代分支，點選人物可查看詳情與追悼文連結。' : locale === 'ja' ? '宮里栄一先生門弟33名および三代8系統。氏名をクリックすると詳細を表示します。' : 'All 33 second-generation disciples and 8 third-generation branches under Eiichi Miyazato.'}
+      />
+      <LineageTree locale={locale} lineage={lineageData} />
+    </div>
+  </section>
+
+  <!-- 2001 ORGANIZATION CHART -->
+  <section id="organization" class="w-full py-16 sm:py-22 border-b border-sumi/10 bg-washi scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <SectionHeading
+          eyebrow="pp. 61–62"
+          title={tText(organizationData?.title, locale) || tText(UI.heritage.orgChartTitle, locale)}
+        />
+        <button
+          type="button"
+          id="org-scan-toggle"
+          data-label-scan={`${tText(UI.heritage.viewOriginalScan, locale)} (pp. 61–62)`}
+          data-label-view={tText(UI.heritage.viewInteractive, locale)}
+          class="self-start sm:self-auto px-3.5 py-1.5 border border-sumi/20 bg-washi text-[12.5px] text-graphite hover:text-sumi hover:border-sumi cursor-pointer"
+        >
+          {tText(UI.heritage.viewOriginalScan, locale)} (pp. 61–62)
+        </button>
+      </div>
+
+      <div id="org-structured" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-8">
+        {orgGroups.map((grp: any) => (
+          <div class="space-y-3 border-t border-sumi/18 pt-4">
+            <h3 class="font-display text-[17.5px] font-medium text-sumi">
+              {tText(grp.title, locale)}
+            </h3>
+            <ul class="space-y-1.5 text-[13.5px] font-reading text-graphite">
+              {(Array.isArray(grp.members) ? grp.members : []).map((m: any) => (
+                <li class="flex items-baseline justify-between gap-2">
+                  <span>
+                    <span class={m.nameJa?.includes('平田清栄') ? 'text-sumi font-semibold underline decoration-vermilion/60 underline-offset-4' : 'text-sumi'}>{memberDisplayName(m)}</span>
+                    {m.role && <span class="text-[11.5px] text-stone ml-1.5">({tText(m.role, locale)})</span>}
+                  </span>
+                  {locale !== 'en' && m.romaji && <span class="text-[11px] text-stone shrink-0">{m.romaji}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+
+      <div id="org-scans" class="hidden">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="border border-sumi/12 bg-washi-deep p-2">
+            <img src="/images/artifacts/org-chart-p61.webp" alt="2001 Organization Chart p.61" class="w-full h-auto" loading="lazy" decoding="async" />
+            <figcaption class="pt-2 text-center text-[12px] text-stone">p. 61</figcaption>
+          </figure>
+          <figure class="border border-sumi/12 bg-washi-deep p-2">
+            <img src="/images/artifacts/org-chart-p62.webp" alt="2001 Organization Chart p.62" class="w-full h-auto" loading="lazy" decoding="async" />
+            <figcaption class="pt-2 text-center text-[12px] text-stone">p. 62</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMPIONSHIP RECORDS -->
+  <section id="tournaments" class="w-full py-16 sm:py-22 bg-washi-deep scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-12">
+      <SectionHeading eyebrow="pp. 63–65" title={tText(tournamentsData?.title, locale) || tText(UI.heritage.tournamentsTitle, locale)} />
+
+      {adultAthletes.length > 0 && (
+        <div class="space-y-6">
+          <h3 class="font-display text-[21px] font-medium text-sumi border-b border-sumi/15 pb-2">
+            {tText(tournamentsData?.adults?.heading, locale)}
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+            {adultAthletes.map((ch: any) => (
+              <article class="flex flex-col sm:flex-row gap-5 border-b border-sumi/10 pb-8">
+                {ch.portrait && (
+                  <div class="h-36 w-28 sm:h-38 sm:w-30 shrink-0 overflow-hidden bg-parchment border border-sumi/12">
+                    <img src={ch.portrait} alt={memberDisplayName(ch)} class="h-full w-full object-cover object-top" loading="lazy" decoding="async" />
+                  </div>
+                )}
+                <div class="flex-1 min-w-0 space-y-3">
+                  <div>
+                    <h4 class="font-display text-[20px] font-medium text-sumi">{memberDisplayName(ch)}</h4>
+                    {locale !== 'en' && ch.romaji && <p class="text-[12px] text-stone">{ch.romaji}</p>}
+                    {ch.profilePrinted && <p class="text-[12.5px] text-graphite mt-0.5">{tText(ch.profilePrinted, locale)}</p>}
+                  </div>
+
+                  <div class="space-y-2.5 text-[13px]">
+                    {(Array.isArray(ch.achievements) ? ch.achievements : []).map((grp: any) => (
+                      <div class="space-y-1">
+                        <p class="font-medium text-sumi">{tText(grp.category, locale)}</p>
+                        <ul class="space-y-0.5 font-reading text-graphite pl-3 border-l border-sumi/18">
+                          {(Array.isArray(grp.records) ? grp.records : []).map((rec: any) => (
+                            <li>{tText(rec, locale)}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {youthAthletes.length > 0 && (
+        <div class="space-y-4 overflow-x-auto pt-4">
+          <div class="space-y-1">
+            <h3 class="font-display text-[21px] font-medium text-sumi">
+              {tText(tournamentsData?.youth?.heading, locale)}
+            </h3>
+            {tournamentsData?.youth?.subheading && (
+              <p class="text-[13px] text-stone">{tText(tournamentsData.youth.subheading, locale)}</p>
+            )}
+          </div>
+          <table class="w-full min-w-[560px] text-left text-[13.5px] border-collapse">
+            <thead>
+              <tr class="border-b border-sumi/22 text-[12px] text-stone">
+                <th class="py-2.5 pr-4 font-normal">{locale === 'zh' ? '選手' : locale === 'ja' ? '選手名' : 'Champion'}</th>
+                <th class="py-2.5 pr-4 font-normal">{locale === 'zh' ? '出生' : locale === 'ja' ? '生年' : 'Birth'}</th>
+                <th class="py-2.5 font-normal">{locale === 'zh' ? '優勝紀錄' : locale === 'ja' ? '記録' : 'Records'}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-sumi/10 font-reading">
+              {youthAthletes.map((y: any) => (
+                <tr class="align-top">
+                  <td class="py-3.5 pr-4 whitespace-nowrap">
+                    <span class="text-sumi font-medium block">{memberDisplayName(y)}</span>
+                    {locale !== 'en' && y.romaji && <span class="text-[11.5px] text-stone">{y.romaji}</span>}
+                  </td>
+                  <td class="py-3.5 pr-4 text-stone text-[13px] tabular-nums whitespace-nowrap">
+                    {tText(y.birthPrinted, locale)}
+                  </td>
+                  <td class="py-3.5 text-graphite space-y-1">
+                    {(Array.isArray(y.records) ? y.records : []).map((rec: any) => (
+                      <p>{tText(rec, locale)}</p>
+                    ))}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <ZoomLightbox locale={locale} />
+
+  <script is:inline>
+    (function () {
+      var btn = document.getElementById('org-scan-toggle');
+      var st = document.getElementById('org-structured');
+      var sc = document.getElementById('org-scans');
+      if (!btn || !st || !sc) return;
+      var showingScan = false;
+      btn.addEventListener('click', function () {
+        showingScan = !showingScan;
+        st.classList.toggle('hidden', showingScan);
+        sc.classList.toggle('hidden', !showingScan);
+        btn.textContent = showingScan ? (btn.dataset.labelView || 'Interactive view') : (btn.dataset.labelScan || 'Original scan');
+      });
+    })();
+  </script>
+</BaseLayout>

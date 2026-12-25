@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  locale="zh"
+  title="宮里榮一先生數位紀念館 | Eiichi Miyazato Digital Memorial | 宮里栄一先生デジタル記念館"
+  description="Trilingual digital memorial honoring Eiichi Miyazato Sensei (1922–1999), Founder of Jundokan & Okinawa Goju-ryu Karatedo Kyokai."
+  hideChrome={true}
+>
+  <section class="bg-indigo min-h-screen w-full text-washi flex flex-col justify-between">
+    <!-- Top quiet bar -->
+    <div class="mx-auto w-full max-w-[1280px] flex items-center justify-between px-6 sm:px-10 pt-8 sm:pt-10 text-[12px] tracking-[0.14em] text-washi/60 tabular-nums">
+      <span>1922–1999</span>
+      <span class="hidden sm:inline font-cjk-serif tracking-[0.16em]">沖縄剛柔流空手道協会</span>
+      <span>OGKK</span>
+    </div>
+
+    <!-- Centerpiece Cover Portal -->
+    <div class="mx-auto max-w-4xl w-full px-6 sm:px-10 py-14 flex flex-col md:flex-row items-center justify-center gap-12 md:gap-16">
+      <div class="shrink-0">
+        <img
+          src="/images/hero/cover-front.webp"
+          alt="剛柔呑吐 — 宮里栄一先生三回忌追善記念誌"
+          class="w-[200px] sm:w-[240px] md:w-[260px] aspect-[3/4] object-cover block border border-washi/15"
+        />
+      </div>
+
+      <div class="text-center md:text-left space-y-8 max-w-md">
+        <div class="space-y-4">
+          <div class="flex justify-center md:justify-start">
+            <img
+              src="/images/brand/ogkk-logo.webp"
+              alt="OGKK — Okinawa Goju-ryu Karatedo Kyokai"
+              class="h-14 w-14 object-contain"
+            />
+          </div>
+
+          <h1 class="space-y-1.5">
+            <span class="block font-cjk-serif text-[32px] sm:text-[42px] font-medium tracking-[0.08em] text-washi leading-tight">
+              宮里榮一先生
+            </span>
+            <span class="block font-en-display text-[22px] sm:text-[26px] font-normal tracking-[0.02em] text-washi/85">
+              Eiichi Miyazato Memorial
+            </span>
+          </h1>
+
+          <p class="text-[13.5px] text-washi/68 leading-relaxed font-reading">
+            三回忌追善記念誌（二〇〇一年）<br />
+            繁體中文 · English · 日本語
+          </p>
+        </div>
+
+        <nav class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center md:justify-start gap-3 pt-1" aria-label="Select language">
+          <a
+            href="/zh/"
+            data-portal-lang="zh"
+            class="border border-washi/30 px-6 py-3 text-center font-cjk-serif text-[15px] tracking-[0.1em] text-washi transition-colors hover:bg-washi hover:text-indigo"
+          >
+            繁體中文
+          </a>
+          <a
+            href="/en/"
+            data-portal-lang="en"
+            class="border border-washi/30 px-6 py-3 text-center font-en-display text-[15.5px] tracking-[0.03em] text-washi transition-colors hover:bg-washi hover:text-indigo"
+          >
+            English
+          </a>
+          <a
+            href="/ja/"
+            data-portal-lang="ja"
+            class="border border-washi/30 px-6 py-3 text-center font-cjk-serif text-[15px] tracking-[0.1em] text-washi transition-colors hover:bg-washi hover:text-indigo"
+          >
+            日本語
+          </a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Bottom attribution -->
+    <div class="mx-auto w-full max-w-[1280px] flex flex-col sm:flex-row items-center justify-between gap-2 px-6 sm:px-10 pb-8 sm:pb-10 text-[12px] text-washi/50">
+      <span>miyazato.ogkk-hk.org</span>
+      <a href="https://www.ogkk-hk.org" target="_blank" rel="noopener noreferrer" class="hover:text-washi transition-colors">
+        www.ogkk-hk.org ↗
+      </a>
+    </div>
+  </section>
+</BaseLayout>

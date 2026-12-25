@@ -1,0 +1,489 @@
+[
+  {
+    "id": "err-01",
+    "bookPage": "p.27 (photo #27, bottom)",
+    "section": "certificates",
+    "severity": "error",
+    "printedText": "Caption: 1998年3月20日 範士十段 Hanshi, 10th, Dan (certificate text: 昭和六十三年三月二十日 / 会長 田崎厚牛)",
+    "verifiedText": {
+      "zh": "1988年3月20日（昭和六十三年三月二十日）",
+      "en": "March 20, 1988 (Showa 63, Month 3, Day 20)",
+      "ja": "1988年3月20日（昭和六十三年三月二十日）"
+    },
+    "confidence": "confirmed",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eiichi_Miyazato",
+      "https://martial.is/sources/01KZH5KBKXH1SZ0CCDVKPM2M31",
+      "http://ogkkosakashibu.main.jp/%E6%B2%96%E7%B8%84%E5%89%9B%E6%9F%94%E6%B5%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+      "http://ogkk-eibukan.com/about.html"
+    ],
+    "editorNote": {
+      "zh": "原書第27頁下方圖說誤印為「1998年3月20日」，但證書內文明確書寫「昭和六十三年三月二十日」（即1988年），且第25頁年譜亦載明「1988年（昭和63年）3月20日」，外部資料亦一致確認為1988年3月20日。簽署人「田崎厚牛」為宮里榮一同門師兄及沖繩剛柔流元老（其日文讀音未見權威公開資料獨立確認，保留漢字原貌）。",
+      "en": "The printed caption on p. 27 misprints the date as 1998-03-20, whereas the certificate itself clearly reads Showa 63, March 20 (1988-03-20), matching the biography on p. 25 and independent sources. Signatory 田崎厚牛 (Tasaki/Tazaki Atsushi or Kogyu) is confirmed by OGKK branch histories as a senior fellow disciple of Chojun Miyagi and OGKK elder, though his exact kana reading is not independently verified online.",
+      "ja": "p.27下段のキャプションは「1998年3月20日」と誤植されているが、賞状本文は「昭和六十三年三月二十日」（1988年3月20日）と明記されており、p.25の略歴および外部資料とも一致する。署名者の「田崎厚牛」氏は宮里栄一先生の兄弟子・沖縄剛柔流重鎮として確認できる（正確な読み仮名は公開資料で未確認）。"
+    }
+  },
+  {
+    "id": "err-02",
+    "bookPage": "pp.25–26, p.28 (photos #25, #26, #28 top)",
+    "section": "certificates",
+    "severity": "note",
+    "printedText": "1999年（平成11年）12月10日 日本講道館 八段 / 平成十一年十二月十日 講道館長 嘉納行光 / 平成11年12月 叙位従七位",
+    "verifiedText": {
+      "zh": "講道館柔道八段證書日期為1999年12月10日（逝世前一日），簽署人為講道館長嘉納行光；逝世日期為1999年12月11日。從七位追贈未見公開官報紀錄獨立核實。",
+      "en": "Kodokan Judo 8th Dan certificate No. 85 is dated December 10, 1999 (one day before Miyazato's passing on December 11, 1999), signed by Kodokan President Yukimitsu Kano (1932–2020, in office 1980–2009). Posthumous Junior Seventh Rank (従七位) could not be independently verified in public online records.",
+      "ja": "講道館柔道八段証書（第八五號）の日付は逝去前日の1999年（平成11年）12月10日、署名者は講道館長・嘉納行光氏（1932–2020）。逝去日は1999年12月11日。従七位の叙位については公開のオンライン官報等で独立確認できなかった。"
+    },
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eiichi_Miyazato",
+      "https://ja.wikipedia.org/wiki/%E5%98%89%E7%B4%8D%E6%B2%BB%E4%BA%94%E9%83%8E",
+      "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E6%BE%84%E4%B9%8B",
+      "https://ogkk.okinawa/archives/about/history"
+    ],
+    "editorNote": {
+      "zh": "部分英文資料稱講道館八段為「追贈」（posthumous），惟證書正本與第25頁年譜均記為1999年12月10日（宮里榮一先生於翌日12月11日辭世）。至於「従七位」（從七位）未獲公開資料庫獨立查證，按原書忠實保留。",
+      "en": "While many English sources describe the Kodokan 8th Dan as 'posthumous,' both the original certificate (#28) and the p. 25 biography explicitly date it December 10, 1999 — one day prior to Miyazato's death on December 11, 1999 (verified by his son Miyazato Yoshihiro per Wikipedia note). Posthumous court rank 従七位 (Junior Seventh Rank) remains unverified online and is preserved verbatim from p. 26.",
+      "ja": "英語圏の一部資料は講道館八段を「没後追贈」と記すが、証書原本（#28）およびp.25年譜はともに逝去前日の平成11年12月10日付となっている（逝去日は1999年12月11日）。なお「従七位」は公開資料で独立未確認のため原典のまま収録する。"
+    }
+  },
+  {
+    "id": "err-03",
+    "bookPage": "pp.27–30 (photos #27–#30)",
+    "section": "certificates",
+    "severity": "typo",
+    "printedText": "#29 top caption: 1994年1月15日 武道功労賞 (cert text & p.26: 武道功労章)",
+    "verifiedText": {
+      "zh": "日本武道協議會「武道功労章」（證書與第26頁均作「章」，第29頁圖說作「賞」）。其餘證書簽署人任期均與日期相符。",
+      "en": "Certificate text (#29 top) and p. 26 biography read 武道功労章 (Budo Meritorious Service Medal), whereas the #29 caption prints 武道功労賞 (Award). All other certificate signatories are confirmed in office on their respective dates.",
+      "ja": "賞状本文（#29上）およびp.26年譜は「武道功労章」だが、#29キャプションは「武道功労賞」と表記されている。その他の表彰状の署名者・役職はすべて当該日付の在任と一致確認済み。"
+    },
+    "confidence": "confirmed",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%AD%A6%E9%81%93%E5%8A%9F%E5%8A%B4%E8%80%85%E8%A1%A8%E5%BD%B0",
+      "https://ja.wikipedia.org/wiki/%E6%B1%9F%EF%A8%91%E7%9C%9F%E6%BE%84",
+      "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B7%9D%E8%89%AF%E4%B8%80",
+      "https://okinawakentaikyo.com/user.php?CMD=101401100000063",
+      "https://ja.wikipedia.org/wiki/%E6%9C%89%E9%A6%AC%E6%9C%97%E4%BA%BA",
+      "https://ja.wikipedia.org/wiki/%E8%A6%AA%E6%B3%8A%E5%BA%B7%E6%99%B4"
+    ],
+    "editorNote": {
+      "zh": "經核對全部六份頒獎／表彰證書簽署人與日期：1993-03-05 全日本空手道連盟會長笹川良一（在任1968–1995）、1994-01-15 日本武道協議會會長江崎真澄（卒於1996）、1995-01-20 沖繩縣體育協會會長吉田正善（在任1991年4月–1999年3月）、1996-05-20 那霸市長親泊康晴（在任1984年12月–2000年11月）、1998-10-10 文部大臣有馬朗人（1998年7月30日就任）。1979-09-08 全空連剛柔會範士證書（剛柔會稱號第範號八）亦與年譜吻合。",
+      "en": "All signatories verified in office on certificate dates: 1993-03-05 JKF President Ryoichi Sasakawa (1968–1995); 1994-01-15 Japan Budo Council Chairman Masumi Esaki (d. 1996); 1995-01-20 Okinawa Pref. Sports Assoc. President Masayoshi Yoshida (Apr 1991–Mar 1999); 1996-05-20 Naha Mayor Kosei Oyadomari (Dec 1984–Nov 2000); 1998-10-10 Minister of Education Akito Arima (appointed Jul 30, 1998). The 1979-09-08 JKF Gojukai Hanshi certificate (No. 8) also matches p. 25.",
+      "ja": "全表彰状の署名者在任を独立確認済み：1993年3月5日・全空連会長笹川良一（1968–1995）、1994年1月15日・日本武道協議会会長江崎真澄（1996年没）、1995年1月20日・沖縄県体育協会会長吉田正善（1991年4月–1999年3月）、1996年5月20日・那覇市長親泊康晴（1984年12月–2000年11月）、1998年10月10日・文部大臣有馬朗人（1998年7月30日就任）。"
+    }
+  },
+  {
+    "id": "err-04",
+    "bookPage": "pp.25, 51–52 (photos #25, #51, #52)",
+    "section": "history",
+    "severity": "discrepancy",
+    "printedText": "p.25: 1938年（昭和13年）宮城長順先生に師事; 1957年 順道館開設; 1972年 琉球警察を退職 / p.52: 17才から師事",
+    "verifiedText": {
+      "zh": "宮里榮一生卒1922年7月5日–1999年12月11日、1957年順道館開設（部分英文網頁誤記1956年）、1970年新築移轉、1972年退休；惟開始師事宮城長順之年份，各方文獻記載在11至17歲（約1935–1939年）之間存在差異。",
+      "en": "Core milestones confirmed: born 1922-07-05, opened Jundokan in 1957 (some English pages list 1956), rebuilt concrete dojo in 1970, retired from Ryukyu Police in 1972 (one summary says 1971), died 1999-12-11. Starting age/year under Chojun Miyagi varies across sources (1938/age 15–16 on p. 25, age 17 on p. 52 & ogkk.okinawa, age 11 on Osaka branch site, age 13/1935 on some English sites).",
+      "ja": "主要年次は確認済み：1922年7月5日生、1957年順道館開設（一部英語資料に1956年表記あり）、1970年新築移転、1972年警察退職（一部英語資料に1971年表記あり）、1999年12月11日没。宮城長順先生への入門時期は、p.25（1938年・満15〜16歳）、p.52および公式沿革（17歳）、大阪支部（11歳）、英語圏資料（13歳／1935年）と差異がある。"
+    },
+    "confidence": "partial",
+    "sources": [
+      "https://ogkk.okinawa/archives/about/history",
+      "https://en.wikipedia.org/wiki/Eiichi_Miyazato",
+      "http://ogkkosakashibu.main.jp/%E6%B2%96%E7%B8%84%E5%89%9B%E6%9F%94%E6%B5%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+      "https://martial.is/sources/01KZH5KBKXH1SZ0CCDVKPM2M31"
+    ],
+    "editorNote": {
+      "zh": "第25頁註記1936年先從父習空手、1938年拜師宮城長順；第52頁與OGKK官網記17歲拜師；其他支部或英文網站則有11歲、13歲、15歲之說。順道館確切開館日「1957年4月30日」（第51頁）於公開網頁未見獨立日級核實，但1957年春落成與第9頁「心身自在」匾額題款「丁酉晩春」（1957年暮春）互相印證！",
+      "en": "Book p. 25 records Eiichi Miyazato first learning from his father in 1936 and formally becoming Chojun Miyagi's student in 1938 (age 15–16). Notably, the exact Jundokan opening date of April 30, 1957 (p. 51) is not independently dated online to the day, yet it aligns directly with the 1957 late-spring ('丁酉晩春') dedication on the Shinshin Jizai plaque (#09). Keep 1957-04-30 as printed while noting the age variance.",
+      "ja": "p.25は1936年父に手ほどきを受け1938年宮城先生に師事とし、p.52と公式沿革は17歳とする。順道館開設日「1957年4月30日」（p.51）の具体的な月日はウェブ上で独立確認できないが、#09額「心身自在」の落款「丁酉晩春」（1957年晩春）と時期が完全に合致する。"
+    }
+  },
+  {
+    "id": "err-05",
+    "bookPage": "p.64 (photo #64, top)",
+    "section": "tournaments",
+    "severity": "error",
+    "printedText": "嘉数文男（1893年10月生・六段）",
+    "verifiedText": {
+      "zh": "「1893年10月生」顯屬嚴重誤植（不可能）；實際出生年份未能從公開空手道紀錄獨立確認（已確認其活躍賽期至少涵蓋1983年至2018年）。",
+      "en": "'Born October 1893' is an impossible misprint. Fumio Kakazu's verified competitive career spans at least 1983–2018 (implying birth well after 1893, no later than 1958 if competing in the 60+ Senior division in Aug 2018). Exact birth year remains unverified in public karate sources.",
+      "ja": "「1893年10月生」は明白な誤植であり不可能。公的記録で確認できる競技歴は少なくとも1983年〜2018年に及び、正確な生年は公開の空手関係資料では未確認。"
+    },
+    "confidence": "partial",
+    "sources": [
+      "https://www.karatedo.co.jp/gojukai/rec1.html",
+      "https://www.karatedo.co.jp/gojukai/rec2.html",
+      "https://www.karatedo.co.jp/gojukai/29tai/index.html",
+      "https://okinawa-karate.okinawa/2018it/result/",
+      "https://www.karatedo.co.jp/news/topics/20180805/11858"
+    ],
+    "editorNote": {
+      "zh": "若1893年生，嘉數文男在1983年第9屆剛柔會全國賽組手中量級季軍時已89歲、1988–1989年奪得第14與第15屆一般男子型冠軍時已94–95歲、第29屆全國賽40歲以上組亞軍時已逾百歲、2018年8月第1屆沖繩空手國際大賽資深男子組（那霸手系）銅牌時更已124歲，絕對不可能！公開紀錄證實其1988年、1989年型冠軍及1990年型亞軍完全屬實（註：JKF官網rec2.html於1988年中量級組手將其姓名誤植為「嘉下図文男」）。沖繩訃報網另有一位同名「嘉数文男」於2020年2月19日享年72歲辭世（推估約1947–1948年生），但因無道場或親屬確認，不可臆斷為同一人。故忠實標註「1893年為誤植，確切生年待考」，絕不擅自推測（如1953或1963）。",
+      "en": "Official JKF Gojukai records confirm Fumio Kakazu placed 3rd in Men's Middleweight Kumite at the 9th Nationals (1983), won Men's Kata at the 14th (1988) and 15th (1989) Nationals (note: JKF's rec2.html misspells his surname as 嘉下図文男 for 1988 Middleweight Kumite 2nd), placed 2nd in Men's Kata at the 16th Nationals (1990), placed 2nd in Men's 40+ Kata at the 29th Nationals (c. 2003), and won Bronze in Naha-te Senior Men's at the 1st Okinawa Karate International Tournament (August 2018). Birth in 1893 would make him 89 in 1983 and 124 in 2018. Note: a Naha obituary (okinawaokuyami.com) lists a Fumio Kakazu passing on Feb 19, 2020 at age 72 (born c. 1947–1948), but we cannot verify whether that is the same person. Exact birth year is therefore marked unverified rather than guessed (e.g., 1953 or 1963).",
+      "ja": "全日本空手道連盟剛柔会公式記録により、1983年第9回全国大会中量級組手3位、1988年第14回型優勝（なお中量級組手2位に「嘉下図文男」との誤植あり）、1989年第15回型優勝、1990年第16回型2位、第29回全国大会40歳以上男子2位、2018年第1回沖縄空手国際大会シニア男子（那覇手系）銅賞が確認された。1893年生では2018年に124歳となり完全に誤植。なお沖縄おくやみ情報局に2020年2月19日享年72歳没の同名「嘉数文男」氏（1947〜48年頃生）が掲載されているが、同一人物か未確認のため、確切な生年は断定せず「誤植・要確認」とする。"
+    }
+  },
+  {
+    "id": "err-06",
+    "bookPage": "p.64 (photo #64, bottom)",
+    "section": "tournaments",
+    "severity": "discrepancy",
+    "printedText": "与儀実勝（1969年7月生・参段）— 1992年8月 第18回（平成4年・東京都） 型の部 優勝",
+    "verifiedText": {
+      "zh": "第18屆全日本空手道連盟剛柔會全國選手權大會（1992年8月，東京體育館）一般型項目：JKF剛柔會官方網頁記載「優勝：阿部良樹（宮城）／第2名：与儀実勝（沖繩）」。",
+      "en": "Official JKF Gojukai web archive (rec2.html) records for the 18th National Championships (August 19–30, 1992, Tokyo Metropolitan Gymnasium): Men's Kata 1st Place — Yoshiki Abe (Miyagi); 2nd Place — Jitsukatsu Yogi (Okinawa). (The 16th Nationals in 1990 is confirmed as a Yogi victory.)",
+      "ja": "全空連剛柔会公式記録（rec2.html）では、第18回全国大会（平成4年8月19日〜30日・東京体育館）型一般は「優勝：阿部良樹（宮城）／2位：与儀実勝（沖縄）」となっている（第16回・1990年の優勝は一致確認済み）。"
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.karatedo.co.jp/gojukai/rec2.html",
+      "https://www.youtube.com/watch?v=fsG_SJszAcI"
+    ],
+    "editorNote": {
+      "zh": "此為核對官方紀錄時額外發現之差異：紀念誌第64頁記與儀實勝於1992年第18屆剛柔會全國賽奪「優勝」，但JKF剛柔會官方網站（rec2.html）載其為「2位」（冠軍為宮城縣阿部良樹）。忠實保留原書記載並加註官方紀錄差異，提醒可能係紀念誌誤植或官方網頁轉錄有誤。",
+      "en": "Additional discrepancy discovered during cross-verification: the memorial book lists Yogi Jitsukatsu as Champion (優勝) at the 18th JKF Gojukai Nationals in Aug 1992, whereas JKF Gojukai's official archive (rec2.html) records him as Runner-up (2位) behind Yoshiki Abe (Miyagi). Notably, Yogi also faced Abe in the Dec 1992 20th JKF All-Japan Championships kata final. Preserve book text with this transparent note.",
+      "ja": "公式記録との照合で追加発見された差異。記念誌は1992年第18回剛柔会全国大会の与儀実勝氏を「優勝」と記すが、剛柔会公式サイト（rec2.html）は「2位」（優勝は宮城県・阿部良樹氏）とする。原典の記載を尊重しつつ差異を併記する。"
+    }
+  },
+  {
+    "id": "err-07",
+    "bookPage": "p.65 (photo #65)",
+    "section": "tournaments",
+    "severity": "error",
+    "printedText": "豊川善春（1979年10月生） — 1987年8月（平成9年・宮城県） 少年男子 個人 型",
+    "verifiedText": {
+      "zh": "1997年8月（平成9年・宮城縣）",
+      "en": "August 1997 (Heisei 9, Miyagi Prefecture — 23rd JKF Gojukai National Championships)",
+      "ja": "1997年8月（平成9年・宮城県）"
+    },
+    "confidence": "confirmed",
+    "sources": [
+      "https://www.karatedo.co.jp/gojukai/rec3.html"
+    ],
+    "editorNote": {
+      "zh": "原書印作「1987年8月（平成9年・宮城県）」，明顯為數字倒錯。平成9年為1997年；JKF剛柔會官方紀錄（rec3.html）確認第23屆全國空手道選手權大會確於平成9年（1997年）8月9–10日在宮城縣仙台市體育館舉行（且豐川善春生於1979年10月，1987年僅7歲，不可能參賽少年男子組）。第22屆亦確認為1996年長崎縣佐世保市。",
+      "en": "Printed '1987' is a clear transposition typo for '1997'. Heisei 9 equals 1997, confirmed by official JKF Gojukai records (rec3.html): the 23rd National Championships took place August 9–10, 1997 at Sendai City Gymnasium, Miyagi Prefecture. Moreover, Toyokawa (born Oct 1979) was only 7 years old in 1987 and could not have competed in the Junior Boys (少年男子) division.",
+      "ja": "「1987年」は「1997年」の明らかな誤植。平成9年は1997年であり、全空連剛柔会公式記録（rec3.html）でも第23回全国大会が平成9年（1997年）8月9日〜10日に宮城県仙台市体育館で開催されたことが確認されている（1979年生まれの豊川氏は1987年時点で満7歳）。"
+    }
+  },
+  {
+    "id": "err-08",
+    "bookPage": "p.49 (photo #49, bottom)",
+    "section": "photos",
+    "severity": "error",
+    "printedText": "台湾・高尾、順道館親善旅行　1987年12月",
+    "verifiedText": {
+      "zh": "漢字誤植：「高尾」應為台灣「高雄」（Kaohsiung）；且照片背景地標實為位於**台北**的國立**中正紀念堂**（1980年落成）。",
+      "en": "Two issues: (1) 高尾 (Takao, a mountain in Tokyo) is a homophone kanji typo for 高雄 (Kaohsiung, Taiwan); (2) the landmark directly behind the group is unmistakably the National Chiang Kai-shek Memorial Hall (中正紀念堂) in Taipei (completed 1980), not in Kaohsiung.",
+      "ja": "2点の誤り・留意点がある。(1)「高尾」は東京の地名であり、台湾の「高雄」の誤変換・誤植。(2) 写真背後の建築物は高雄市ではなく**台北市**の**中正紀念堂**（1980年完成、正面扁額に「中正紀念堂」の文字が確認できる）。"
+    },
+    "confidence": "confirmed",
+    "sources": [
+      "https://taipeinavi.jp/%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82%E3%81%BF%E3%81%A9%E3%81%93%E3%82%8D/",
+      "https://www.nippon.com/ja/articles/-/6347"
+    ],
+    "editorNote": {
+      "zh": "照片正中央建築物上方匾額清晰可見「中正紀念堂」字樣，該館位於台北市中正區，1980年落成，1987年12月確已存在（兩廳院亦於1987年落成）。原圖說寫「高尾」，除同音誤植為高雄外，亦可能該次親善旅行同時造訪台北與高雄而誤標此照地點（行程細節未見公開資料證實）。保留原圖說並詳註兩項勘誤。",
+      "en": "The vertical plaque '中正紀念堂' (Chiang Kai-shek Memorial Hall) is legible on the facade in photo #49. Located in Taipei and completed in 1980, it was a prominent landmark by December 1987. The Japanese caption writes 高尾 (Takao) instead of 高雄 (Kaohsiung), likely confusing homophones; the trip itself may have visited both Taipei and Kaohsiung (itinerary unverified externally).",
+      "ja": "写真背後の建物正面には「中正紀念堂」の扁額が明瞭に判読できる。1980年に台北市に完成した施設であり、1987年12月撮影時点での存在は確実。「高尾」は「高雄」の誤植であり、旅行自体は台北と高雄の双方を訪問した可能性もある（行程詳細は外部未確認）。"
+    }
+  },
+  {
+    "id": "err-09",
+    "bookPage": "pp.51–53 (photos #51, #52, #53)",
+    "section": "history",
+    "severity": "discrepancy",
+    "printedText": "p.51: 1914年頃受け入れ、翌年亡くなられ (1915) / p.52: 東恩納寛量先生（1853〜1915年） / p.53: 東恩納寛量先生（1853〜1917年）",
+    "verifiedText": {
+      "zh": "東恩納寛量卒年為1915年（大正4年；具體月份有10月與12月之說）。第53頁作「1917年」係屬誤植或舊碑文異說。",
+      "en": "Kanryo Higaonna's accepted death year is 1915 (Taisho 4; month disputed between October and December). The '1917' printed on p. 53 disagrees with pp. 51–52 and mainstream historical sources.",
+      "ja": "東恩納寛量先生の没年は1915年（大正4年）が定説（月は10月説・12月説あり）。p.53の「1917年」は同書p.51・p.52および一般の史料と矛盾する。"
+    },
+    "confidence": "confirmed",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%81%A9%E7%B4%8D%E5%AF%9B%E9%87%8F",
+      "https://www.odks.jp/karate/history.html",
+      "https://ogkk.okinawa/archives/about/history",
+      "https://gojuryukai.com/history.html"
+    ],
+    "editorNote": {
+      "zh": "沖繩傳統空手道振興會、OGKK官方沿革、日文維基百科及本書第51、52頁皆記載1853–1915年（享年63歲）；唯獨第53頁《略伝ト遺訓》沿用那霸松山公園顯彰碑等舊記載作「1853–1917年」（該碑亦載1889年開設道場）。保留原文並註明定説為1915年。",
+      "en": "Mainstream references (Japanese Wikipedia, Okinawa Traditional Karatedo Promotion Association, OGKK official history) and pp. 51–52 of this very book give 1853–1915. The 1917 date on p. 53 mirrors older phrasing also seen on the Naha Matsuyama Park monument inscription (alongside the 1889 dojo opening date).",
+      "ja": "沖縄伝統空手道振興会・OGKK公式沿革・日本語版Wikipediaおよび本書p.51・p.52はいずれも「1853–1915年」。p.53の「1917年」は松山公園顕彰碑等の旧記述と同系統の異記である。"
+    }
+  },
+  {
+    "id": "err-10",
+    "bookPage": "pp.52–53 (photos #52, #53)",
+    "section": "history",
+    "severity": "discrepancy",
+    "printedText": "p.52: 福州に渡り（1874〜1877年） / p.53: 二十才ニシテ中国福建省福州ニ渡リ…十五年間修行シ1889年那覇ニ唐手道場ヲ開ク",
+    "verifiedText": {
+      "zh": "東恩納寛量赴福州修行期間與返沖開館年份，在學界與各流派文獻間尚無定論（存在3年說、15年說等多種說法）；本書第52頁與第53頁內部記載互相矛盾。",
+      "en": "The duration of Kanryo Higaonna's stay in Fuzhou and exact dojo-opening year remain historically debated across sources (3-year, 8–10-year, 15-year theories). The memorial book itself contradicts itself between p. 52 (1874–1877, ~3 yrs) and p. 53 (15 yrs from age 20, opening dojo in 1889).",
+      "ja": "東恩納寛量先生の福州滞在期間と帰国・開道場年は諸説あり未確定（3年説・15年説など）。本書内でもp.52（1874〜1877年の約3年）とp.53（20歳より15年間、1889年開設）で大きく矛盾する。"
+    },
+    "confidence": "partial",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%81%A9%E7%B4%8D%E5%AF%9B%E9%87%8F",
+      "https://ogkk.okinawa/archives/about/history",
+      "https://martial.is/graph/01KZBTN23E1GQ0DG90P0BGPX9S"
+    ],
+    "editorNote": {
+      "zh": "「3年說」（1874–1877）源自宮城長順、比嘉佑直、知花朝信及東恩納孫輩口述，且與慎氏家譜載長男寛仁約1882年生相吻合；「15年說與1889年開館」則見於長嶺將真與松山公園顯彰碑（惟文獻最早弟子義村朝義約1887年入門）。兩說並陳供讀者考證。",
+      "en": "Note that the 3-year account (1874–1877) is preserved on ogkk.okinawa and aligns with family geneology recording eldest son Kanjin born c. 1882, while the 15-year account / 1889 opening reflects the Matsuyama Park monument tradition (though earliest documented student Yoshimura Chogi began c. 1887). Both accounts are recorded transparently.",
+      "ja": "3年説（1874–1877）は宮城長順・比嘉佑直らの伝承および公式沿革に見え、家譜の長男寛仁1882年生とも整合する一方、15年説・1889年開道場説は顕彰碑系記述に拠る（最古の文献弟子・義村朝義は1887年頃入門）。両説を併記する。"
+    }
+  },
+  {
+    "id": "err-11",
+    "bookPage": "p.51 & p.53 (photos #51, #53)",
+    "section": "history",
+    "severity": "discrepancy",
+    "printedText": "p.51: 1929（昭和4）年…新里仁安先生が明治神宮…剛柔流と命名した / p.53: 1930年剛柔流空手道ト流派名ヲ名乗ル",
+    "verifiedText": {
+      "zh": "一般通說為1929年（新里仁安明治神宮演武之契機）至1930年（宮城長順正式命名「剛柔流」）；另有近代史料考證明治神宮奉納武道形大會要覽為1930年11月（昭和5年），現存宮城親筆《剛柔流拳法》草稿為1931年8月。",
+      "en": "Traditional Goju-ryu accounts bridge 1929 (Jin'an Shinzato asked his style's name at Meiji Shrine) and 1930 (Chojun Miyagi formally naming it Goju-ryu). Recent archival research notes the Meiji Jingu Decade Festival program lists Shinzato's demonstration on Nov 3–4, 1930 (Showa 5) with no style listed, and Miyagi's oldest extant manuscript using the name dates to August 1931.",
+      "ja": "伝統的記述では1929年（新里仁安の明治神宮演武を契機）と1930年（宮城長順による正式命名）が併用される。近年の一次史料研究では『明治神宮鎮座十年祭 奉納武道形大會要覧』が昭和5年（1930年）11月開催（新里は流派名無記入）、現存『剛柔流拳法』草稿が1931年8月と確認されている。"
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E9%95%B7%E9%A0%86",
+      "https://gojuryukai.com/gojuryu.html",
+      "https://en.wikipedia.org/wiki/G%C5%8Dj%C5%AB-ry%C5%AB",
+      "https://kyudomugen.com/nenpyo/"
+    ],
+    "editorNote": {
+      "zh": "本書第51頁採1929年、第53頁採1930年，故出現一年差異。實務上「1929–1930年」（並註1931年文獻首見）最能兼顧傳統口述與最新文獻考證。",
+      "en": "This explains the internal one-year gap between p. 51 (1929) and p. 53 (1930). Presenting '1929–1930 (first attested in Miyagi's 1931 draft)' accurately bridges both the book's narrative and primary-source scholarship.",
+      "ja": "p.51（1929年）とp.53（1930年）の1年のズレはこの経緯に由来する。伝統的口伝（1929–1930年）と一次史料（1930年11月演武・1931年草稿）の双方を踏まえて注記する。"
+    }
+  },
+  {
+    "id": "err-12",
+    "bookPage": "p.51 vs pp.26, 52 (photos #51, #26, #52)",
+    "section": "history",
+    "severity": "error",
+    "printedText": "p.51: 1972（昭和47）年10月には…沖縄剛柔流空手道協会が…発足した / pp.26, 52: 1969年10月設立",
+    "verifiedText": {
+      "zh": "沖繩剛柔流空手道協會（OGKK）正式成立日期為1969年10月（昭和44年10月）。第51頁「1972年10月」係誤植。",
+      "en": "Confirmed founding date of the Okinawa Goju-ryu Karatedo Kyokai (OGKK): October 1969 (Showa 44). The 'October 1972' date printed on p. 51 is erroneous.",
+      "ja": "沖縄剛柔流空手道協会（OGKK）の設立は**1969年10月**（昭和44年）。p.51の「1972（昭和47）年10月」は誤植。"
+    },
+    "confidence": "confirmed",
+    "sources": [
+      "https://ogkk.okinawa/archives/about/history",
+      "http://ogkkosakashibu.main.jp/%E6%B2%96%E7%B8%84%E5%89%9B%E6%9F%94%E6%B5%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+      "https://okinawakan.weebly.com/miyazato-eiiichi.html"
+    ],
+    "editorNote": {
+      "zh": "OGKK官方沿革（ogkk.okinawa）、大阪支部官網、本書第26頁年譜（「1969年10月〜没年」）以及第52頁《沿革》（「1969年10月…設立」）皆明確指向1969年10月（初代會長宮里榮一、副會長伊波康進）。唯第51頁誤印為1972年10月（恐與沖繩復歸及宮里退休之1972年混淆）。",
+      "en": "The official OGKK website, branch dojo records, p. 26 of this book (Miyazato president from Oct 1969), and p. 52 all confirm October 1969. Page 51's 'October 1972' is an internal error (perhaps conflating OGKK's founding with 1972 Okinawa reversion / Miyazato's police retirement).",
+      "ja": "OGKK公式沿革・大阪支部・本書p.26（会長就任1969年10月〜）・p.52がいずれも1969年10月設立と明記しており、p.51の「1972年10月」は誤植（沖縄復帰・警察退職年の1972年との混同か）。"
+    }
+  },
+  {
+    "id": "err-13",
+    "bookPage": "pp.51–52 (photos #51, #52)",
+    "section": "history",
+    "severity": "discrepancy",
+    "printedText": "p.51: 1954（昭和29）年の沖縄剛柔会総会 / p.52: 1954年4月沖縄剛柔会（当時）の総会",
+    "verifiedText": {
+      "zh": "OGKK官方沿革記為「1954年4月」沖繩剛柔會總會公認；部分英文資料（如維基百科）記為「1954年2月」，且學界與其他剛柔流支脈對「是否唯一正式指定後繼者」存在不同詮釋。",
+      "en": "OGKK official history and p. 52 specify April 1954; English Wikipedia states February 1954. Additionally, historians and other Miyagi student lineages note differing perspectives on whether a single formal successor to Chojun Miyagi was universally recognized.",
+      "ja": "OGKK公式沿革・p.52は「1954年4月」とする一方、英語版Wikipedia等は「1954年2月」と記す。また宮城長順先生の「公式後継者」の位置づけについては、他会派との間で見解の相違があることも知られている。"
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ogkk.okinawa/archives/about/history",
+      "https://en.wikipedia.org/wiki/Eiichi_Miyazato",
+      "https://en.wikipedia.org/wiki/G%C5%8Dj%C5%AB-ry%C5%AB",
+      "http://ogkk-eibukan.com/about.html"
+    ],
+    "editorNote": {
+      "zh": "忠實呈現原書「1954年4月」沖繩剛柔會／剛柔流空手振興會總會公認宮里榮一先生之記錄（第52頁及OGKK官網一致），同時客觀註明英文資料有「2月」異說及流派傳承背景。",
+      "en": "Retain 'April 1954' per p. 52 and ogkk.okinawa while respectfully noting the February 1954 variant in English secondary literature and the broader context of Goju-ryu's multiple postwar lineages (Jundokan, Meibukan, Shoreikan, Shodokan, etc.).",
+      "ja": "p.52およびOGKK公式沿革の「1954年4月」を基準としつつ、英語資料の「1954年2月」説および戦後剛柔流各派の並立経緯を客観的に注記する。"
+    }
+  },
+  {
+    "id": "err-14",
+    "bookPage": "p.46 (photo #46, top & bottom)",
+    "section": "photos",
+    "severity": "note",
+    "printedText": "Bottom: 左より、比嘉佑直氏、兼島信助氏、新垣淑重氏、宮里栄一 (5 men visible) / Top: 宮城長順先生胸像受領の際　渡口政吉氏、八木明徳氏と (4 men visible)",
+    "verifiedText": {
+      "zh": "下方合照共有5位人士，但圖說僅列4名；由左至右依序為：(1)比嘉佑直、(2)兼島信助、(3)新垣淑重（第5代琉球警察本部長／警察局長，1963–1969）、(4)宮里榮一、(5)最右方未具名人士（待考）。上方合照亦有4人與宮城胸像，最左方（或其中一位）未具名。",
+      "en": "Bottom photo shows 5 men, while the caption names only 4: left-to-right are (1) Yuchoku Higa, (2) Shinsuke Kaneshima, (3) Yoshishige Arakaki (confirmed 5th Chief of the Ryukyu Police, 1963–1969), (4) Eiichi Miyazato (white shirt, light tie), and (5) an unidentified 5th man on the far right (white shirt, dark tie, glasses). Top photo shows 4 men beside Chojun Miyagi's bust, with Miyazato 2nd from left, Toguchi Seikichi & Yagi Meitoku, and 1 unnamed man.",
+      "ja": "下段写真には**5名**写っているが、キャプションは4名のみ記載。左から(1)比嘉佑直氏、(2)兼島信助氏、(3)新垣淑重氏（第5代琉球警察本部長・警察局長、1963–1969）、(4)宮里栄一先生、(5)**右端の未記載人物（身元未確認）**。上段写真にも宮城長順先生胸像の周囲に**4名**（左から2番目が宮里先生）写っており、渡口政吉氏・八木明徳氏以外の1名が未記載。"
+    },
+    "confidence": "partial",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E7%90%89%E7%90%83%E8%AD%A6%E5%AF%9F",
+      "https://ja.wikipedia.org/wiki/%E5%80%8B%E4%BA%BA%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC%E8%AA%8D%E5%8F%AF%E6%B1%9A%E8%81%B7%E4%BA%8B%E4%BB%B6",
+      "https://okinawakentaikyo.com/user.php?CMD=101401200000190"
+    ],
+    "editorNote": {
+      "zh": "特別勘誤：宮里榮一先生在下方照片中實為「左起第4位」，非最右端第5位！最右端戴深色眼鏡、打深色領帶之第5位人士與上方照片之第4位人士，均無可靠公開來源佐證，嚴禁臆測姓名，一律標註為「姓名未載（待考）」。另確認「新垣淑重」確係琉球警察第5代警察本部長（1963–1968）及警察局長（1968–1969），足見此合影係警察武道界與沖繩空手界交流場合。",
+      "en": "Visual verification confirms Eiichi Miyazato stands 4th from left (NOT 5th) in the bottom photo. Neither the 5th man on the far right nor the unnamed 4th man in the top bust photo can be reliably identified from public sources; both must remain labeled unidentified. Notably, 新垣淑重 (Yoshishige Arakaki) is verified as the 5th Chief of the Ryukyu Police (1963–1969), confirming this gathering relates to Miyazato's police/martial arts network.",
+      "ja": "目視確認により、下段写真の宮里栄一先生は左から**4番目**（5番目ではない）である。下段右端の人物および上段の未記載1名は信頼できる公開史料で身元を確認できないため、推測による氏名記載は行わず「未確認」とする。なお新垣淑重氏は第5代琉球警察本部長（1963–1968）・警察局長（1968–1969）と確認された。"
+    }
+  },
+  {
+    "id": "err-15",
+    "bookPage": "p.78 (photo #73)",
+    "section": "teachings",
+    "severity": "typo",
+    "printedText": "弾には、坐禅・立禅・臥禅・動禅があると言われているが、三戦は動禅・立禅である。",
+    "verifiedText": {
+      "zh": "禅には（中文譯：禪有坐禪、立禪、臥禪、動禪）",
+      "en": "禅には ('In Zen, there is seated, standing, reclining, and moving Zen...')",
+      "ja": "禅には、坐禅・立禅・臥禅・動禅があると言われているが…"
+    },
+    "confidence": "confirmed",
+    "sources": [],
+    "editorNote": {
+      "zh": "原書第78頁排印明顯形近錯字「弾」→「禅」（緊接下文「坐禅・立禅・臥禅・動禅」可資確證）。",
+      "en": "Obvious typesetting error on p. 78: 弾 (bullet/pluck) should read 禅 (Zen), as immediately confirmed by the following words 坐禅・立禅・臥禅・動禅.",
+      "ja": "p.78の明らかな誤植。「弾」は直後の「坐禅・立禅・臥禅・動禅」より「禅」の誤り。"
+    }
+  },
+  {
+    "id": "err-16",
+    "bookPage": "p.78 (photo #73)",
+    "section": "teachings",
+    "severity": "typo",
+    "printedText": "複式深呼吸を行い続けていると、自然と精神も統一されてくる。",
+    "verifiedText": {
+      "zh": "腹式深呼吸（腹式深呼吸）",
+      "en": "腹式深呼吸 (deep abdominal / diaphragmatic breathing)",
+      "ja": "腹式深呼吸を行い続けていると、自然と精神も統一されてくる。"
+    },
+    "confidence": "confirmed",
+    "sources": [],
+    "editorNote": {
+      "zh": "原書第78頁同音誤植「複式」→「腹式」（前一段落正確印作「常時腹式深呼吸を行なうようになり」）。",
+      "en": "Homophone typo on p. 78: 複式 (compound/double-entry) should be 腹式 (abdominal), matching the correct 腹式深呼吸 in the immediately preceding paragraph.",
+      "ja": "p.78の同音誤植。「複式」は前段落の正しい表記「腹式深呼吸」と対照して「腹式」が正しい。"
+    }
+  },
+  {
+    "id": "err-17",
+    "bookPage": "p.79 (photo #74)",
+    "section": "teachings",
+    "severity": "typo",
+    "printedText": "指導要領：三戦第一……三歩進んで三歩元の位置へ戻る。／第一……三歩進んで後方へ回り、三歩後へ進んで回ってまた三歩進んで元の位置へ戻る。",
+    "verifiedText": {
+      "zh": "第二……（即「三戰第二」）",
+      "en": "Sanchin Dai-ni (三戦第二 — the second item under Teaching Outline)",
+      "ja": "（三戦）第二……三歩進んで後方へ回り…"
+    },
+    "confidence": "confirmed",
+    "sources": [],
+    "editorNote": {
+      "zh": "指導要領第二行誤重複印為「第一」，應為「第二」（三戰第二，轉身往復之型）。",
+      "en": "The second line under 指導要領 (Teaching Outline) erroneously repeats 第一 (Dai-ichi) instead of 第二 (Dai-ni, Sanchin Dai-ni with turns).",
+      "ja": "「指導要領」2項目目が「第一」と重複誤植されているが、内容（後方へ回り往復する三戦）から「第二（三戦第二）」の誤り。"
+    }
+  },
+  {
+    "id": "err-18",
+    "bookPage": "p.78–79 (photos #73, #74)",
+    "section": "teachings",
+    "severity": "note",
+    "printedText": "p.78: 臍下三糧 / 顎の両側による胸鎖乳突筋 / 坐禅でも「耳と肩と相対し、鼻と臍とを相うかがわしむ」 / p.79: 何歩進退い",
+    "verifiedText": {
+      "zh": "原書《三戰》另有數處細微疑誤：「臍下三糧」疑為「臍下三糎」（3公分）、「顎の両側による」疑為「にある」、「何歩進退い」疑為「進退し」；坐禪引文出自道元禪師《普勸坐禪儀》「耳と肩と対し、鼻と臍と対せしめんことを要す」。",
+      "en": "Additional minor typesetting/phrasing anomalies on pp. 78–79: 臍下三糧 likely misprints 臍下三糎 (3 cm below the navel); 顎の両側による likely means にある; 何歩進退い likely means 進退し. The zazen posture quotation paraphrases Dogen's Fukanzazengi ('耳と肩と対し、鼻と臍と対せしめんことを要す').",
+      "ja": "p.78–79のその他の微細な誤植候補：「臍下三糧」→「臍下三糎（センチ）」（※次語が一寸五分＝約4.5cm）、「顎の両側による」→「にある」、「何歩進退い」→「進退し」。坐禅姿勢の引用は道元『普勧坐禅儀』の「耳と肩と対し、鼻と臍と対せしめんことを要す」の意訳・異文。"
+    },
+    "confidence": "high",
+    "sources": [
+      "https://kougetsuin.com/blog/%E7%A6%85%E3%81%AE%E3%81%93%E3%81%A8%E3%81%B0/7847",
+      "https://www.sets.ne.jp/~zenhomepage/hukanzazenngi.htm"
+    ],
+    "editorNote": {
+      "zh": "以上細微字詞於數位版忠實保留原印文字，並附註釋便於讀者對照正確術語及經典出處。",
+      "en": "These minor typographical anomalies are flagged in editorial notes while preserving the original 2001/1978 printed text faithfully.",
+      "ja": "これらの微細な字句は原文を尊重してそのまま残し、注釈として正しい用語候補と典拠を付記する。"
+    }
+  },
+  {
+    "id": "err-19",
+    "bookPage": "p.65 (photo #67)",
+    "section": "teachings",
+    "severity": "note",
+    "printedText": "或る日、先生に私が「先生は牛肉でも掴むと聞いておりますが事実ですか」と尋ねたところ、そんなことは全くないと否定され、逆に説教された。",
+    "verifiedText": {
+      "zh": "確認第67號掃描原圖明確印作「牛肉でも掴む」（指徒手攫撕牛肉之傳聞）。原文無排印錯字。",
+      "en": "Directly verified against scan #67 (p. 65): the text genuinely reads 「牛肉でも掴む」 ('grabbing/tearing even beef [with bare hands]'), reflecting a rumor about Chojun Miyagi's grip strength that Miyagi flatly denied while scolding Miyazato.",
+      "ja": "画像#67（p.65）を直接目視確認：「牛肉でも掴む」と明瞭に印刷されており誤植ではない（宮城長順先生の怪力伝説に対する宮里先生の質問と、先生による否定・説教の逸話）。"
+    },
+    "confidence": "confirmed",
+    "sources": [],
+    "editorNote": {
+      "zh": "外部搜尋未見原書1978年版逐字電子檔可比對「牛肉」或「生肉」，但就2001年紀念誌原圖（#67）而言「牛肉でも掴む」字跡清晰無誤。翻譯時應忠實表達「徒手抓取／扯斷牛肉」之語意。",
+      "en": "No digitized verbatim copy of the 1978 Japanese text was found online to compare 牛肉 vs. 生肉, so #67 serves as the authoritative primary source: 牛肉でも掴む is crisp and clearly printed. Translate idiomatically as tearing/gripping raw beef barehanded.",
+      "ja": "1978年版の電子全文はウェブ上に確認できないため、#67の印刷面を一次典拠として「牛肉でも掴む」をそのまま採用・収録する。"
+    }
+  },
+  {
+    "id": "err-20",
+    "bookPage": "pp.56 & 58 (photos #56 & #58)",
+    "section": "duplicates",
+    "severity": "note",
+    "printedText": "故宮城長順先生追善剛柔流空手道大会　1955年12月8日　5列目右から伊波康進、宮里栄一",
+    "verifiedText": {
+      "zh": "完全重複之翻拍影像（IMG20261225015156.jpg 與 IMG20261225015218.jpg，拍攝間隔22秒）。網站圖庫已去重。",
+      "en": "Duplicate scan of the identical 1955-12-08 Chojun Miyagi memorial tournament group photo (#56 shot at 01:51:56, #58 shot at 01:52:18 — 22 seconds apart with slightly different lighting/glare). Deduplicated to a single archive entry.",
+      "ja": "同一の1955年12月8日「故宮城長順先生追善剛柔流空手道大会」集合写真の重複撮影（#56: 01:51:56撮影、#58: 01:52:18撮影、22秒差）。アーカイブ上はより鮮明な1枚のみを採用し重複排除する。"
+    },
+    "confidence": "confirmed",
+    "sources": [],
+    "editorNote": {
+      "zh": "比對兩張原圖，圖說文字、構圖及書本邊緣一致，僅右上反光角度略異，屬翻拍時重複拍攝同一頁面。",
+      "en": "Visual comparison confirms identical printed photo, caption, and layout; only upper-right specular glare differs slightly, confirming a double capture of the same spread.",
+      "ja": "両画像の図版・キャプション・配置は完全に一致し、右上の照明反射角度のみ異なるため、同一ページの二重撮影と判断される。"
+    }
+  },
+  {
+    "id": "err-21",
+    "bookPage": "p.9 (photo #09)",
+    "section": "photos",
+    "severity": "note",
+    "printedText": "Top plaque: 心身自在 / Bottom plaque: 究道無限",
+    "verifiedText": {
+      "zh": "上方「心身自在」匾額左款可辨識為「丁酉晩春為祝 宮里栄一君之 空手道場落成 ○○書」（即1957年暮春，賀順道館落成），惟書家名草書難以辨認、未獲確認。下方「究道無限」匾額左款為「為宮里道場 ○石書」（似「茅石／萬石／芳石」），作者身分未經獨立確認。",
+      "en": "Top plaque (心身自在, read right-to-left) bears the dedication 「丁酉晩春為祝 宮里栄一君之 空手道場落成 ○○書」 — dated late spring 1957 (丁酉 = 1957), celebrating the completion of Eiichi Miyazato's karate dojo (matching Jundokan's Apr 1957 opening!). The calligrapher's cursive signature (○○書) is illegible/unverified. Bottom plaque (究道無限) reads 「為宮里道場 ○石書」 (possibly 茅石 / 萬石 / 芳石), calligrapher unverified.",
+      "ja": "上段額「心身自在」の落款は「丁酉晩春為祝 宮里栄一君之 空手道場落成 ○○書」と判読でき、1957年（丁酉）晩春の順道館道場落成祝であることが確認できる（筆者の署名は草書のため未確定）。下段額「究道無限」の落款は「為宮里道場 ○石書」（茅石・萬石・芳石等に見えるが特定不能・未確認）。"
+    },
+    "confidence": "partial",
+    "sources": [],
+    "editorNote": {
+      "zh": "經放大檢視高解析原圖（3072×4096）後，確認兩塊匾額均為賀宮里榮一先生／道場之贈書，尤以「丁酉晩春」（1957年）為順道館開館年代提供極佳物證。因書家落款缺乏公開記錄佐證，絕不臆測作者姓名。",
+      "en": "High-resolution inspection (3072×4096) confirms the 1957 dating on Shinshin Jizai as direct corroborating artifact evidence for Jundokan's founding year. Both calligraphers' names remain unverified and should not be guessed.",
+      "ja": "高解像度原図の拡大確認により、「心身自在」額の年紀「丁酉晩春（1957年）」が順道館開設時期を裏付ける貴重な一次資料と判明。両額の筆者名は確定できないため推測表記を避ける。"
+    }
+  },
+  {
+    "id": "err-22",
+    "bookPage": "pp.66, 70, 73, 76, 79 (photos #68, #70–#72, #74)",
+    "section": "teachings",
+    "severity": "note",
+    "printedText": "『沖縄伝剛柔流空手道』1978年より",
+    "verifiedText": {
+      "zh": "宮里榮一著，1978年6月由「実業の世界社」出版；英譯書名為 Okinawa-den Goju-ryu Karatedo（原PDF/書面多作 OKINAWA DEN - GOJURYU KARATE-DO）。",
+      "en": "Eiichi Miyazato, 『沖縄伝・剛柔流空手道』 (Okinawa-den Goju-ryu Karatedo; bilingual/English edition titled OKINAWA DEN - GOJURYU KARATE-DO, June 1978; Japanese publisher 実業の世界社 / Jitsugyo no Sekaisha).",
+      "ja": "宮里栄一著『沖縄伝・剛柔流空手道』（1978年6月・実業の世界社刊）。英語題名：Okinawa-den Goju-ryu Karatedo（流布版表記：OKINAWA DEN - GOJURYU KARATE-DO）。"
+    },
+    "confidence": "confirmed",
+    "sources": [
+      "https://archive.org/download/75627653OkinawaDenGojuRyuKaratedoSenseiEiichiMiyazatoJune1978/75627653-Okinawa-Den-Goju-Ryu-Karatedo-Sensei-Eiichi-Miyazato-June-1978.pdf",
+      "https://theecofilms.com/goods/detail/S83371121575.html"
+    ],
+    "editorNote": {
+      "zh": "該書英文版原書已於1978年出版（非本次2001年紀念誌缺頁部分所附之全譯文），本網站提供之繁體中文與現代英譯係據2001年紀念誌收錄之1978年日文原文重新忠實譯出。",
+      "en": "The original 1978 book was published in Japanese by 実業の世界社 (June 1978) and circulated in English translation under the title Okinawa-den Goju-ryu Karatedo (also styled OKINAWA DEN - GOJURYU KARATE-DO). Note clearly that the memorial website's zh-Hant and en translations are newly translated from the 1978 Japanese text reprinted in the 2001 book.",
+      "ja": "原著は1978年6月に実業の世界社より刊行され、英語圏では Okinawa-den Goju-ryu Karatedo として知られる。当サイトの中国語・英語訳は2001年記念誌掲載の原文から新たに翻訳した旨を明記する。"
+    }
+  }
+]

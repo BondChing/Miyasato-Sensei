@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { teachings } from '../../../lib/data';
+import { LOCALES, UI, localeUrl, tText } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/types';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+---
+
+<BaseLayout
+  locale={locale}
+  title={tText(UI.nav.teachings, locale)}
+  description={tText(UI.teachings.subtitle, locale)}
+>
+  <section class="border-b border-sumi/10 bg-washi-deep">
+    <div class="mx-auto max-w-[1100px] px-6 sm:px-8 lg:px-10 py-14 sm:py-20 space-y-3">
+      <p class="text-[12px] tracking-[0.12em] text-stone">{tText(UI.teachings.eyebrow, locale)}</p>
+      <h1 class="font-display text-[34px] sm:text-[44px] font-medium leading-[1.16] text-sumi">
+        {tText(UI.teachings.title, locale)}
+      </h1>
+      <p class="font-reading text-[15.5px] leading-[1.85] text-graphite max-w-2xl pt-1">
+        {tText(UI.teachings.subtitle, locale)}
+      </p>
+    </div>
+  </section>
+
+  <section class="w-full py-14 sm:py-20 bg-washi">
+    <div class="mx-auto max-w-[1100px] px-6 sm:px-8 lg:px-10">
+      <ol class="divide-y divide-sumi/12 border-t border-sumi/15">
+        {teachings.map((item, idx) => (
+          <li>
+            <a
+              href={localeUrl(locale, `teachings/${item.id}`)}
+              class="group reveal grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 py-8 items-start transition-colors hover:bg-washi-deep/50 px-2 -mx-2"
+            >
+              <span class="md:col-span-1 text-[15px] text-stone tabular-nums font-en-display pt-1">
+                {String(idx + 1).padStart(2, '0')}
+              </span>
+              <div class="md:col-span-9 space-y-2">
+                <p class="text-[12px] text-stone tabular-nums">
+                  1978{item.bookPages ? ` · ${tText(UI.common.bookPage, locale)} ${Array.isArray(item.bookPages) ? item.bookPages.join('–') : item.bookPages}` : ''}
+                </p>
+                <h2 class="font-display text-[24px] sm:text-[26px] font-medium text-sumi group-hover:text-vermilion transition-colors leading-snug">
+                  {tText(item.title, locale)}
+                </h2>
+                {item.originalEnglishTitle && locale !== 'en' && (
+                  <p class="font-en-display text-[14.5px] text-stone">{item.originalEnglishTitle}</p>
+                )}
+                <p class="font-reading text-[14.5px] leading-[1.85] text-graphite max-w-2xl pt-0.5">
+                  {tText(item.summary, locale)}
+                </p>
+              </div>
+              <span class="md:col-span-2 md:text-right self-center text-[13px] text-graphite group-hover:text-vermilion transition-colors">
+                {tText(UI.common.readMore, locale)} →
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</BaseLayout>

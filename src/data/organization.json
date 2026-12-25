@@ -1,0 +1,98 @@
+{
+  "title": {
+    "ja": "沖縄剛柔流空手道協会組織図（2001年）",
+    "zh": "沖繩剛柔流空手道協會組織圖（2001年）",
+    "en": "Okinawa Goju-ryu Karatedo Kyokai Organization Chart (2001)"
+  },
+  "sourceScans": ["#61", "#62"],
+  "scanImages": [
+    "/images/artifacts/org-chart-p61.webp",
+    "/images/artifacts/org-chart-p62.webp"
+  ],
+  "structureSummary": [
+    { "role": { "ja": "顧問", "zh": "顧問", "en": "Advisors" }, "count": 2 },
+    { "role": { "ja": "相談役", "zh": "相談役（資深評議）", "en": "Counselors" }, "count": 8 },
+    { "role": { "ja": "会長", "zh": "會長", "en": "President" }, "count": 1 },
+    { "role": { "ja": "副会長", "zh": "副會長", "en": "Vice Presidents" }, "count": 3 },
+    { "role": { "ja": "理事長", "zh": "理事長", "en": "Chairman of the Board" }, "count": 1 },
+    { "role": { "ja": "副理事長", "zh": "副理事長", "en": "Vice Chairman of the Board" }, "count": 1 },
+    { "role": { "ja": "常任理事", "zh": "常任理事", "en": "Standing Directors" }, "count": 12 },
+    { "role": { "ja": "事務局", "zh": "事務局（秘書處及財務）", "en": "Secretariat & Treasury" }, "count": 4 }
+  ],
+  "groups": [
+    {
+      "id": "advisors",
+      "title": { "ja": "顧問（2名）", "zh": "顧問（2名）", "en": "Advisors (2)" },
+      "members": [
+        { "nameJa": "宮城健", "nameZh": "宮城健", "romaji": "Miyagi Ken" },
+        { "nameJa": "宮里善博", "nameZh": "宮里善博", "romaji": "Miyazato Yoshihiro", "tributeId": "miyazato-yoshihiro" }
+      ]
+    },
+    {
+      "id": "counselors",
+      "title": { "ja": "相談役（8名）", "zh": "相談役（8名）", "en": "Counselors (8)" },
+      "members": [
+        { "nameJa": "新崎常雄", "nameZh": "新崎常雄", "romaji": "Arasaki Tsuneo" },
+        { "nameJa": "幸地春雄", "nameZh": "幸地春雄", "romaji": "Kochi Haruo" },
+        { "nameJa": "金城清吉", "nameZh": "金城清吉", "romaji": "Kinjyo Seikichi" },
+        { "nameJa": "備瀬知信", "nameZh": "備瀨知信", "romaji": "Bise Tomonobu" },
+        { "nameJa": "鈴木昭彦", "nameZh": "鈴木昭彥", "romaji": "Suzuki Akihiko" },
+        { "nameJa": "喜納吉徳", "nameZh": "喜納吉德", "romaji": "Kina Yoshitoku" },
+        { "nameJa": "志喜屋新孝", "nameZh": "志喜屋新孝", "romaji": "Shikiya Shinko" },
+        { "nameJa": "村松貴巳彦", "nameZh": "村松貴巳彥", "romaji": "Muramatsu Kimihiko" }
+      ]
+    },
+    {
+      "id": "president",
+      "title": { "ja": "会長（1名）", "zh": "會長（1名）", "en": "President (1)" },
+      "members": [
+        { "nameJa": "伊波康進", "nameZh": "伊波康進", "romaji": "Iha Kousin", "tributeId": "iha-kousin" }
+      ]
+    },
+    {
+      "id": "vice-presidents",
+      "title": { "ja": "副会長（3名）", "zh": "副會長（3名）", "en": "Vice Presidents (3)" },
+      "members": [
+        { "nameJa": "比知屋義夫", "nameZh": "比知屋義夫", "romaji": "Hichiya Yoshio" },
+        { "nameJa": "安田哲之助", "nameZh": "安田哲之助", "romaji": "Yasuda Tetsunosuke" },
+        { "nameJa": "嶺井南康", "nameZh": "嶺井南康", "romaji": "Minei Nanko" }
+      ]
+    },
+    {
+      "id": "board-executives",
+      "title": { "ja": "理事長・副理事長", "zh": "理事長・副理事長", "en": "Board Chairman & Vice Chairman" },
+      "members": [
+        { "role": { "ja": "理事長", "zh": "理事長", "en": "Chairman of the Board" }, "nameJa": "照屋幸栄", "nameZh": "照屋幸榮", "romaji": "Teruya Koei" },
+        { "role": { "ja": "副理事長", "zh": "副理事長", "en": "Vice Chairman of the Board" }, "nameJa": "島袋賢栄", "nameZh": "島袋賢榮", "romaji": "Shimabukuro Kenei" }
+      ]
+    },
+    {
+      "id": "standing-directors",
+      "title": { "ja": "常任理事（12名）", "zh": "常任理事（12名）", "en": "Standing Directors (12)" },
+      "members": [
+        { "nameJa": "仲本喜一", "nameZh": "仲本喜一", "romaji": "Nakamoto Kiichi" },
+        { "nameJa": "新垣良盛", "nameZh": "新垣良盛", "romaji": "Arakaki Yoshimori" },
+        { "nameJa": "入部真一", "nameZh": "入部真一", "romaji": "Iribe Shinichi" },
+        { "nameJa": "大嶺芳重", "nameZh": "大嶺芳重", "romaji": "Omine Yoshishige" },
+        { "nameJa": "金城真吉", "nameZh": "金城真吉", "romaji": "Kinjyo Shinkichi" },
+        { "nameJa": "喜久川政成", "nameZh": "喜久川政成", "romaji": "Kikukawa Masanari", "championId": "kikukawa-masanari" },
+        { "nameJa": "知念真三", "nameZh": "知念真三", "romaji": "Chinen Shinzo", "championId": "chinen-shinzo" },
+        { "nameJa": "村松真孝", "nameZh": "村松真孝", "romaji": "Muramatu Masataka", "tributeId": "muramatu-masataka" },
+        { "nameJa": "兼浜政雄", "nameZh": "兼濱政雄", "romaji": "Kanehama Masao" },
+        { "nameJa": "嘉手苅徹", "nameZh": "嘉手苅徹", "romaji": "Kadekaru Toru" },
+        { "nameJa": "翁長良一", "nameZh": "翁長良一", "romaji": "Onaga Ryoichi", "tributeId": "onaga-ryoichi" },
+        { "nameJa": "上地善雄", "nameZh": "上地善雄", "romaji": "Uechi Yoshio" }
+      ]
+    },
+    {
+      "id": "secretariat",
+      "title": { "ja": "事務局", "zh": "事務局", "en": "Secretariat & Treasury" },
+      "members": [
+        { "role": { "ja": "事務局長", "zh": "事務局長", "en": "Secretary-General" }, "nameJa": "平田清栄", "nameZh": "平田清榮", "romaji": "Hirata Seiei", "isHongKongLineage": true },
+        { "role": { "ja": "事務局次長", "zh": "事務局次長", "en": "Deputy Secretary-General" }, "nameJa": "幸喜源成", "nameZh": "幸喜源成", "romaji": "Koki Gensei" },
+        { "role": { "ja": "会計長", "zh": "會計長", "en": "Chief Treasurer" }, "nameJa": "徳田祐志", "nameZh": "德田祐志", "romaji": "Tokuda Yuji" },
+        { "role": { "ja": "会計", "zh": "會計", "en": "Treasurer" }, "nameJa": "高良正剛", "nameZh": "高良正剛", "romaji": "Takara Masatake" }
+      ]
+    }
+  ]
+}

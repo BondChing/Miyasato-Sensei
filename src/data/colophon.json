@@ -1,0 +1,50 @@
+{
+  "title": {
+    "ja": "宮里栄一先生三回忌追善記念誌",
+    "zh": "宮里榮一先生三回忌追善紀念誌",
+    "en": "Memorial Volume for the Third Anniversary (San-kaiki) of Master Eiichi Miyazato"
+  },
+  "spineCoverTitle": {
+    "ja": "剛柔呑吐",
+    "zh": "剛柔呑吐",
+    "en": "Goju Donto (Inhaling Hard and Exhaling Soft)"
+  },
+  "publishedDate": "2001-07-29",
+  "publishedDateDisplay": {
+    "ja": "2001年7月29日発行",
+    "zh": "2001年7月29日發行",
+    "en": "Published July 29, 2001"
+  },
+  "publisher": {
+    "name": {
+      "ja": "沖縄剛柔流空手道協会",
+      "zh": "沖繩剛柔流空手道協會",
+      "en": "Okinawa Goju-ryu Karatedo Kyokai (OGKK)"
+    },
+    "address": {
+      "ja": "沖縄県那覇市安里2-6-13",
+      "zh": "沖繩縣那霸市安里 2-6-13",
+      "en": "2-6-13 Asato, Naha, Okinawa, Japan"
+    },
+    "tel": "098-863-0011"
+  },
+  "printer": {
+    "name": {
+      "ja": "文進印刷株式会社",
+      "zh": "文進印刷株式會社",
+      "en": "Bunshin Printing Co., Ltd."
+    },
+    "address": {
+      "ja": "沖縄県糸満市西崎町5-10-14",
+      "zh": "沖繩縣糸滿市西崎町 5-10-14",
+      "en": "5-10-14 Nishizaki-cho, Itoman, Okinawa, Japan"
+    },
+    "tel": "098-994-5777"
+  },
+  "sourceScan": "#75",
+  "originalTextNote": {
+    "ja": "2001年7月29日発行／発行者：沖縄剛柔流空手道協会（沖縄県那覇市安里2-6-13・TEL 098-863-0011）／印刷：文進印刷株式会社（沖縄県糸満市西崎町5-10-14・TEL 098-994-5777）",
+    "zh": "原書載於第75張掃描頁（奧付）。註：書末道場名簿（第83–91頁）依專案規劃未予收錄。",
+    "en": "Transcribed from the colophon (scan #75). Note: The dojo directory (pp. 83–91 of the original volume) is intentionally omitted from this digital archive."
+  }
+}

@@ -1,0 +1,19 @@
+# Canonical locale normalization & legacy route redirects
+/zh-Hant/*  /zh/:splat  301
+/zh-TW/*    /zh/:splat  301
+/zh-HK/*    /zh/:splat  301
+/jp/*       /ja/:splat  301
+/en-US/*    /en/:splat  301
+
+# Ensure trailing slash convenience for top-level language roots
+/zh  /zh/  301
+/en  /en/  301
+/ja  /ja/  301
+
+# Friendly aliases
+/master/*     /zh/master/:splat     302
+/tributes/*   /zh/tributes/:splat   302
+/archive/*    /zh/archive/:splat    302
+/heritage/*   /zh/heritage/:splat   302
+/teachings/*  /zh/teachings/:splat  302
+/about/*      /zh/about/:splat      302

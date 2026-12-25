@@ -1,0 +1,106 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SearchModal from '../components/SearchModal.astro';
+import { HTML_LANG, LOCALES, OG_LOCALE, UI, switchLocalePath, tText } from '../lib/i18n';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  title?: string;
+  description?: string;
+  ogImage?: string;
+  hideChrome?: boolean;
+}
+
+const {
+  locale,
+  title,
+  description = tText(UI.siteSubtitle, locale),
+  ogImage = '/images/hero/miyazato-1972-portrait.webp',
+  hideChrome = false,
+} = Astro.props;
+
+const siteName = tText(UI.siteName, locale);
+const fullTitle = title ? `${title} — ${siteName}` : siteName;
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site || 'https://miyazato.ogkk-hk.org').href;
+const ogImageUrl = ogImage.startsWith('http')
+  ? ogImage
+  : new URL(ogImage, Astro.site || 'https://miyazato.ogkk-hk.org').href;
+---
+
+<!doctype html>
+<html lang={HTML_LANG[locale]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    {LOCALES.map((loc) => (
+      <link
+        rel="alternate"
+        hreflang={HTML_LANG[loc]}
+        href={new URL(switchLocalePath(Astro.url.pathname, loc), Astro.site || 'https://miyazato.ogkk-hk.org').href}
+      />
+    ))}
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={new URL('/zh/', Astro.site || 'https://miyazato.ogkk-hk.org').href}
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:locale" content={OG_LOCALE[locale]} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="theme-color" content="#192438" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="min-h-screen flex flex-col bg-washi text-sumi selection:bg-indigo selection:text-washi">
+    {!hideChrome && <Header locale={locale} />}
+
+    <main id="main-content" class="flex-1 w-full">
+      <slot />
+    </main>
+
+    {!hideChrome && <Footer locale={locale} />}
+    {!hideChrome && <SearchModal locale={locale} />}
+
+    <script is:inline>
+      (function () {
+        var els = document.querySelectorAll('.reveal');
+        if (!els.length) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+          els.forEach(function (el) { el.classList.add('is-visible'); });
+          return;
+        }
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+        els.forEach(function (el) { obs.observe(el); });
+      })();
+    </script>
+  </body>
+</html>

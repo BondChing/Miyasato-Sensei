@@ -1,0 +1,296 @@
+@import "tailwindcss";
+
+@theme {
+  /* Restrained museum monograph palette derived from the 2001 printed volume and official OGKK emblem */
+  --color-washi: #FAF9F6;
+  --color-washi-deep: #F2F0EB;
+  --color-parchment: #E8E5DE;
+  --color-sumi: #171716;
+  --color-graphite: #4E4C47;
+  --color-stone: #6F6C65;
+  --color-indigo: #192438;
+  --color-indigo-deep: #121A2A;
+  --color-indigo-soft: #24334F;
+  --color-vermilion: #9A2C23;
+  --color-vermilion-deep: #7C221A;
+  --color-gold: #C8C3B8;      /* Neutral stone hairline (kept token name for utility safety) */
+  --color-gold-soft: #D6D3CB; /* Muted warm-white ink on dark matte bands */
+
+  /* Typography stacks: crisp editorial serif + clean neutral sans */
+  --font-display-zh: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  --font-display-ja: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-display-en: "Source Serif 4", Georgia, serif;
+  --font-serif-en: "Source Serif 4", Georgia, serif;
+  --font-sans-zh: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-sans-ja: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif;
+  --font-sans-en: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --bg-washi: #FAF9F6;
+  --bg-washi-deep: #F2F0EB;
+  --ink-sumi: #171716;
+  --ink-graphite: #4E4C47;
+  --ink-stone: #6F6C65;
+  --accent-indigo: #192438;
+  --accent-indigo-deep: #121A2A;
+  --accent-vermilion: #9A2C23;
+  --rule-hairline: rgba(23, 23, 22, 0.12);
+  --rule-strong: rgba(23, 23, 22, 0.28);
+  --header-height: 4.5rem;
+}
+
+html {
+  background-color: var(--bg-washi);
+  color: var(--ink-sumi);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+html[lang="zh-Hant"] {
+  --font-display: var(--font-display-zh);
+  --font-reading: var(--font-display-zh);
+  --font-ui: var(--font-sans-zh);
+}
+
+html[lang="ja"] {
+  --font-display: var(--font-display-ja);
+  --font-reading: var(--font-display-ja);
+  --font-ui: var(--font-sans-ja);
+}
+
+html[lang="en"] {
+  --font-display: var(--font-display-en);
+  --font-reading: var(--font-serif-en);
+  --font-ui: var(--font-sans-en);
+}
+
+body {
+  background-color: var(--bg-washi);
+  color: var(--ink-sumi);
+  font-family: var(--font-ui), "Inter", sans-serif;
+  line-height: 1.65;
+  overflow-x: clip;
+  position: relative;
+}
+
+/* Flat, matte clothbound surface (echoes the 2001 monograph cover without synthetic textures) */
+.cloth-surface {
+  background-color: var(--accent-indigo);
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-reading {
+  font-family: var(--font-reading), Georgia, serif;
+}
+
+.font-ui {
+  font-family: var(--font-ui), system-ui, sans-serif;
+}
+
+.font-cjk-serif {
+  font-family: "Noto Serif JP", "Noto Serif TC", "Yu Mincho", serif;
+}
+
+.font-en-display {
+  font-family: "Source Serif 4", Georgia, serif;
+}
+
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* Editorial prose rhythm */
+.prose-editorial p {
+  margin-bottom: 1.6em;
+  text-wrap: pretty;
+}
+
+html[lang="zh-Hant"] .prose-editorial p,
+html[lang="ja"] .prose-editorial p {
+  line-height: 2.08;
+  letter-spacing: 0.02em;
+  font-size: 1.02rem;
+}
+
+html[lang="en"] .prose-editorial p {
+  line-height: 1.85;
+  font-size: 1.06rem;
+}
+
+.prose-editorial-jp p {
+  font-family: "Noto Serif JP", "Yu Mincho", serif;
+  line-height: 2.08;
+  letter-spacing: 0.02em;
+  font-size: 0.98rem;
+  margin-bottom: 1.6em;
+  color: #262522;
+}
+
+/* Quiet single-line gallery plate mat (no double gold frames or heavy drop shadows) */
+.museum-frame {
+  position: relative;
+  border: 1px solid rgba(23, 23, 22, 0.11);
+}
+
+.museum-frame-dark {
+  position: relative;
+  border: 1px solid rgba(250, 249, 246, 0.14);
+}
+
+/* Restrained editorial underline link */
+.link-hairline {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-bottom: 2px;
+  border-bottom: 1px solid currentColor;
+  transition: opacity 0.2s ease;
+}
+.link-hairline:hover,
+.link-hairline:focus-visible {
+  opacity: 0.65;
+}
+
+/* Gentle scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-washi);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(23, 23, 22, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(23, 23, 22, 0.38);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* High-contrast editorial underline & active tabs */
+.mzm-pill-btn {
+  background-color: transparent;
+  color: var(--ink-graphite);
+  border-bottom: 2px solid transparent;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+.mzm-pill-btn:hover {
+  color: var(--ink-sumi);
+}
+.mzm-pill-btn[data-active="true"],
+.mzm-pill-btn[aria-selected="true"],
+.mzm-pill-btn[aria-pressed="true"] {
+  background-color: var(--accent-indigo) !important;
+  color: var(--bg-washi) !important;
+  border-color: var(--accent-indigo) !important;
+  font-weight: 500;
+}
+.mzm-pill-btn[data-active="true"]:hover,
+.mzm-pill-btn[aria-selected="true"]:hover,
+.mzm-pill-btn[aria-pressed="true"]:hover {
+  background-color: var(--accent-indigo-deep) !important;
+  color: var(--bg-washi) !important;
+}
+
+.mzm-seg-btn {
+  background-color: transparent;
+  color: var(--ink-graphite);
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+.mzm-seg-btn:hover {
+  color: var(--ink-sumi);
+}
+.mzm-seg-btn[data-active="true"],
+.mzm-seg-btn[aria-pressed="true"] {
+  background-color: var(--accent-indigo) !important;
+  color: var(--bg-washi) !important;
+  font-weight: 500;
+}
+.mzm-seg-btn[data-active="true"]:hover,
+.mzm-seg-btn[aria-pressed="true"]:hover {
+  color: var(--bg-washi) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 18mm 16mm;
+    size: A4;
+  }
+  .no-print,
+  header,
+  footer,
+  #search-modal,
+  #lightbox-modal,
+  .reading-progress,
+  .mobile-drawer {
+    display: none !important;
+  }
+  html, body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 10.5pt !important;
+  }
+  .print-header {
+    display: block !important;
+    border-bottom: 1px solid #999;
+    padding-bottom: 8pt;
+    margin-bottom: 18pt;
+    font-size: 8.5pt;
+    color: #444;
+  }
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .side-by-side-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 16pt !important;
+  }
+  a {
+    color: #111111 !important;
+    text-decoration: none !important;
+  }
+}

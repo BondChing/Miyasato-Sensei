@@ -1,0 +1,391 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SectionHeading from '../../../components/SectionHeading.astro';
+import ZoomLightbox from '../../../components/ZoomLightbox.astro';
+import { biography, certificates, getCalligraphyItems, getPhotoById } from '../../../lib/data';
+import { LOCALES, UI, formatBookPage, formatDateLocalized, formatEraLabel, tText } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/types';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+const timeline = biography?.timeline || [];
+const categories = ['all', 'life', 'training', 'dojo', 'rank', 'leadership', 'overseas', 'award'] as const;
+const calligraphy = getCalligraphyItems();
+const overseas = biography?.overseasCountries || [];
+const karateRanks = biography?.ranks?.karate || [];
+const judoRanks = biography?.ranks?.judo || [];
+const roles = biography?.roles || [];
+const awardsSummary = biography?.awardsSummary || [];
+
+function renderVal(val: unknown): string {
+  if (!val) return '';
+  if (typeof val === 'string' || typeof val === 'number') return String(val);
+  if (typeof val === 'object') {
+    const o = val as Record<string, string>;
+    return o[locale] || o.ja || o.en || o.zh || '';
+  }
+  return '';
+}
+---
+
+<BaseLayout
+  locale={locale}
+  title={tText(UI.nav.master, locale)}
+  description={tText(UI.master.subtitle, locale)}
+>
+  <section class="border-b border-sumi/10 bg-washi-deep">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 py-14 sm:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+        <div class="lg:col-span-8 space-y-3">
+          <p class="text-[12px] tracking-[0.12em] text-stone">{tText(UI.master.eyebrow, locale)}</p>
+          <h1 class="font-display text-[34px] sm:text-[44px] font-medium leading-[1.16] text-sumi">
+            {tText(UI.master.title, locale)}
+          </h1>
+          <p class="font-reading text-[15.5px] leading-[1.9] text-graphite max-w-2xl pt-1">
+            {tText(UI.master.subtitle, locale)}
+          </p>
+        </div>
+
+        <div class="lg:col-span-4 grid grid-cols-2 gap-6 text-[13px] border-t lg:border-t-0 lg:border-l border-sumi/15 pt-5 lg:pt-0 lg:pl-7">
+          <div>
+            <p class="text-[11px] text-stone">{locale === 'zh' ? '生誕' : locale === 'ja' ? '生年月日' : 'Born'}</p>
+            <p class="font-display text-[17px] text-sumi tabular-nums mt-0.5">{formatDateLocalized(biography?.birth?.date || '1922-07-05', locale)}</p>
+            <p class="text-graphite text-[12px] mt-0.5">{tText(biography?.birth?.place, locale)}</p>
+          </div>
+          <div>
+            <p class="text-[11px] text-stone">{locale === 'zh' ? '逝世' : locale === 'ja' ? '逝去' : 'Passed'}</p>
+            <p class="font-display text-[17px] text-sumi tabular-nums mt-0.5">{formatDateLocalized(biography?.passing?.date || '1999-12-11', locale)}</p>
+            <p class="text-stone text-[12px] mt-0.5">{formatEraLabel(biography?.passing?.eraJa || '平成11年', locale)}</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quiet inline section anchors -->
+      <nav class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-8 text-[13px] text-graphite" aria-label="Section links">
+        <a href="#timeline" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.master.timelineTitle, locale)}</a>
+        <a href="#career" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.master.careerTitle, locale)}</a>
+        <a href="#calligraphy" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.master.calligraphyTitle, locale)}</a>
+        <a href="#certificates" class="hover:text-sumi underline underline-offset-4 decoration-sumi/25">{tText(UI.master.certificatesTitle, locale)}</a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- OPEN EDITORIAL CHRONOLOGY (ledger style — no boxed cards around every entry) -->
+  <section id="timeline" class="w-full py-16 sm:py-22 border-b border-sumi/10 scroll-mt-20">
+    <div class="mx-auto max-w-[1100px] px-6 sm:px-8 lg:px-10 space-y-10">
+      <SectionHeading
+        eyebrow="1922–1999"
+        title={tText(UI.master.timelineTitle, locale)}
+      />
+
+      <div class="flex flex-wrap items-center gap-1.5 border-b border-sumi/12 pb-3" role="group" aria-label="Filter timeline by category">
+        {categories.map((cat) => (
+          <button
+            type="button"
+            data-tl-filter={cat}
+            data-active={cat === 'all' ? 'true' : 'false'}
+            aria-pressed={cat === 'all' ? 'true' : 'false'}
+            class="mzm-pill-btn tl-pill px-3 py-1.5 text-[12.5px] cursor-pointer"
+          >
+            {tText(UI.master.catLabels[cat], locale)}
+          </button>
+        ))}
+        <span
+          id="tl-count"
+          data-total={timeline.length}
+          data-unit={tText(UI.common.items, locale)}
+          class="ml-auto self-center text-[12px] text-stone tabular-nums pl-2"
+        >{timeline.length} {tText(UI.common.items, locale)}</span>
+      </div>
+
+      <ol id="timeline-list" class="divide-y divide-sumi/10">
+        {timeline.map((item) => {
+          const catKey = (item.category || 'life') as keyof typeof UI.master.catLabels;
+          const catLabel = UI.master.catLabels[catKey] ? tText(UI.master.catLabels[catKey], locale) : item.category;
+          const relPhoto = item.relatedImageId ? getPhotoById(item.relatedImageId) : undefined;
+          const dateLabelDisp = formatDateLocalized(item.dateLabel || String(item.year), locale);
+          const eraDisp = formatEraLabel(item.eraJa, locale);
+          return (
+            <li data-tl-item data-tl-cat={item.category || 'life'} class="py-6 sm:py-7 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-8 reveal">
+              <div class="sm:col-span-3 tabular-nums space-y-0.5">
+                <p class="font-display text-[18px] font-medium text-sumi">{dateLabelDisp}</p>
+                {eraDisp && (
+                  <p class="text-[12px] text-stone">
+                    {eraDisp} · {catLabel}
+                  </p>
+                )}
+              </div>
+
+              <div class="sm:col-span-9 space-y-2">
+                <h3 class="font-display text-[19px] font-medium text-sumi">
+                  {tText(item.title, locale)}
+                </h3>
+                <p class="font-reading text-[14.5px] leading-[1.85] text-graphite">
+                  {tText(item.description, locale)}
+                </p>
+                {relPhoto && (
+                  <button
+                    type="button"
+                    data-lightbox-item={JSON.stringify({
+                      id: relPhoto.id,
+                      src: relPhoto.src,
+                      title: tText(relPhoto.title, locale),
+                      date: tText(relPhoto.dateDisplay, locale),
+                      bookPage: relPhoto.bookPage || '',
+                      caption: tText(relPhoto.caption, locale),
+                      originalCaptionJa: relPhoto.originalCaptionJa || '',
+                      location: tText(relPhoto.location, locale),
+                      people: relPhoto.people || [],
+                      restorationNote: relPhoto.restorationNote || '',
+                    })}
+                    class="mt-2 inline-flex items-center gap-3 text-[12.5px] text-graphite hover:text-sumi transition-colors cursor-zoom-in"
+                  >
+                    <img src={relPhoto.thumb} alt={tText(relPhoto.title, locale)} class="h-10 w-14 object-cover border border-sumi/12" loading="lazy" decoding="async" />
+                    <span class="underline underline-offset-4 decoration-sumi/30">{tText(relPhoto.title, locale)}</span>
+                  </button>
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  </section>
+
+  <!-- CAREER SUMMARY -->
+  <section id="career" class="w-full bg-washi-deep py-16 sm:py-22 border-b border-sumi/10 scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-12">
+      <SectionHeading title={tText(UI.master.careerTitle, locale)} />
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+        <div class="space-y-8">
+          {karateRanks.length > 0 && (
+            <div class="space-y-3">
+              <h3 class="font-display text-[20px] font-medium text-sumi border-b border-sumi/18 pb-2">
+                {locale === 'zh' ? '空手道段位' : locale === 'ja' ? '空手道' : 'Karatedo Ranks'}
+              </h3>
+              <ul class="divide-y divide-sumi/10 text-[14.5px]">
+                {karateRanks.map((r: any) => (
+                  <li class="py-3 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4">
+                    <div>
+                      <span class="font-reading font-medium text-sumi">{renderVal(r.rank)}</span>
+                      {r.organization && <span class="block text-[12.5px] text-graphite mt-0.5">{renderVal(r.organization)}</span>}
+                    </div>
+                    <span class="text-[12.5px] text-stone tabular-nums shrink-0">{formatDateLocalized(r.date || r.year || '', locale)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {judoRanks.length > 0 && (
+            <div class="space-y-3">
+              <h3 class="font-display text-[20px] font-medium text-sumi border-b border-sumi/18 pb-2">
+                {locale === 'zh' ? '講道館柔道' : locale === 'ja' ? '講道館柔道' : 'Kodokan Judo'}
+              </h3>
+              <ul class="divide-y divide-sumi/10 text-[14.5px]">
+                {judoRanks.map((r: any) => (
+                  <li class="py-3 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4">
+                    <div>
+                      <span class="font-reading font-medium text-sumi">{renderVal(r.rank)}</span>
+                      {r.organization && <span class="block text-[12.5px] text-graphite mt-0.5">{renderVal(r.organization)}</span>}
+                    </div>
+                    <span class="text-[12.5px] text-stone tabular-nums shrink-0">{formatDateLocalized(r.date || r.year || '', locale)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {overseas.length > 0 && (
+            <div class="space-y-3">
+              <h3 class="font-display text-[20px] font-medium text-sumi border-b border-sumi/18 pb-2">
+                {locale === 'zh' ? '海外指導歷程' : locale === 'ja' ? '海外での指導歴' : 'Overseas Teaching'}
+              </h3>
+              <p class="font-reading text-[14.5px] leading-[1.9] text-graphite">
+                {overseas.map((c) => tText(c, locale)).join(locale === 'en' ? ', ' : '、')}
+              </p>
+            </div>
+          )}
+        </div>
+
+        <div class="space-y-8">
+          {roles.length > 0 && (
+            <div class="space-y-3">
+              <h3 class="font-display text-[20px] font-medium text-sumi border-b border-sumi/18 pb-2">
+                {locale === 'zh' ? '主要役職' : locale === 'ja' ? '主な役職' : 'Leadership Offices'}
+              </h3>
+              <ul class="divide-y divide-sumi/10 text-[14.5px] font-reading text-graphite">
+                {roles.map((ro) => (
+                  <li class="py-2.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4">
+                    <span class="text-sumi">{renderVal((ro as any).title || (ro as any).role || ro)}</span>
+                    {(ro as any).period && locale !== 'en' && (
+                      <span class="text-[12px] text-stone tabular-nums shrink-0">{String((ro as any).period)}</span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {awardsSummary.length > 0 && (
+            <div class="space-y-3">
+              <h3 class="font-display text-[20px] font-medium text-sumi border-b border-sumi/18 pb-2">
+                {locale === 'zh' ? '主要表彰' : locale === 'ja' ? '表彰' : 'Honors & Awards'}
+              </h3>
+              <ul class="divide-y divide-sumi/10 text-[14px] font-reading text-graphite">
+                {awardsSummary.map((aw: any) => (
+                  <li class="py-2.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4">
+                    <span class="text-sumi">{renderVal(aw.title || aw.name || aw)}</span>
+                    {(aw.date || aw.year) && (
+                      <span class="text-[12px] text-stone tabular-nums shrink-0">{formatDateLocalized(String(aw.date || aw.year), locale)}</span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALLIGRAPHY & PLAQUES -->
+  <section id="calligraphy" class="w-full py-16 sm:py-22 border-b border-sumi/10 scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-10">
+      <SectionHeading
+        title={tText(UI.master.calligraphyTitle, locale)}
+        subtitle={locale === 'zh' ? '點擊可放大檢視筆觸與落款。' : locale === 'ja' ? 'クリックで拡大してご覧いただけます。' : 'Select any piece to inspect brushwork and seals.'}
+      />
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
+        {calligraphy.map((item) => (
+          <button
+            type="button"
+            data-lightbox-item={JSON.stringify({
+              id: item.id,
+              src: item.src,
+              title: tText(item.title, locale),
+              date: tText(item.dateDisplay, locale),
+              bookPage: item.bookPage || '',
+              caption: tText(item.caption, locale),
+              originalCaptionJa: item.originalCaptionJa || '',
+              location: tText(item.location, locale),
+              people: item.people || [],
+              restorationNote: item.restorationNote || '',
+            })}
+            class="group text-left cursor-zoom-in flex flex-col space-y-3"
+          >
+            <div class="aspect-[4/3] w-full overflow-hidden bg-[#ECE7DB] border border-sumi/8 flex items-center justify-center p-2.5">
+              <img
+                src={item.thumb}
+                onerror={`this.onerror=null;this.src='${item.src}'`}
+                alt={tText(item.title, locale)}
+                class="max-h-full max-w-full object-contain transition-opacity duration-300 group-hover:opacity-90"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="space-y-1">
+              <div class="flex items-baseline justify-between gap-2">
+                <h3 class="font-display text-[17.5px] font-medium text-sumi group-hover:text-vermilion transition-colors">{tText(item.title, locale)}</h3>
+                {item.bookPage && <span class="text-[11.5px] text-stone tabular-nums shrink-0">{formatBookPage(item.bookPage, true)}</span>}
+              </div>
+              <p class="text-[13px] text-graphite line-clamp-2 font-reading">{tText(item.caption, locale)}</p>
+            </div>
+          </button>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES & AWARDS -->
+  <section id="certificates" class="w-full bg-washi-deep py-16 sm:py-22 scroll-mt-20">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-10">
+      <SectionHeading
+        eyebrow="pp. 27–30"
+        title={tText(UI.master.certificatesTitle, locale)}
+        subtitle={locale === 'zh' ? '收錄八件主要段位免狀與表彰狀，點擊可放大檢視全文。' : locale === 'ja' ? '主な賞状・表彰状八点を収録。クリックで拡大閲覧できます。' : 'Eight certificates and commendations. Select any plate to read the full transcript.'}
+      />
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
+        {certificates.map((cert) => {
+          const certDateDisp = formatDateLocalized(cert.date, locale);
+          const certEraDisp = formatEraLabel(cert.eraDateJa, locale);
+          const payload = JSON.stringify({
+            id: cert.id,
+            src: cert.image,
+            title: tText(cert.title, locale),
+            date: `${certDateDisp}${certEraDisp ? ` (${certEraDisp})` : ''}`,
+            bookPage: cert.bookPage || '',
+            caption: tText(cert.transcript, locale),
+            originalCaptionJa: cert.transcript?.ja || '',
+            location: tText(cert.issuer, locale),
+            people: cert.signatory ? [tText(cert.signatory, locale)] : [],
+          });
+          return (
+            <button
+              type="button"
+              data-lightbox-item={payload}
+              class="group text-left cursor-zoom-in flex flex-col space-y-3"
+            >
+              <div class="aspect-[3/4] w-full overflow-hidden bg-[#EAE6DC] border border-sumi/10 flex items-center justify-center p-2">
+                <img
+                  src={cert.thumb || cert.image}
+                  onerror={`this.onerror=null;this.src='${cert.image}'`}
+                  alt={tText(cert.title, locale)}
+                  class="max-h-full max-w-full object-contain transition-opacity duration-300 group-hover:opacity-90"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="space-y-1 flex-1 flex flex-col">
+                <p class="text-[11.5px] text-stone tabular-nums">{certDateDisp}</p>
+                <h3 class="font-display text-[16px] font-medium text-sumi leading-snug group-hover:text-vermilion transition-colors">
+                  {tText(cert.title, locale)}
+                </h3>
+                <p class="text-[12px] text-graphite mt-auto pt-1">{tText(cert.issuer, locale)}</p>
+              </div>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <ZoomLightbox locale={locale} />
+
+  <script is:inline>
+    (function () {
+      var pills = document.querySelectorAll('[data-tl-filter]');
+      var items = document.querySelectorAll('[data-tl-item]');
+      var countEl = document.getElementById('tl-count');
+      if (!pills.length) return;
+      var totalCount = Number((countEl && countEl.dataset.total) || items.length);
+      var unitLabel = (countEl && countEl.dataset.unit) || 'items';
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var target = pill.dataset.tlFilter || 'all';
+          pills.forEach(function (p) {
+            var active = p === pill;
+            p.setAttribute('data-active', active ? 'true' : 'false');
+            p.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          var visible = 0;
+          items.forEach(function (it) {
+            var show = target === 'all' || it.dataset.tlCat === target;
+            it.classList.toggle('hidden', !show);
+            if (show) visible++;
+          });
+          if (countEl) {
+            countEl.textContent = (target === 'all' ? totalCount : (visible + ' / ' + totalCount)) + ' ' + unitLabel;
+          }
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

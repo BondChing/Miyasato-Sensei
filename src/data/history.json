@@ -1,0 +1,147 @@
+{
+  "gojuRyuHistory": {
+    "id": "goju-ryu-history",
+    "sourceScan": "#51",
+    "title": {
+      "ja": "沖縄剛柔流の歴史",
+      "zh": "沖繩剛柔流的歷史",
+      "en": "History of Okinawan Goju-ryu"
+    },
+    "paragraphs": {
+      "ja": [
+        "沖縄剛柔流は、宮城長順先生を開祖とする。長順先生は、1888（明治21）年4月25日那覇東町で出生した。14歳から那覇手中興の祖、東恩納寛量先生に師事。当時、寛量先生は福州に渡り中国拳法を学んできており、長順先生をはじめ那覇の青年たちに唐手を指導していた。",
+        "長順先生は、20歳の（1908年）とき、第6師団歩兵23連隊に入営、2年後の1910（明治43）年に除隊している。1914（大正3）年頃には、病身の寛量先生を自宅に受け入れたが、翌年亡くなられ、その年、長順先生は福州へ渡り中国拳法界を視察している。",
+        "長順先生が学校教育で指導を開始したのは、1918（大正7）年、那覇尋常高等小学校を皮切りに、師範学校、那覇商業高校、県警察練習所などで唐手師範として携わった。本土では、1927（昭和2）年京都帝国大学で唐手講習会を持ち、その後、関西大学、立命館大学などでも指導、国外ではハワイにも赴き、唐手の普及に尽力していった。",
+        "1929（昭和4）年、高弟の一人新里仁安先生が明治神宮で開催された御大典奉祝全国武道大会に出場した際、流派を問われたのを機縁に、自派を『拳之大要八句』の「法剛柔呑吐（法は剛柔を呑吐する）」から引用し、剛柔流と命名した。日本で初めての空手流派として剛柔流は誕生した。",
+        "1953（昭和28）年、長順先生が逝去された後、多くの弟子たちが日本全国、世界各地に剛柔流を普及・発展させていった。",
+        "1954（昭和29）年の沖縄剛柔会総会において、沖縄剛柔流の継承者として宮里栄一先生が公認され、宮城長順先生の遺志を受け継いだ。",
+        "宮里栄一先生は、1957（昭和32）年4月30日、那覇市安里に順道館を開設された。その後、1972（昭和47）年10月には、剛柔流の普及発展と会員の親睦、技術の研究、演武大会の開催などを目的として沖縄剛柔流空手道協会が初代会長宮里栄一先生、副会長伊波康進先生で発足した。",
+        "1999（平成11）年12月11日宮里栄一先生の急逝により、2000年2月の沖縄剛柔流空手道協会の理事会において、新会長に伊波康進先生が選任され、現在に至る。",
+        "沖縄剛柔流空手道協会は、本部を順道館内に置き、県内支部14道場、県外6道場、米国、ヨーロッパ、アジアなどにも支部道場を開設し、毎年4月には協会主催の選手権大会を開催し、年3回の昇段審査などを実施している。また、海外に指導者が招かれ、セミナーを開催すると同時に、全国各地、諸外国から毎年多くの沖縄剛柔修行者が順道館本部及び支部道場に技術交流を目的として来県している。"
+      ],
+      "zh": [
+        "沖繩剛柔流以宮城長順先生為開祖。長順先生於1888（明治21）年4月25日出生於那霸東町。14歲起師事那霸手中興之祖東恩納寛量先生。當時，寛量先生曾渡海赴福州學習中國拳法，並向包括長順先生在內的那霸青年傳授唐手。",
+        "長順先生於20歲（1908年）時入營第六師團步兵第二十三聯隊，兩年後的1910（明治43）年退伍。1914（大正3）年左右，他將抱病的寛量先生接至家中照料；翌年寛量先生辭世，同年長順先生前往福州考察中國拳法界。",
+        "長順先生於1918（大正7）年開始在學校教育體系中指導，自那霸尋常高等小學起步，陸續於師範學校、那霸商業高校及縣警察練習所等地擔任唐手師範。在日本本土方面，他於1927（昭和2）年在京都帝國大學舉辦唐手講習會，此後亦於關西大學、立命館大學等處執教；海外則遠赴夏威夷，致力於推廣唐手。",
+        "1929（昭和4）年，高徒之一的新里仁安先生在明治神宮舉行的御大典奉祝全國武道大會上出場時，被問及所屬流派；以此為契機，宮城先生引用《拳之大要八句》中的「法剛柔呑吐（法乃呑吐剛柔）」，將本派命名為「剛柔流」。剛柔流就此作為日本第一個空手道流派誕生。",
+        "1953（昭和28）年長順先生逝世後，眾多弟子將剛柔流推廣並發展至全日本乃至世界各地。",
+        "在1954（昭和29）年的沖繩剛柔會總會上，宮里榮一先生獲公認為沖繩剛柔流的繼承者，承繼宮城長順先生的遺志。",
+        "宮里榮一先生於1957（昭和32）年4月30日在那霸市安里開設順道館。其後於1972（昭和47）年10月，以推廣發展剛柔流、增進會員情誼、鑽研技術及舉辦演武大會等為宗旨，沖繩剛柔流空手道協會正式成立，由宮里榮一先生出任初代會長、伊波康進先生擔任副會長。",
+        "1999（平成11）年12月11日宮里榮一先生驟逝後，在2000年2月的沖繩剛柔流空手道協會理事會上，推選伊波康進先生擔任新會長，延續至今。",
+        "沖繩剛柔流空手道協會本部設於順道館內，除縣內14間支部道場與縣外6間道場外，並於美國、歐洲、亞洲等地設立支部道場；每年4月主辦協會選手權大會，並舉行一年三次的升段審查。此外，不僅有指導者獲邀赴海外舉辦研習營，每年更有許多來自日本全國與世界各地的沖繩剛柔流修行者，為進行技術交流而造訪順道館本部及各支部道場。"
+      ],
+      "en": [
+        "Okinawan Goju-ryu counts Master Chojun Miyagi as its founder. Born on April 25, 1888 (Meiji 21) in Higashi-machi, Naha, Miyagi began studying at age 14 under Master Kanryo Higaonna, revered as the restorer of Naha-te. Having previously traveled to Fuzhou to study Chinese kenpo, Higaonna was then instructing young men of Naha—including Miyagi—in Tode (Karate).",
+        "In 1908, at the age of 20, Miyagi enlisted in the 23rd Infantry Regiment of the 6th Division and was discharged two years later in 1910 (Meiji 43). Around 1914 (Taisho 3), he took the ailing Master Higaonna into his own home. Higaonna passed away the following year, and in that same year Miyagi traveled to Fuzhou to survey Chinese martial arts.",
+        "Miyagi began teaching karate within public education in 1918 (Taisho 7), starting at Naha Jinjo Higher Elementary School and later serving as karate instructor at the Normal School, Naha Commercial High School, and the Prefectural Police Training Institute. On mainland Japan, he conducted a karate seminar at Kyoto Imperial University in 1927 (Showa 2) and subsequently taught at Kansai University and Ritsumeikan University. Abroad, he traveled as far as Hawaii to spread karate.",
+        "In 1929 (Showa 4), when his senior disciple Jin'an Shinzato was asked to name his style at the National Martial Arts Tournament celebrating the Imperial Enthronement at Meiji Shrine, Miyagi took that occasion to name his school Goju-ryu, drawing from the line 'Ho Goju Donto' ('The way inhales and exhales hard and soft') in the Eight Precepts of the Fist (Kenpo Taiyo Hakku). Thus Goju-ryu was born as Japan's first formally named karate style.",
+        "After Master Miyagi's passing in 1953 (Showa 28), many of his disciples carried Goju-ryu forward, spreading and developing it across Japan and around the world.",
+        "At the 1954 (Showa 29) general meeting of the Okinawa Goju-kai, Master Eiichi Miyazato was formally recognized as the successor of Okinawan Goju-ryu, inheriting Master Chojun Miyagi's legacy.",
+        "On April 30, 1957 (Showa 32), Master Eiichi Miyazato opened the Jundokan dojo in Asato, Naha. Later, in October 1972 (Showa 47), the Okinawa Goju-ryu Karatedo Kyokai (OGKK) was established to promote Goju-ryu, foster fellowship among members, research technique, and hold demonstration tournaments, with Eiichi Miyazato as founding President and Kousin Iha (Iha Kousin) as Vice President.",
+        "Following the sudden passing of Master Eiichi Miyazato on December 11, 1999 (Heisei 11), the OGKK Board of Directors elected Master Kousin Iha (Iha Kousin) as the new President in February 2000, a position he holds to this day.",
+        "With its headquarters located inside the Jundokan, the Okinawa Goju-ryu Karatedo Kyokai operates 14 branch dojos within Okinawa, 6 in mainland Japan, and branches across the United States, Europe, and Asia. It hosts its championship tournament every April and conducts dan promotion examinations three times a year. Instructors are regularly invited overseas for seminars, while practitioners of Okinawan Goju-ryu from across Japan and abroad visit the Jundokan headquarters and branch dojos each year for technical exchange."
+      ]
+    },
+    "editorNote": {
+      "ja": "原書p.51（スキャン#51）では沖縄剛柔流空手道協会の設立を「1972（昭和47）年10月」と記している（p.52「沿革」およびp.15・p.26では「1969年10月」と記載）。また東恩納寛量先生の没年は1915年（1914年の翌年）と記す（p.53では1917年）。流派命名は1929年（p.53では1930年）。",
+      "zh": "原書第51頁將沖繩剛柔流空手道協會成立時間載為「1972（昭和47）年10月」，但第52頁〈沿革〉、第15頁及第26頁年表均載為「1969年10月」；另記東恩納寛量先生於1914年翌年（1915年）逝世（第53頁作1917年），剛柔流命名則載為1929年（第53頁作1930年），詳見〈勘誤與史料考證〉。",
+      "en": "Note on scan #51: This page dates the founding of the OGKK to October 1972, whereas p. 52 (OGKK History), p. 15, and p. 26 all state October 1969. It also implies Kanryo Higaonna died in 1915 ('the year after 1914'), matching p. 52 (while p. 53 prints 1917), and dates the naming of Goju-ryu to 1929 (versus 1930 on p. 53). See the Errata & Verification table for full historical context."
+    }
+  },
+  "ogkkHistory": {
+    "id": "ogkk-history",
+    "sourceScan": "#52",
+    "title": {
+      "ja": "沖縄剛柔流空手道協会沿革",
+      "zh": "沖繩剛柔流空手道協會沿革",
+      "en": "History of the Okinawa Goju-ryu Karatedo Kyokai (OGKK)"
+    },
+    "paragraphs": {
+      "ja": [
+        "東恩納寛量先生（1853～1915年）17才の頃から新垣世璋先生に師事。その後、福州に渡り（1874～1877年）研鑽帰国後、王族義村御殿の二男・朝義、宮城長順、許田重発の方々の様な卓越した空手家を育てられた。",
+        "宮城長順先生（1888～1953年）14才から東恩納寛量先生に師事。1915年に中国福建省福州に渡り、1年余りに亘り中国各地に於いて良師を求めて研鑽。更に、1936年再度渡中研鑽を重ねる。",
+        "空手道初の流派名・剛柔流を命名。琉球警察学校を主に外各学校等に於いて空手道を指導する。戦後は、警察学校教官として在任中急逝された。（1953年10月8日）",
+        "宮里栄一先生（1922～1999年）17才から那覇市松尾に於いて宮城長順先生に師事。警察官時代から宮城長順先生を補佐警察学校で指導された。師亡き後は、宮城長順先生の宅で庭を整備し、門下生を指導した。1954年4月沖縄剛柔会（当時）の総会において宮城長順先生の後継者として公認された。1957年那覇市安里に順道館空手道場を開館。門下生の指導にあたるとともに全日本空手道連盟相談役、全日本空手道連盟剛柔会顧問、沖縄県空手道連盟会長、沖縄剛柔流空手道協会初代会長等の要職を務め、在任中急逝された。（1999年12月11日）",
+        "伊波康進先生（1925年11月24日生）は、14才で宮城長順先生に師事。師亡き後は、宮里栄一先生を補佐し門下生の指導にあたる。1964～1975年那覇市泊に剛柔流正道館空手道場を開館。門下生の指導にあたる。1969年10月宮里栄一先生の勧めにより沖縄剛柔流空手道協会を設立初代会長・宮里栄一、副会長・伊波康進で発足した。1999年12月11日宮里栄一先生の急逝により、2000年2月沖縄剛柔流空手道協会の理事会に於いて協会会長に伊波康進を選任し現在に至る。沖縄剛柔流空手道協会は、本部を沖縄県那覇市安里2－6－13順道館内に置き、県内支部道場（14道場）県外（6道場）及び米国・ヨーロッパ・アジア等にも支部道場を開設し、毎年4月協会主催の選手権大会並びに年3回の昇段審査や海外セミナー等を実施している。"
+      ],
+      "zh": [
+        "東恩納寛量先生（1853～1915年）自17歲左右起師事新垣世璋先生。其後渡海赴福州（1874～1877年）鑽研武藝，歸國後培育出如王族義村御殿次子朝義、宮城長順、許田重發等卓越的空手家。",
+        "宮城長順先生（1888～1953年）自14歲起師事東恩納寛量先生。1915年赴中國福建省福州，歷時一年餘遍訪中國各地求教良師、刻苦研鑽。更於1936年再度赴華深造。",
+        "他創立了空手道第一個流派名稱「剛柔流」。以琉球警察學校為主，亦於各校指導空手道。戰後，於擔任警察學校教官任內驟逝（1953年10月8日）。",
+        "宮里榮一先生（1922～1999年）自17歲起於那霸市松尾師事宮城長順先生。自擔任警察官時期起，便輔佐宮城長順先生於警察學校授課。恩師辭世後，他整修宮城長順先生宅邸庭園並繼續指導門生。1954年4月，於沖繩剛柔會（當時）總會上獲公認為宮城長順先生的繼承者。1957年於那霸市安里開設順道館空手道場。除指導門下弟子外，並擔任全日本空手道聯盟相談役、全日本空手道聯盟剛柔會顧問、沖繩縣空手道聯盟會長、沖繩剛柔流空手道協會初代會長等要職，於任內驟逝（1999年12月11日）。",
+        "伊波康進先生（1925年11月24日生）14歲起師事宮城長順先生。恩師辭世後，輔佐宮里榮一先生指導門生。1964～1975年間於那霸市泊開設剛柔流正道館空手道場並指導門徒。1969年10月在宮里榮一先生的倡議下設立沖繩剛柔流空手道協會，由宮里榮一任初代會長、伊波康進任副會長而正式啟航。1999年12月11日宮里榮一先生驟逝後，2000年2月於沖繩剛柔流空手道協會理事會上推選伊波康進為協會會長，延續至今。沖繩剛柔流空手道協會本部設於沖繩縣那霸市安里2-6-13順道館內，在沖繩縣內設有14間支部道場、縣外6間，並於美國、歐洲、亞洲等地開設支部道場，每年4月主辦協會選手權大會，並實施一年三次的升段審查及海外研習營等活動。"
+      ],
+      "en": [
+        "Master Kanryo Higaonna (1853–1915) studied under Master Seisho Aragaki from around age 17. He later traveled to Fuzhou (1874–1877) for rigorous study, and after returning to Okinawa trained extraordinary karate masters such as Yoshimura Chogi (second son of the noble Yoshimura Udun house), Chojun Miyagi, and Juhatsu Kyoda.",
+        "Master Chojun Miyagi (1888–1953) studied under Master Kanryo Higaonna from age 14. In 1915 he traveled to Fuzhou, Fujian Province, China, spending over a year seeking fine teachers and training across China. He returned to China once more in 1936 for further study.",
+        "He gave karate its very first formal style name: Goju-ryu. He taught karate primarily at the Ryukyu Police Academy as well as various schools. In the postwar period, he passed away suddenly while serving as an instructor at the Police Academy (October 8, 1953).",
+        "Master Eiichi Miyazato (1922–1999) studied under Master Chojun Miyagi in Matsuo, Naha from age 17. Beginning during his service as a police officer, he assisted Master Miyagi in teaching at the Police Academy. After his teacher's death, he maintained the garden dojo at Master Miyagi's residence and continued instructing students. In April 1954, he was formally recognized as Master Chojun Miyagi's successor at the general meeting of the Okinawa Goju-kai (as it was then called). In 1957 he opened the Jundokan karate dojo in Asato, Naha. Alongside teaching his students, he served in vital offices including Counselor to the Japan Karatedo Federation (JKF), Advisor to the JKF Gojukai, President of the Okinawa Prefecture Karatedo Federation, and founding President of the Okinawa Goju-ryu Karatedo Kyokai, before passing away suddenly while in office (December 11, 1999).",
+        "Master Iha Kousin (born November 24, 1925) began studying under Master Chojun Miyagi at age 14. After Miyagi's death, he assisted Master Eiichi Miyazato in training students. From 1964 to 1975 he operated the Goju-ryu Seidokan karate dojo in Tomari, Naha, instructing students there. In October 1969, at the encouragement of Master Eiichi Miyazato, he helped establish the Okinawa Goju-ryu Karatedo Kyokai, inaugurated with Eiichi Miyazato as founding President and Iha Kousin as Vice President. Following Master Miyazato's sudden passing on December 11, 1999, the OGKK Board of Directors elected Iha Kousin as President in February 2000, a position he holds to the present. Headquartered inside the Jundokan at 2-6-13 Asato, Naha, Okinawa, the association operates 14 branch dojos within Okinawa, 6 outside the prefecture, and overseas branches in the United States, Europe, and Asia, conducting its annual championship tournament each April alongside thrice-yearly dan grading examinations and international seminars."
+      ]
+    },
+    "editorNote": {
+      "ja": "原書p.52（スキャン#52）は協会設立を「1969年10月」と記している（p.15・p.26とも一致；p.51の「1972年10月」と相違）。",
+      "zh": "原書第52頁載沖繩剛柔流空手道協會成立於「1969年10月」（與第15、26頁一致，而與第51頁「1972年10月」不同）。",
+      "en": "Scan #52 dates the founding of the OGKK to October 1969 (matching p. 15 and p. 26, and contrasting with October 1972 on p. 51). Notice too that Eiichi Miyazato's starting age is given here as 17 (compare p. 25 biography dating his start under Miyagi to 1938)."
+    }
+  },
+  "foundersBiographiesAndPrecepts": {
+    "id": "founders-biographies-precepts",
+    "sourceScan": "#53",
+    "title": {
+      "ja": "略伝ト遺訓",
+      "zh": "略傳與遺訓",
+      "en": "Brief Biographies and Lasting Precepts"
+    },
+    "entries": [
+      {
+        "id": "kanryo-higaonna",
+        "name": {
+          "ja": "東恩納寛量",
+          "zh": "東恩納寛量",
+          "en": "Kanryo Higaonna"
+        },
+        "yearsPrinted": "1853–1917",
+        "biography": {
+          "ja": "東恩納寛量先生（1853～1917年）ハ那覇市西町ニ父寛用、母真鶴ノ四男トシテ生ル、二十才ニシテ中国福建省福州ニ渡リ南派少林拳術白鶴ヲ十五年間修行シ1889年那覇ニ唐手道場ヲ開ク　コレハ唐手道場トシテハ最モ古キモノナリ那覇手トハ先生ガ中国ヨリ　国後自ラ修行セシ白鶴拳ヲ基礎トシ那覇ヲ中心ニ普及シタ「手」ヲ伝フモノナリ　訓ニハ唐手ヲ修行スルモノハ社会ノ為ニナレ唐手ハ術モ必要ナレド道モ必要デアル即チ精神ガ最モ大切デアル",
+          "zh": "東恩納寛量先生（1853～1917年）生於那霸市西町，為父寛用、母真鶴之四子。二十歲渡海赴中國福建省福州，修習南派少林拳術白鶴拳十五年；1889年於那霸開設唐手道場，此為唐手道場中最為古老者。所謂那霸手，即先生自中國歸國後，以自身所修之白鶴拳為基礎，於那霸為中心推廣之「手」之傳承。其遺訓云：修行唐手者，當有益於社會；唐手固然需要技術，但更需要「道」，亦即精神最為重要。",
+          "en": "Master Kanryo Higaonna (1853–1917) was born in Nishi-machi, Naha, as the fourth son of Kan'yo and Mazuru. At age twenty he crossed to Fuzhou, Fujian Province, China, where he trained in Southern Shaolin White Crane boxing for fifteen years. In 1889 he opened a Tode dojo in Naha—the oldest of its kind. Naha-te transmits the martial art ('Te') founded upon the White Crane boxing Master Higaonna studied in China and spread across Naha after his return. His precept teaches: 'Those who train in Tode must serve society. In Tode, technique is necessary, yet the Way (Do) is equally necessary—that is to say, spirit is most vital of all.'"
+        },
+        "precept": {
+          "ja": "唐手ヲ修行スルモノハ社会ノ為ニナレ　唐手ハ術モ必要ナレド道モ必要デアル　即チ精神ガ最モ大切デアル",
+          "zh": "修行唐手者，當有益於社會；唐手固然需要技術，但更需要道，即精神最為重要。",
+          "en": "Those who train in Tode must serve society. While technique is necessary in Tode, the Way is also necessary—above all, spirit is what matters most."
+        },
+        "editorNote": {
+          "ja": "原書p.53では没年を「1917年」（p.51・p.52では1915年）、また「中国ヨリ　国後」（「帰」の脱字＝「帰国後」）と印刷している。",
+          "zh": "原書第53頁將卒年載為「1917年」（與第51、52頁之1915年不同），且「中国ヨリ 国後」漏印「帰」字（應為「帰国後」）。",
+          "en": "Scan #53 prints Kanryo Higaonna's death year as 1917 (whereas pp. 51–52 state 1915) and omits the character '帰' in '中国ヨリ 国後' (for '帰国後', 'after returning to his country')."
+        }
+      },
+      {
+        "id": "chojun-miyagi",
+        "name": {
+          "ja": "宮城長順",
+          "zh": "宮城長順",
+          "en": "Chojun Miyagi"
+        },
+        "yearsPrinted": "1888–1953",
+        "biography": {
+          "ja": "宮城長順先生（1888～1953年）ハ剛柔流空手道ノ始祖デアリ「武士」ノ名ヲ冠サレテイル即チ武人トシテ空手道史ニ特筆サレルト供ニ人間トシテモ師表サレルベキ尊稱デアル那覇市東町ニ生シ十四才ニシテ東恩納寛量先生ニ師事シ中国福建省ニ渡リ拳術ヲ研究シ1930年剛柔流空手道ト流派名ヲ名乗ル　コレ日本ニ於ケル最初ノ流派名デアル　訓ニハ剛柔流空手道ノ極意ハ型ノ中ニルト知ルベシ剛柔流空手道ハ己ノ内ニ天地自然ノ調和ヲ表現スベキナリ剛柔流空手道ハ徳ノ道ヲ追求スルモノナリ",
+          "zh": "宮城長順先生（1888～1953年）乃剛柔流空手道之始祖，獲譽為「武士」，此乃表彰其作為武人在空手道史上占有特筆地位、亦作為為人處世足堪楷模之尊稱。先生生於那霸市東町，十四歲起師事東恩納寛量先生，赴中國福建省研究拳術，並於1930年正式定流派名為「剛柔流空手道」——此為日本最初之空手流派名。其遺訓云：當知剛柔流空手道之極意在於型中；剛柔流空手道應於自身之內展現天地自然之和諧；剛柔流空手道乃追求德之道者也。",
+          "en": "Master Chojun Miyagi (1888–1953) is the founder of Goju-ryu Karatedo and bears the honored epithet 'Bushi' (Master Warrior)—a title marking not only his singular stature in the history of karate as a martial artist, but also his example as a human being. Born in Higashi-machi, Naha, he studied under Master Kanryo Higaonna from age fourteen, traveled to Fujian Province, China to research martial boxing, and in 1930 formally adopted the style name 'Goju-ryu Karatedo'—the first formal style name in Japan. His precept teaches: 'Know that the innermost essence of Goju-ryu Karatedo resides within kata. Goju-ryu Karatedo should express the harmony of heaven, earth, and nature within oneself. Goju-ryu Karatedo is a pursuit of the path of virtue.'"
+        },
+        "precept": {
+          "ja": "剛柔流空手道ノ極意ハ型ノ中ニルト知ルベシ　剛柔流空手道ハ己ノ内ニ天地自然ノ調和ヲ表現スベキナリ　剛柔流空手道ハ徳ノ道ヲ追求スルモノナリ",
+          "zh": "當知剛柔流空手道之極意在於型中；剛柔流空手道應於己內展現天地自然之和諧；剛柔流空手道乃追求德之道者也。",
+          "en": "Know that the essence of Goju-ryu Karatedo resides within kata. Goju-ryu Karatedo should express the harmony of heaven, earth, and nature within oneself. Goju-ryu Karatedo is the pursuit of the way of virtue."
+        },
+        "editorNote": {
+          "ja": "原書p.53では「ト供ニ」（「ト共ニ」の誤植か）、「型ノ中ニルト知ルベシ」（「在」の脱字＝「中ニ在ルト」）、「1930年剛柔流空手道ト流派名ヲ名乗ル」（p.51では1929年と記載）と印刷している。",
+          "zh": "原書第53頁印有「ト供ニ」（當為「ト共ニ」）、「型ノ中ニルト知ルベシ」（漏印「在」字，當為「中ニ在ルト」），以及「1930年」命名剛柔流（第51頁載為1929年）。",
+          "en": "Scan #53 prints 'ト供ニ' (likely for 'ト共ニ'), omits '在' in '型ノ中ニルト知ルベシ' (for '中ニ在ルト', 'resides within'), and dates the naming of Goju-ryu to 1930 (versus 1929 on p. 51)."
+        }
+      }
+    ]
+  }
+}

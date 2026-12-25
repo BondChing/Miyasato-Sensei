@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout locale="zh" title="404 — Page Not Found" hideChrome={true}>
+  <section class="min-h-screen flex items-center justify-center px-6 py-20 bg-washi text-center">
+    <div class="max-w-lg space-y-6">
+      <img src="/images/brand/ogkk-logo.webp" alt="OGKK" class="h-14 w-14 object-contain mx-auto" />
+      <p class="text-[12px] tracking-[0.16em] text-stone tabular-nums">404</p>
+      <h1 class="font-display text-[30px] sm:text-[36px] font-medium text-sumi">
+        找不到此頁面
+      </h1>
+      <p class="font-reading text-[15px] text-graphite leading-relaxed">
+        The requested page could not be found.<br />
+        お探しのページは見つかりませんでした。
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
+        <a href="/zh/" class="px-5 py-2.5 bg-indigo text-washi text-[13.5px] hover:bg-indigo-deep transition-colors">繁體中文</a>
+        <a href="/en/" class="px-5 py-2.5 border border-sumi/20 text-sumi text-[13.5px] hover:border-sumi transition-colors">English</a>
+        <a href="/ja/" class="px-5 py-2.5 border border-sumi/20 text-sumi text-[13.5px] hover:border-sumi transition-colors">日本語</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

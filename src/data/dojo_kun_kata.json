@@ -1,0 +1,235 @@
+{
+  "dojoKun": {
+    "sourceScan": "#59",
+    "image": "/images/calligraphy/dojo-kun.webp",
+    "thumb": "/images/thumbs/dojo-kun.webp",
+    "title": {
+      "ja": "道場訓",
+      "zh": "道場訓",
+      "en": "Dojo Kun (Precepts of the Dojo)"
+    },
+    "precepts": [
+      {
+        "number": 1,
+        "ja": "一、謙虚にして礼儀を重んぜよ。",
+        "zh": "一、保持謙虛，重視禮儀。",
+        "en": "Be humble and uphold courtesy and etiquette."
+      },
+      {
+        "number": 2,
+        "ja": "一、体力に応じて適度に修行せよ。",
+        "zh": "一、量力而為，適度修行。",
+        "en": "Train moderately in accordance with your physical strength."
+      },
+      {
+        "number": 3,
+        "ja": "一、真剣に工夫研究せよ。",
+        "zh": "一、認真思考，鑽研改進。",
+        "en": "Devote yourself earnestly to study and creative refinement."
+      },
+      {
+        "number": 4,
+        "ja": "一、沈着平静にして敏捷自在なれ。",
+        "zh": "一、沉著平靜，敏捷自在。",
+        "en": "Remain calm and composed, yet agile and adaptable."
+      },
+      {
+        "number": 5,
+        "ja": "一、摂生を重んぜよ。",
+        "zh": "一、重視養生攝生。",
+        "en": "Cherish moderation and take care of your health."
+      },
+      {
+        "number": 6,
+        "ja": "一、質素な生活をせよ。",
+        "zh": "一、過質樸簡素的生活。",
+        "en": "Lead a simple and frugal life."
+      },
+      {
+        "number": 7,
+        "ja": "一、慢心せぬこと。",
+        "zh": "一、切勿傲慢自滿。",
+        "en": "Do not become proud or complacent."
+      },
+      {
+        "number": 8,
+        "ja": "一、撓まず屈せず修行を永続せよ。",
+        "zh": "一、不屈不撓，持之以恆。",
+        "en": "Persevere without yielding and continue training throughout life."
+      }
+    ],
+    "editorNote": {
+      "ja": "書額（#59）の第4条は「沈着平静にして敏捷自在なれ。」。資料編『修行の心得』（#68・p.66）に活字で掲載されている版では「平静沈着にして敏捷自在なれ」（句点なし）となっている。",
+      "zh": "道場書額（#59）第四條作「沈着平静にして敏捷自在なれ。」；資料編〈修行の心得〉（#68，p.66）活字版則作「平静沈着にして敏捷自在なれ」（無句號）。",
+      "en": "The framed calligraphy (#59) reads '沈着平静にして敏捷自在なれ。' for Precept 4, whereas the typeset version in 'Understanding of Training' (#68, p. 66) reverses the opening compound to '平静沈着にして敏捷自在なれ' (without trailing periods)."
+    }
+  },
+  "kataList": {
+    "sourceScan": "#59",
+    "image": "/images/calligraphy/kata-names.webp",
+    "thumb": "/images/thumbs/kata-names.webp",
+    "title": {
+      "ja": "形の名称",
+      "zh": "型之名稱",
+      "en": "Traditional Goju-ryu Kata"
+    },
+    "categories": [
+      {
+        "id": "kihon",
+        "title": {
+          "ja": "一、基本",
+          "zh": "一、基本",
+          "en": "Basic (Kihon)"
+        },
+        "katas": [
+          {
+            "ja": "三戦",
+            "jaCalligraphy": "三戰",
+            "zh": "三戰",
+            "romaji": "Sanchin",
+            "meaning": {
+              "ja": "三つの戦い（気・息・体／心・技・体の鍛錬）",
+              "zh": "三戰（氣、息、體之修鍊）",
+              "en": "Three Battles (cultivation of ki, breath, and body)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kaishu-gata",
+        "title": {
+          "ja": "一、開手形",
+          "zh": "一、開手形",
+          "en": "Open-Hand Kata (Kaishu-gata)"
+        },
+        "katas": [
+          {
+            "ja": "撃砕一・二",
+            "jaCalligraphy": "擊碎一・二",
+            "zh": "擊碎一・二",
+            "romaji": "Gekisai Dai Ichi / Dai Ni",
+            "meaning": {
+              "ja": "宮城長順先生創作の基礎形",
+              "zh": "宮城長順先生所創之基礎型",
+              "en": "Attack and Destroy (I & II), foundational kata created by Chojun Miyagi"
+            }
+          },
+          {
+            "ja": "砕破",
+            "jaCalligraphy": "砕破",
+            "zh": "碎破",
+            "romaji": "Saifa",
+            "meaning": {
+              "ja": "砕き破る",
+              "zh": "碎破（擊碎突破）",
+              "en": "Smash and Tear Apart"
+            }
+          },
+          {
+            "ja": "制引戦",
+            "jaCalligraphy": "制引戦",
+            "zh": "制引戰",
+            "romaji": "Seyunchin",
+            "meaning": {
+              "ja": "制御し引き込む戦い（蹴りのない剛柔流の代表形）",
+              "zh": "制引戰（控制牽引、無踢技之代表型）",
+              "en": "Control and Pull in Battle"
+            }
+          },
+          {
+            "ja": "四向戦",
+            "jaCalligraphy": "四向戦",
+            "zh": "四向戰",
+            "romaji": "Shisochin",
+            "meaning": {
+              "ja": "四方に向かって戦う",
+              "zh": "四向戰（應對四方之戰）",
+              "en": "Fight in Four Directions"
+            }
+          },
+          {
+            "ja": "三十六手",
+            "jaCalligraphy": "三十六手",
+            "zh": "三十六手",
+            "romaji": "Sanseiru",
+            "meaning": {
+              "ja": "三十六の技法",
+              "zh": "三十六手",
+              "en": "Thirty-Six Hands"
+            }
+          },
+          {
+            "ja": "十八手",
+            "jaCalligraphy": "十八手",
+            "zh": "十八手",
+            "romaji": "Seipai",
+            "meaning": {
+              "ja": "十八の技法",
+              "zh": "十八手",
+              "en": "Eighteen Hands"
+            }
+          },
+          {
+            "ja": "久留頓破",
+            "jaCalligraphy": "久留頓破",
+            "zh": "久留頓破",
+            "romaji": "Kururunfa",
+            "meaning": {
+              "ja": "久しく留め、頓（にわか）に破る",
+              "zh": "久留頓破（長久留住，驟然擊破）",
+              "en": "Holding Ground and Sudden Breaking"
+            }
+          },
+          {
+            "ja": "十三手",
+            "jaCalligraphy": "十三手",
+            "zh": "十三手",
+            "romaji": "Seisan",
+            "meaning": {
+              "ja": "十三の技法",
+              "zh": "十三手",
+              "en": "Thirteen Hands"
+            }
+          },
+          {
+            "ja": "壱百零八手",
+            "jaCalligraphy": "壱百零八手",
+            "zh": "壹百零八手",
+            "romaji": "Suparinpei",
+            "meaning": {
+              "ja": "百八の手（剛柔流の集大成形）",
+              "zh": "壹百零八手（剛柔流最高集大成之型）",
+              "en": "One Hundred and Eight Hands (highest kata of Goju-ryu)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "heishu-gata",
+        "title": {
+          "ja": "一、閉手形",
+          "zh": "一、閉手形",
+          "en": "Closed-Hand / Breathing Kata (Heishu-gata)"
+        },
+        "katas": [
+          {
+            "ja": "転掌",
+            "jaCalligraphy": "転掌",
+            "zh": "轉掌",
+            "romaji": "Tensho",
+            "meaning": {
+              "ja": "回る掌（柔を象徴する呼吸形）",
+              "zh": "轉掌（象徵柔之呼吸型）",
+              "en": "Rotating Palms (breathing kata embodying softness, created by Chojun Miyagi)"
+            }
+          }
+        ]
+      }
+    ],
+    "editorNote": {
+      "ja": "原書#59の毛筆書では伝統字体の「三戰」が用いられ、「撃砕一・二」の「撃」は古体・異体字風に記されている。本文では標準漢字と併記した。",
+      "zh": "原書#59毛筆書採用傳統字體「三戰」，而「擊碎一・二」之「擊」字帶異體／古體筆勢。本數位檔案同時保存毛筆原貌與標準漢字。",
+      "en": "The brush calligraphy plaque (#59) uses the traditional character '三戰' for Sanchin and renders the first character of '撃砕一・二' (Gekisai) in a classical calligraphic variant resembling '擊'. Both standard and calligraphic forms are recorded here."
+    }
+  }
+}

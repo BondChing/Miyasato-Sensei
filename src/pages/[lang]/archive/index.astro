@@ -1,0 +1,287 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ZoomLightbox from '../../../components/ZoomLightbox.astro';
+import { getArchivePhotos } from '../../../lib/data';
+import { LOCALES, UI, formatBookPage, tText } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/types';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+const photos = getArchivePhotos({ includeArtifactsAndCalligraphy: true });
+
+const catOrder = ['all', 'training', 'family-work', 'karate', 'heritage', 'calligraphy', 'dojo'] as const;
+const eras = ['all', '1940s', '1950s', '1960s', '1970s', '1980s', '1990s', 'undated'] as const;
+
+const locationsSet = new Set<string>();
+for (const p of photos) {
+  const loc = tText(p.location, locale);
+  if (loc) locationsSet.add(loc);
+}
+const locations = Array.from(locationsSet).sort();
+
+const eraLabels: Record<string, string> = {
+  all: tText(UI.common.all, locale),
+  '1940s': '1940s',
+  '1950s': '1950s',
+  '1960s': '1960s',
+  '1970s': '1970s',
+  '1980s': '1980s',
+  '1990s': '1990s',
+  undated: locale === 'en' ? 'Undated' : '年代不詳',
+};
+---
+
+<BaseLayout
+  locale={locale}
+  title={tText(UI.nav.archive, locale)}
+  description={tText(UI.archive.subtitle, locale)}
+  ogImage="/images/archive/ch2-1949-01-kumite-miyagi.webp"
+>
+  <section class="border-b border-sumi/10 bg-washi-deep">
+    <div class="mx-auto max-w-[1360px] px-6 sm:px-8 lg:px-10 py-14 sm:py-20 space-y-3">
+      <p class="text-[12px] tracking-[0.12em] text-stone">{tText(UI.archive.eyebrow, locale)}</p>
+      <h1 class="font-display text-[34px] sm:text-[44px] font-medium leading-[1.16] text-sumi">
+        {tText(UI.archive.title, locale)}
+      </h1>
+      <p class="font-reading text-[15.5px] leading-[1.85] text-graphite max-w-2xl pt-1">
+        {tText(UI.archive.subtitle, locale)}
+      </p>
+    </div>
+  </section>
+
+  <!-- Minimal Filter Bar -->
+  <section class="sticky top-[68px] sm:top-[74px] z-20 border-b border-sumi/12 bg-washi no-print">
+    <div class="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10 py-3.5 space-y-3">
+      <div class="flex flex-wrap items-center gap-1" role="group" aria-label="Filter by category">
+        {catOrder.map((cat) => (
+          <button
+            type="button"
+            data-cat-btn={cat}
+            data-active={cat === 'all' ? 'true' : 'false'}
+            aria-pressed={cat === 'all' ? 'true' : 'false'}
+            class="mzm-pill-btn archive-cat-btn px-3 py-1.5 text-[12.5px] cursor-pointer whitespace-nowrap"
+          >
+            {tText(UI.archive.catLabels[cat], locale)}
+          </button>
+        ))}
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2.5">
+        <div class="relative flex-1 min-w-0">
+          <svg class="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-stone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+          <input
+            id="archive-search"
+            type="search"
+            placeholder={tText(UI.archive.searchPlaceholder, locale)}
+            class="w-full border border-sumi/15 bg-washi pl-9 pr-3 py-1.5 text-[13px] text-sumi placeholder:text-stone focus:border-sumi focus:outline-none"
+          />
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <select
+            id="archive-era"
+            aria-label={tText(UI.archive.filterDecade, locale)}
+            class="border border-sumi/15 bg-washi px-3 py-1.5 text-[13px] text-sumi focus:border-sumi focus:outline-none cursor-pointer"
+          >
+            {eras.map((er) => (
+              <option value={er}>{er === 'all' ? `${tText(UI.archive.filterDecade, locale)}: ${eraLabels[er]}` : eraLabels[er]}</option>
+            ))}
+          </select>
+
+          {locations.length > 0 && (
+            <select
+              id="archive-location"
+              aria-label={tText(UI.archive.filterLocation, locale)}
+              class="border border-sumi/15 bg-washi px-3 py-1.5 text-[13px] text-sumi max-w-[200px] focus:border-sumi focus:outline-none cursor-pointer"
+            >
+              <option value="all">{tText(UI.archive.filterLocation, locale)}: {tText(UI.common.all, locale)}</option>
+              {locations.map((loc) => (
+                <option value={loc}>{loc}</option>
+              ))}
+            </select>
+          )}
+
+          <button
+            type="button"
+            id="archive-reset"
+            class="hidden px-2.5 py-1.5 text-[12px] text-vermilion hover:underline cursor-pointer whitespace-nowrap"
+          >
+            {tText(UI.common.resetFilters, locale)}
+          </button>
+
+          <span
+            id="archive-count"
+            data-total={photos.length}
+            data-unit={tText(UI.common.items, locale)}
+            class="text-[12px] text-stone tabular-nums whitespace-nowrap pl-1"
+          >{photos.length} {tText(UI.common.items, locale)}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiet Gallery Contact-Sheet Wall (frameless, zero floating badges) -->
+  <section class="w-full py-12 sm:py-16 bg-washi">
+    <div class="mx-auto max-w-[1360px] px-6 sm:px-8 lg:px-10">
+      <div id="archive-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+        {photos.map((photo) => {
+          const locText = tText(photo.location, locale);
+          const titleText = tText(photo.title, locale);
+          const capText = tText(photo.caption, locale);
+          const dateText = tText(photo.dateDisplay, locale);
+          const searchHaystack = [
+            photo.id,
+            titleText,
+            capText,
+            locText,
+            dateText,
+            photo.originalCaptionJa || '',
+            photo.title?.ja || '',
+            photo.title?.en || '',
+            photo.title?.zh || '',
+            photo.caption?.ja || '',
+            ...(photo.people || []),
+            photo.year ? String(photo.year) : '',
+          ].join(' ').toLowerCase();
+
+          const payload = JSON.stringify({
+            id: photo.id,
+            src: photo.src,
+            title: titleText,
+            date: dateText,
+            bookPage: photo.bookPage || '',
+            caption: capText,
+            originalCaptionJa: photo.originalCaptionJa || '',
+            location: locText,
+            people: photo.people || [],
+            restorationNote: photo.restorationNote || '',
+          });
+
+          return (
+            <button
+              type="button"
+              data-archive-card
+              data-lightbox-item={payload}
+              data-cat={photo.category}
+              data-era={photo.era}
+              data-location={locText}
+              data-search={searchHaystack}
+              class="group text-left flex flex-col cursor-zoom-in space-y-3"
+            >
+              <div
+                class:list={[
+                  'relative aspect-[4/3] w-full overflow-hidden flex items-center justify-center p-2 border border-sumi/8',
+                  photo.category === 'calligraphy' || photo.id === 'book-spines' || photo.id === 'cover-front'
+                    ? 'bg-[#ECE7DB]'
+                    : 'bg-[#F0EEE9]',
+                ]}
+              >
+                <img
+                  src={photo.thumb}
+                  onerror={`this.onerror=null;this.src='${photo.src}'`}
+                  alt={titleText}
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain transition-opacity duration-300 group-hover:opacity-90"
+                />
+              </div>
+
+              <div class="space-y-1">
+                <div class="flex items-center justify-between gap-2 text-[11.5px] text-stone tabular-nums">
+                  <span>{dateText}</span>
+                  {photo.bookPage && <span class="shrink-0">{formatBookPage(photo.bookPage, true)}</span>}
+                </div>
+                <h2 class="font-display text-[17.5px] font-medium leading-snug text-sumi group-hover:text-vermilion transition-colors">
+                  {titleText}
+                </h2>
+                {locText && (
+                  <p class="text-[12px] text-stone">{locText}</p>
+                )}
+              </div>
+            </button>
+          );
+        })}
+      </div>
+
+      <div id="archive-empty" class="hidden py-24 text-center space-y-2">
+        <p class="font-display text-[21px] text-sumi">{tText(UI.common.noResults, locale)}</p>
+        <p class="text-[14px] text-stone">
+          {locale === 'zh' ? '請嘗試調整篩選條件。' : locale === 'ja' ? '絞り込み条件を変更してお試しください。' : 'Try adjusting the filters.'}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <ZoomLightbox locale={locale} />
+
+  <script is:inline>
+    (function () {
+      var catBtns = document.querySelectorAll('.archive-cat-btn');
+      var searchInput = document.getElementById('archive-search');
+      var eraSelect = document.getElementById('archive-era');
+      var locSelect = document.getElementById('archive-location');
+      var resetBtn = document.getElementById('archive-reset');
+      var countEl = document.getElementById('archive-count');
+      var emptyEl = document.getElementById('archive-empty');
+      var cards = Array.from(document.querySelectorAll('[data-archive-card]'));
+      var totalCount = Number((countEl && countEl.dataset.total) || cards.length);
+      var unitLabel = (countEl && countEl.dataset.unit) || 'items';
+
+      var activeCat = 'all';
+
+      function applyFilters() {
+        var q = ((searchInput && searchInput.value) || '').trim().toLowerCase();
+        var era = (eraSelect && eraSelect.value) || 'all';
+        var loc = (locSelect && locSelect.value) || 'all';
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var matchCat = activeCat === 'all' || card.dataset.cat === activeCat;
+          var matchEra = era === 'all' || card.dataset.era === era;
+          var matchLoc = loc === 'all' || card.dataset.location === loc;
+          var matchQ = !q || (card.dataset.search || '').indexOf(q) !== -1;
+          var show = matchCat && matchEra && matchLoc && matchQ;
+          card.classList.toggle('hidden', !show);
+          if (show) visible++;
+        });
+
+        var isFiltered = activeCat !== 'all' || era !== 'all' || loc !== 'all' || Boolean(q);
+        if (countEl) countEl.textContent = (isFiltered ? (visible + ' / ' + totalCount) : totalCount) + ' ' + unitLabel;
+        if (emptyEl) emptyEl.classList.toggle('hidden', visible > 0);
+        if (resetBtn) resetBtn.classList.toggle('hidden', !isFiltered);
+      }
+
+      catBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCat = btn.dataset.catBtn || 'all';
+          catBtns.forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('data-active', active ? 'true' : 'false');
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          applyFilters();
+        });
+      });
+
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      if (eraSelect) eraSelect.addEventListener('change', applyFilters);
+      if (locSelect) locSelect.addEventListener('change', applyFilters);
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          activeCat = 'all';
+          if (searchInput) searchInput.value = '';
+          if (eraSelect) eraSelect.value = 'all';
+          if (locSelect) locSelect.value = 'all';
+          catBtns.forEach(function (b, idx) {
+            b.setAttribute('data-active', idx === 0 ? 'true' : 'false');
+            b.setAttribute('aria-pressed', idx === 0 ? 'true' : 'false');
+          });
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+</BaseLayout>

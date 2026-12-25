@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SideBySideReader from '../../../components/SideBySideReader.astro';
+import { teachings } from '../../../lib/data';
+import { LOCALES, UI, localeUrl, tText } from '../../../lib/i18n';
+import type { Locale, TeachingEntry } from '../../../lib/types';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of LOCALES) {
+    for (let i = 0; i < teachings.length; i++) {
+      paths.push({
+        params: { lang, id: teachings[i].id },
+        props: {
+          teaching: teachings[i],
+          prev: i > 0 ? teachings[i - 1] : null,
+          next: i < teachings.length - 1 ? teachings[i + 1] : null,
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+const locale = Astro.params.lang as Locale;
+const { teaching, prev, next } = Astro.props as {
+  teaching: TeachingEntry;
+  prev: TeachingEntry | null;
+  next: TeachingEntry | null;
+};
+---
+
+<BaseLayout
+  locale={locale}
+  title={`${tText(teaching.title, locale)} — ${tText(UI.nav.teachings, locale)}`}
+  description={tText(teaching.summary, locale)}
+>
+  <div class="print-header hidden">
+    宮里榮一先生數位紀念館 (miyazato.ogkk-hk.org) · 《沖縄伝剛柔流空手道》(1978) · {tText(teaching.title, locale)}
+  </div>
+
+  <div class="reading-progress fixed top-[68px] sm:top-[74px] left-0 right-0 h-[1.5px] bg-transparent z-20 no-print">
+    <div id="teaching-bar" class="h-full bg-sumi w-0 transition-[width] duration-100"></div>
+  </div>
+
+  <article class="w-full py-12 sm:py-16 lg:py-20 bg-washi">
+    <div class="mx-auto max-w-[960px] px-6 sm:px-8 space-y-10">
+      <nav class="text-[12.5px] text-stone flex items-center gap-2 no-print" aria-label="Breadcrumb">
+        <a href={localeUrl(locale, 'teachings')} class="hover:text-sumi transition-colors">
+          ← {tText(UI.nav.teachings, locale)}
+        </a>
+        {teaching.bookPages && (
+          <>
+            <span>·</span>
+            <span class="tabular-nums">{tText(UI.common.bookPage, locale)} {Array.isArray(teaching.bookPages) ? teaching.bookPages.join('–') : teaching.bookPages}</span>
+          </>
+        )}
+      </nav>
+
+      <header class="space-y-3 border-b border-sumi/15 pb-8">
+        <p class="text-[12px] text-stone">
+          {teaching.sourceBook ? tText(teaching.sourceBook, locale) : 'Okinawa-den Goju-ryu Karatedo (1978)'}
+        </p>
+        <h1 class="font-display text-[32px] sm:text-[42px] font-medium leading-[1.18] text-sumi">
+          {tText(teaching.title, locale)}
+        </h1>
+        {teaching.originalEnglishTitle && locale !== 'en' && (
+          <p class="font-en-display text-[17px] text-stone">{teaching.originalEnglishTitle}</p>
+        )}
+        <p class="font-reading text-[15.5px] leading-[1.85] text-graphite max-w-2xl pt-1">
+          {tText(teaching.summary, locale)}
+        </p>
+      </header>
+
+      <SideBySideReader
+        locale={locale}
+        paragraphs={teaching.paragraphs}
+        glossaryTerms={teaching.glossaryTerms}
+        readerId={teaching.id}
+      />
+
+      <nav class="border-t border-sumi/15 pt-8 grid grid-cols-1 sm:grid-cols-2 gap-6 no-print" aria-label="Teachings pagination">
+        {prev ? (
+          <a href={localeUrl(locale, `teachings/${prev.id}`)} class="group space-y-1">
+            <span class="text-[12px] text-stone">← {tText(UI.common.previous, locale)}</span>
+            <p class="font-display text-[17px] text-sumi group-hover:text-vermilion">{tText(prev.title, locale)}</p>
+          </a>
+        ) : <div />}
+        {next && (
+          <a href={localeUrl(locale, `teachings/${next.id}`)} class="group space-y-1 text-left sm:text-right">
+            <span class="text-[12px] text-stone">{tText(UI.common.next, locale)} →</span>
+            <p class="font-display text-[17px] text-sumi group-hover:text-vermilion">{tText(next.title, locale)}</p>
+          </a>
+        )}
+      </nav>
+    </div>
+  </article>
+
+  <script is:inline>
+    (function () {
+      var bar = document.getElementById('teaching-bar');
+      if (!bar) return;
+      window.addEventListener('scroll', function () {
+        var docH = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+        bar.style.width = pct + '%';
+      }, { passive: true });
+    })();
+  </script>
+</BaseLayout>

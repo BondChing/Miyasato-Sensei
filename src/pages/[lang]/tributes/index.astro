@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SectionHeading from '../../../components/SectionHeading.astro';
+import SideBySideReader from '../../../components/SideBySideReader.astro';
+import { preface, tributes } from '../../../lib/data';
+import { LOCALES, UI, localeUrl, tText } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/types';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+---
+
+<BaseLayout
+  locale={locale}
+  title={tText(UI.nav.tributes, locale)}
+  description={tText(UI.tributes.subtitle, locale)}
+>
+  <section class="border-b border-sumi/10 bg-washi-deep">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 py-14 sm:py-20 space-y-3">
+      <p class="text-[12px] tracking-[0.12em] text-stone">{tText(UI.tributes.eyebrow, locale)}</p>
+      <h1 class="font-display text-[34px] sm:text-[44px] font-medium leading-[1.16] text-sumi">
+        {tText(UI.tributes.title, locale)}
+      </h1>
+      <p class="font-reading text-[15.5px] leading-[1.85] text-graphite max-w-2xl pt-1">
+        {tText(UI.tributes.subtitle, locale)}
+      </p>
+      <p class="text-[12.5px] text-stone pt-1 max-w-2xl">
+        {tText(UI.tributes.romanNote, locale)}
+      </p>
+    </div>
+  </section>
+
+  {preface && (
+    <section id="preface" class="w-full py-16 sm:py-22 border-b border-sumi/10 bg-washi scroll-mt-20">
+      <div class="mx-auto max-w-[880px] px-6 sm:px-8 space-y-8">
+        <div class="flex flex-wrap items-baseline justify-between gap-4 border-b border-sumi/18 pb-5">
+          <div class="space-y-1">
+            <p class="text-[12px] text-stone">{tText(UI.tributes.prefaceLabel, locale)}</p>
+            <h2 class="font-display text-[28px] sm:text-[32px] font-medium text-sumi">
+              {tText(preface.title, locale)}
+            </h2>
+          </div>
+          <div class="text-left sm:text-right text-[13px] text-graphite">
+            <p class="font-display text-[17px] text-sumi">
+              {locale === 'ja' ? preface.author?.ja : locale === 'zh' ? preface.author?.zh : preface.author?.romaji}
+            </p>
+            <p class="text-[12px] text-stone">
+              {preface.author?.romaji && locale !== 'en' ? `${preface.author.romaji} · ` : ''}
+              {tText(preface.author?.role, locale)}
+            </p>
+          </div>
+        </div>
+
+        <SideBySideReader locale={locale} paragraphs={preface.paragraphs} readerId="preface" />
+      </div>
+    </section>
+  )}
+
+  <section class="w-full py-16 sm:py-22 bg-washi-deep">
+    <div class="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-10 space-y-10">
+      <SectionHeading eyebrow="pp. 13–22" title={tText(UI.tributes.essaysLabel, locale)} />
+
+      <div class="divide-y divide-sumi/12 border-t border-sumi/15">
+        {tributes.map((essay, idx) => {
+          const primaryAuthor = essay.authors?.[0];
+          const secondAuthor = essay.authors?.[1];
+          return (
+            <a
+              href={localeUrl(locale, `tributes/${essay.id}`)}
+              class="group reveal grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 py-7 sm:py-8 items-start transition-colors hover:bg-washi/70 px-2 -mx-2"
+            >
+              <div class="md:col-span-2 flex gap-2 shrink-0">
+                {(essay.authors || []).map((au) => (
+                  <div class="h-24 w-20 overflow-hidden border border-sumi/12 bg-parchment shrink-0">
+                    <img
+                      src={au.portrait}
+                      alt={locale === 'en' ? au.romaji : au.nameJa}
+                      class="h-full w-full object-cover object-top"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                ))}
+              </div>
+
+              <div class="md:col-span-8 space-y-2 min-w-0">
+                <p class="text-[11.5px] text-stone tabular-nums">
+                  {String(idx + 1).padStart(2, '0')} · {tText(UI.common.bookPage, locale)} {essay.bookPage}
+                </p>
+                <h3 class="font-display text-[22px] font-medium text-sumi group-hover:text-vermilion transition-colors leading-snug">
+                  {tText(essay.title, locale)}
+                </h3>
+                <p class="text-[13.5px] text-graphite">
+                  {primaryAuthor && (
+                    <span>
+                      {locale === 'ja' ? primaryAuthor.nameJa : locale === 'zh' ? primaryAuthor.nameZh : primaryAuthor.romaji}
+                      {locale !== 'en' && <span class="text-stone ml-1.5 text-[12px]">({primaryAuthor.romaji})</span>}
+                    </span>
+                  )}
+                  {secondAuthor && (
+                    <span>
+                      {' · '}
+                      {locale === 'ja' ? secondAuthor.nameJa : locale === 'zh' ? secondAuthor.nameZh : secondAuthor.romaji}
+                      {locale !== 'en' && <span class="text-stone ml-1.5 text-[12px]">({secondAuthor.romaji})</span>}
+                    </span>
+                  )}
+                </p>
+                {primaryAuthor?.role && (
+                  <p class="text-[12px] text-stone">{tText(primaryAuthor.role, locale)}</p>
+                )}
+                <p class="font-reading text-[14px] leading-[1.82] text-graphite line-clamp-2 pt-1">
+                  {tText(essay.excerpt, locale)}
+                </p>
+              </div>
+
+              <div class="md:col-span-2 md:text-right self-center text-[13px] text-graphite group-hover:text-vermilion transition-colors">
+                <span>{tText(UI.common.readMore, locale)} →</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

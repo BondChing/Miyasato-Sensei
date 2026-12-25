@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://miyazato.ogkk-hk.org/sitemap-index.xml

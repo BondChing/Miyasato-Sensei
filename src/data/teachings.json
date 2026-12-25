@@ -1,0 +1,615 @@
+{
+  "translationNote": {
+    "ja": "資料編の5篇はいずれも宮里栄一先生の1978年著『沖縄伝剛柔流空手道』より2001年追善記念誌に再録された日本語原文を、誤植も含め忠実に全文文字起こししたものである（誤植は各篇注記および勘誤表に明記）。",
+    "zh": "資料編所收五篇經典論述，均自1978年宮里榮一先生著《沖繩傳剛柔流空手道》轉錄於2001年追善紀念誌。因2001年原書所附之英文譯頁未在本次掃描範圍內，本館特依日文原文逐段完整翻譯為莊重典雅之繁體中文與英文，並保留原書排印之誤植紀錄於各篇註記與勘誤表。",
+    "en": "These five classic essays from the 2001 memorial volume's Appendix (Shiryō-hen) are reprinted from Master Eiichi Miyazato's 1978 book Okinawa-den Goju-ryu Karatedo. Because the English translation pages printed in the 2001 volume were not included in the scan set, both the English and Traditional Chinese translations here are freshly curated verbatim from the complete 1978 Japanese text reproduced in the memorial book. Minor 2001 typesetting errors are preserved verbatim in Japanese and flagged in each essay's archival note."
+  },
+  "essays": [
+    {
+      "id": "understanding-of-training",
+      "bookPages": "pp. 65–66",
+      "sourceScans": ["#67", "#68"],
+      "sourceBook": {
+        "ja": "『沖縄伝剛柔流空手道』（1978年）",
+        "zh": "《沖繩傳剛柔流空手道》（1978年）",
+        "en": "Okinawa-den Goju-ryu Karatedo (1978)"
+      },
+      "title": {
+        "ja": "修行の心得",
+        "zh": "修行的心得",
+        "en": "Understanding of Training"
+      },
+      "originalEnglishTitle": "Understanding of Training",
+      "summary": {
+        "ja": "空手の本質をショー化から守り、謙虚・礼儀・忍耐・不誇示を重んじた宮城長順先生の教えと、順道館道場訓の源泉および中国拳法の戒めを説く。",
+        "zh": "追溯剛柔流源流，痛陳將空手表演化之弊，追憶宮城長順先生禁止炫技與從不誇耀武勇的風範，並揭示道場訓八條與中國拳法武德箴言。",
+        "en": "Master Miyazato warns against reducing karate to theatrical spectacle, recalls Chojun Miyagi's strict prohibition against showing off, and presents the eight precepts of the Dojo Kun alongside a classical Chinese martial arts couplet."
+      },
+      "paragraphs": {
+        "ja": [
+          "剛柔流空手は、その源流が中国福建省福州で行なわれた南派少林拳であることは明確である。あの広大な中国大陸には、幾多の戦乱の時代を経て、偉大なる文化が築かれた。中でも拳法は数多くの門派（流派）が遺され、今日に於いても中国の国術として誇っている。",
+          "最近、空手の修行者間には、その本質を辨えず、ショウ化し、瓦や板を割って見せたり、棒切れで身体を叩かせたりして見せ物にしている者を見受ける。",
+          "かかることは、中国に於いては、昔から大道芸人や薬売りのやることであって、真の武術家のやることではなく、大変軽蔑された。",
+          "宮城長順先生は、かかるショウ的なことは、一切禁止し厳しく指導された。",
+          "武術は総べてわれわれの先人達が昔から「実戦の場」に於いて、生死を賭けて経験したことから、生き抜くために創意工夫して編み出したものであり、永い伝統の上に立ったものである。",
+          "実戦の場がない今日とは言え、これをショウ化することは深く慎むべきことで、もっと原点に立ち返って反省し、常に真摯な態度で、人間形成への道として修行すべきである。",
+          "昔から、どの武道も「礼に始まり、礼に終る」と教えているが、修行者の殆どが、血気盛んな青少年で占められているから、礼を失したり、過を犯し、悔を一生に残す結果となりかねない。",
+          "道場の内外をとわず、常に礼儀を正し、謙虚な心を保てば自から尊敬を集め、自ら和が保たれるのは当然である。",
+          "私は良師に恵まれ、今日まで幸せに思い常に感謝の念を抱きつつ修行を続けているが、宮城先生はかつて一度も武勇伝を門弟に語ったことがなかった。",
+          "或る日、先生に私が「先生は牛肉でも掴むと聞いておりますが事実ですか」と尋ねたところ、そんなことは全くないと否定され、逆に説教された。",
+          "今日でも門弟達に、武勇伝を自慢している指導者がいるが、それは指導者として不適格者だと思う。",
+          "古来武道に於いては、闘術は逃術と教え「三十六計逃げるに如かず」の古諺のとおり、徒に人を殺傷することを戒めた。",
+          "立派な指導者として世に名をなすには、長い年月苦しい修行や厳しい生活環境に耐え忍んできて、なおこれを誇示することなく、常に範を垂れ多くの後進を立派に指導育成しなければならない。",
+          "常に後進へ次の心得を忘れず修行するように指導している。\n一、謙虚にして礼儀を重んぜよ\n一、体力に応じて適度に修行せよ\n一、真剣に工夫研究せよ\n一、平静沈着にして敏捷自在なれ\n一、摂生を重んぜよ\n一、質素な生活をせよ\n一、慢心せぬこと\n一、撓まず屈せず修行を永続せよ",
+          "中国拳法家に於いても次のように戒めている。\n武道須有武徳義重芸不重\n尊芸必先尊師授軽学莫軽"
+        ],
+        "zh": [
+          "剛柔流空手的源流，明確源自流行於中國福建省福州的南派少林拳。在遼闊的中國大地上，歷經無數戰亂時代而築起偉大文化；其中拳法遺留下眾多門派（流派），時至今日仍被中國尊為引以為傲的國術。",
+          "近年來，在空手修行者之中，常見有人不明其本質，將其表演化，當眾擊碎瓦片木板，或任人以木棒敲擊身體，淪為街頭噱頭。",
+          "這類舉動在中國自古以來乃是街頭賣藝或賣藥郎中之所為，絕非真正武術家的行徑，素來備受輕蔑。",
+          "宮城長順先生一向嚴厲禁止此類表演化的作法，教導極為嚴格。",
+          "一切武術，皆是先人自古以來於「實戰場域」之中，賭上生死親身歷練，為求生存而絞盡腦汁創編出來，建立於悠久的傳統之上。",
+          "雖說當今已無生死實戰之場，將武術表演化仍當深自戒慎；我們更應回歸原點自我反省，常懷真摯態度，將其視為人格陶冶之道而修行。",
+          "自古以來，任何武道皆教誨「始於禮，終於禮」。然而修行者大半為血氣方剛的青少年，一旦失禮犯錯，往往可能留下終身遺憾。",
+          "無論道場內外，若能時時端正禮儀、保持謙虛之心，自然能贏得尊敬，人際之和亦自然長存，實為理所當然。",
+          "我蒙受良師庇蔭，至今心懷幸甚、常存感激並持續修行；而宮城先生一生中，未曾向門下弟子談論過哪怕一次自己的武勇事蹟。",
+          "某日，我向先生請教：「聽說先生連生牛肉都能徒手抓扯撕開，這是真的嗎？」先生立刻否定說絕無此事，反而訓誡了我一頓。",
+          "時至今日，仍有指導者在弟子面前炫耀武勇傳奇，我認為這種人並不具備為人師表的資格。",
+          "古來武道之中，以「闘術即逃術」為訓，正如古諺「三十六計走為上策」所言，深戒無端殺傷他人。",
+          "要成為一位真正立足於世、德高望重的指導者，必須在漫長歲月中忍受艱苦的修行與嚴苛的生活環境，卻仍不自誇炫耀，時刻以身作則，悉心培育出眾多優秀的後進。",
+          "我時常教導後輩，修行時務必銘記以下心得：\n一、保持謙虛，重視禮儀\n一、量力而為，適度修行\n一、認真思考，鑽研改進\n一、平靜沉著，敏捷自在\n一、重視養生攝生\n一、過質樸簡素的生活\n一、切勿傲慢自滿\n一、不屈不撓，持之以恆",
+          "中國拳法家亦以如下楹聯自戒：\n武道須有武徳　義重芸不重\n尊芸必先尊師　授軽学莫軽"
+        ],
+        "en": [
+          "It is clear that Goju-ryu karate traces its origins to Southern Shaolin kenpo practiced in Fuzhou, Fujian Province, China. Across the vast Chinese continent, a magnificent culture was forged through countless eras of conflict. Among its legacies, martial boxing preserved numerous lineages and schools, which remain prized today as China's national art.",
+          "Recently, however, one encounters karate practitioners who fail to grasp its true essence and turn it into a theatrical show—smashing tiles and boards or having themselves struck with wooden staffs purely for spectacle.",
+          "In China, such antics were traditionally the province of street performers and medicine peddlers—never true martial artists—and were deeply scorned.",
+          "Master Chojun Miyagi strictly forbade all such theatrical displays and taught with uncompromising rigor.",
+          "All martial arts were devised with ingenuity by our forebears to survive real-life combat where life and death hung in the balance; they stand upon a long, unbroken tradition.",
+          "Even though today's world is no longer a battlefield, we must take great care never to trivialize karate into spectacle. Returning to its origin, we should reflect deeply and train always with sincerity as a path toward cultivating human character.",
+          "From ancient times, every martial Way has taught that it 'begins with courtesy and ends with courtesy.' Yet because most practitioners are hot-blooded youths, a lapse in courtesy can easily lead to transgressions that leave lifelong regret.",
+          "Inside and outside the dojo alike, keeping one's manners upright and heart humble naturally earns respect and preserves harmony.",
+          "Blessed with a fine teacher, I have continued my training to this day with constant gratitude—and not once did Master Miyagi ever recount tales of his own martial prowess to his students.",
+          "One day I asked him, 'Sensei, I have heard that you can tear apart even raw beef with your bare hands—is that true?' He denied it completely and lectured me in turn.",
+          "Even today there are instructors who boast to their students about heroic exploits. In my view, such people are unfit to teach.",
+          "Classical martial arts teach that the art of fighting is the art of avoiding a fight; as the old proverb says, 'Of the thirty-six stratagems, fleeing is best.' They strictly warn against needlessly injuring or killing others.",
+          "To earn a worthy name as a true teacher, one must endure years of arduous training and harsh living conditions without boasting of them, setting a constant example and raising many capable successors.",
+          "I constantly remind junior practitioners to train without forgetting the following precepts:\n1. Be humble and uphold courtesy and etiquette.\n2. Train moderately in accordance with your physical strength.\n3. Devote yourself earnestly to study and creative refinement.\n4. Remain calm and composed, yet agile and adaptable.\n5. Cherish moderation and take care of your health.\n6. Lead a simple and frugal life.\n7. Do not become proud or complacent.\n8. Persevere without yielding and continue training throughout life.",
+          "Chinese kenpo masters likewise offer this admonition:\n'The martial Way requires martial virtue; righteousness weighs heavily, skill does not.\nTo honor the art, first honor the teacher; though the teaching be given lightly, never take learning lightly.'\n(武道須有武徳義重芸不重 / 尊芸必先尊師授軽学莫軽)"
+        ]
+      },
+      "note": {
+        "ja": "原書p.66（#68）の道場訓第4条は「平静沈着にして敏捷自在なれ」（p.59の道場書額では「沈着平静にして敏捷自在なれ。」）。また中国拳法の戒めは対句の漢文「武道須有武徳義重芸不重／尊芸必先尊師授軽学莫軽」として原書通りに収録。",
+        "zh": "第66頁（#68）所載道場訓第四條作「平静沈着」，與第59頁道場書額「沈着平静」語序微異。末段引錄之中國拳法對句原文為「武道須有武徳義重芸不重／尊芸必先尊師授軽学莫軽」，意指習武重德重義，尊藝必先尊師，切莫輕視所學。",
+        "en": "Note: Precept 4 on p. 66 reads '平静沈着' (reversed relative to '沈着平静' on the dojo calligraphy plaque, #59). The Chinese couplet at the end (rendered verbatim from the book) cautions that martial virtue and righteousness outweigh mere technique, and that honoring one's teacher and valuing every lesson are indispensable."
+      },
+      "glossaryTerms": [
+        {
+          "termJa": "礼に始まり、礼に終る",
+          "termZh": "始於禮，終於禮",
+          "termRomaji": "Rei ni hajimari, rei ni owaru",
+          "definition": {
+            "ja": "武道全般の根本原則。修練・演武・組手・日常すべてにおいて敬意と礼儀を欠かさぬこと。",
+            "zh": "武道共通之根本精神，一切修練與日常往來皆須始終敬重禮節。",
+            "en": "Foundational maxim of Japanese budo: martial practice begins and ends with sincere courtesy and respect."
+          }
+        },
+        {
+          "termJa": "三十六計逃げるに如かず",
+          "termZh": "三十六計走為上策",
+          "termRomaji": "Sanjūrokkei nigeru ni shikazu",
+          "definition": {
+            "ja": "闘争を避け、無用な争いや殺傷を回避することこそ最上の知恵であるとする古諺。",
+            "zh": "古諺，強調避戰息爭、免於無謂傷害乃最高智慧。",
+            "en": "Classical proverb teaching that avoiding needless conflict and withdrawing safely is the wisest course."
+          }
+        },
+        {
+          "termJa": "武徳",
+          "termZh": "武德",
+          "termRomaji": "Butoku",
+          "definition": {
+            "ja": "武道家が備えるべき道徳的品格。技術（芸）以上に義や謙虚さを重んじる心。",
+            "zh": "習武者應具備之道德修養，重義守禮勝於技藝炫耀。",
+            "en": "Martial virtue—the ethical character, humility, and righteousness valued above technical display."
+          }
+        }
+      ]
+    },
+    {
+      "id": "karate-as-a-sport",
+      "bookPages": "pp. 69–70",
+      "sourceScans": ["#69", "#70"],
+      "sourceBook": {
+        "ja": "『沖縄伝剛柔流空手道』（1978年）",
+        "zh": "《沖繩傳剛柔流空手道》（1978年）",
+        "en": "Okinawa-den Goju-ryu Karatedo (1978)"
+      },
+      "title": {
+        "ja": "空手の競技化",
+        "zh": "空手的競技化",
+        "en": "Karate as a Sport"
+      },
+      "originalEnglishTitle": "KARATE AS A SPORT",
+      "summary": {
+        "ja": "寸止め試合や防具試合、柔道の国際競技化の例を通じて、ルール偏重の競技空手と生涯続く武術的伝統空手の違いを鋭く考察する。",
+        "zh": "剖析「寸止」與護具比賽之利弊，並借鏡柔道奧運化之變化，深思競技規則對技術壽命與武道本質的影響，呼籲守護終身受用之傳統空手。",
+        "en": "Through a candid critique of point-sparring ('sun-dome'), armored bouts, and the Olympic transformation of judo, Master Miyazato contrasts short-lived competitive sports with the lifelong depth of traditional budo karate."
+      },
+      "paragraphs": {
+        "ja": [
+          "空手の修行の一環として、組手がある。組手は形によって習得した技を実際に相手を求めて「攻・防の技」の理合を習練する方法である。",
+          "組手には、約束組手、自由組手、防具使用組手等がある。",
+          "今日行なわれている全国高校大会では、防具使用、大学、一般では、「寸止め」の試合が多く行なわれている現況である。",
+          "その何れも、空手の特質である身体各部を使っての攻撃ができないばかりか、単に突き、蹴りのみに止まり「寸止め」の試合にあっては、スポーツで大切な全力を出し切っての攻撃ができず、絶えず攻撃しながらも、相手の身体に触れないように気を配り、極めて不自然である。",
+          "肝心な競技者自身が勝負を判然としないばかりか、ビデオカメラでもキャッチできないほど、攻撃が速いので、審判員も感で判定している。たとえ速く突きや蹴りを出しても、果たして力の伴う技であったかどうか疑問がある。",
+          "ルールの技術に与える影響は大きい。ルール改正によって技術も変ってくる。また、競技中心になると勝敗にこだわる嫌いがある。",
+          "好例が、日本の武道で柔道が世界の柔道として、普及発展し、今日オリンピックの種目に加えられ、世界の若人がその技を競っているが、その判定方法は、以前と違い「一本」「技有」「有効」等細かく分けられているため、必ず勝つには、敢えて危険な技で、一本をとらんとするより、安全は「有効」をとるよう心掛けるのが有利であるから、日頃の稽古も自然と立派な一本とれる技を研究するのが少なく、最近の柔道は、観ても勝負が判然とせず、また稽古しても興味が湧かない。",
+          "誰でも納得いく判り易い魅力ある試合が望まれる。",
+          "防具付の試合も先ず顔面を強く突かれたとき頚骨を痛めることがあり極めて危険であり、また掌が完全に使えない欠点がある。",
+          "試合は、形や約束組手の修行から体得できない、修心法や速い体捌き、間合のとり方、目の鍛練等その他貴重な体験が得られるのは確かである。",
+          "試合に適する武道もあれば、不適のものもあることを考慮しなければならない。",
+          "原点に立ち返って反省し、真の空手の確立に全力を注がねばならない。",
+          "競技武道は、短期間で修得できるが、その反面実力の寿命が短い。武術的空手は基本や形等を尊重し、長期鍛錬を続けるので、その実力を永く維持することができる。",
+          "今日、武術的空手を軽視し、殆んどが競技空手に偏しているため、その修行は短期間で終っている。",
+          "心技一体の長い修行が大切であることを悟らねばならない。競技化即ち発展とすぐ考えられるかどうか極めて疑問である。",
+          "古人は、武道は競技することによって滅びて行くとまで戒めている。",
+          "武道精神とは、自己との厳しい闘いである。日常われわれは周囲の複雑な環境と闘って生きていることを知らねばならない。",
+          "試合に「勝つ」とか「段を取る」とか「強い」「弱」「巧」「拙」等というのは表面の一部分にしか過ぎない。",
+          "武道のもつ価値はもっと大きい。よりもっと大切なことは、永く修行することによって培われた不撓不屈の精神である。",
+          "人間の内面が重視されねばならない。人を愛し、人に愛される人間となり常に心に光明を保ち得る人間となることが大切である。",
+          "伝統と言うのは眼に見えないある「力」をもって生きている。古きを温ね、新しきを知ると言う古諺を忘れることなく自己に打ち克って、修行を永続せねばならない。",
+          "空手修行の特質は、場所・性別・体力の強弱を問わず、修行が永続できる利点があることを認識して頂きたい。",
+          "現在、沖縄の多くの空手修行者が古来の伝統文化空手を大切に守り抜き、日本化した競技空手に関心をもたない実情である。"
+        ],
+        "zh": [
+          "組手是空手修行的一環，是藉實際對象演練從「型」中所習得技術、領悟「攻防技法」理合的方法。",
+          "組手包含約定組手、自由組手、穿戴護具組手等形式。",
+          "就現況而言，如今舉行的全國高中大會多採用護具，而大學與社會組則普遍舉行「寸止（收力點到即止）」比賽。",
+          "然而無論何者，不僅無法運用空手特質中身體各部位的攻擊方式，僅止於拳打腳踢；尤其在「寸止」比賽裡，選手無法做到運動中至關重要的全力出擊，即便不斷進攻卻又時刻顧慮不可觸及對手身體，實屬極不自然。",
+          "更糟的是，不僅選手本人難以分清勝負，由於出招速度連攝影機都難以捕捉，裁判往往只能憑直覺判決；而且即便出拳踢腿飛快，該招是否真正蘊含勁力，亦大有疑問。",
+          "規則對技術的影響極為深遠，隨著規則修改，技術也會隨之改變；且一旦以競技為中心，便容易流於執著勝負。",
+          "最好的例子便是柔道。柔道作為日本武道走向世界並普及發展，如今列入奧運項目，供全球青年較技。然而其判定方法不同往昔，細分為「一本」、「技有」、「有效」等；為求必勝，與其冒險以絕技奪取一本，不如穩健爭取「有效」更為有利。結果日常練習自然少有人鑽研堂堂正正奪取一本的技術，導致近年柔道觀賽時勝負不明，練習起來也乏味無趣。",
+          "人們所期待的，應是人人信服、一目了然且富有魅力的比賽。",
+          "至於穿戴護具的比賽，首先在臉部遭受重擊時極易傷及頸椎，相當危險，而且還有無法充分運用手掌技法的缺點。",
+          "誠然，比賽亦能獲得僅靠型與約定組手難以體悟的寶貴經驗，例如修心法、迅捷的身法步法、間距掌握及眼力鍛鍊等。",
+          "但我們必須考慮到：有些武道適合比賽，有些武道則並不適合。",
+          "我們必須回歸原點反省，傾注全力確立真正的空手之道。",
+          "競技武道固然能在短期間內上手，但相對地其實力壽命也短；武術性的空手重視基本與型等基礎，透過長期鍛鍊，故能長久維持其實力。",
+          "今日世人輕視武術性空手，幾乎一味偏向競技空手，以致修行往往在短短幾年內便草草告終。",
+          "我們必須領悟「心技一體」的長期修行何等珍貴。競技化是否就等同於發展，實令人極度懷疑。",
+          "古人甚至曾告誡：武道一旦淪為競技，終將走向滅亡。",
+          "所謂武道精神，乃是與自我展開的嚴酷戰鬥。我們應當知曉，日常生活中人人都在與周遭複雜的環境奮戰求生。",
+          "在比賽中「獲勝」或「取得段位」，抑或「強」、「弱」、「巧」、「拙」等，都不過是浮於表面的一部分罷了。",
+          "武道所蘊含的價值遠大於此。更為重要的，是在長久修行中所培育出的不屈不撓精神。",
+          "人的內在修為必須受到重視。成為一個愛人且受人愛戴、心中常保光明的人，才是最為重要的。",
+          "所謂傳統，是蘊含著某種無形「力量」而鮮活存在的。我們不可忘卻「溫故知新」的古諺，必須戰勝自我，讓修行永世延續。",
+          "希望大家認識到空手修行的一項可貴特質：無論地點、性別或體力強弱，人人皆可終身持續修行。",
+          "現實情況是，如今沖繩許多空手修行者仍珍重地守護著自古傳承的傳統文化空手，而對本土化後的競技空手不感興趣。"
+        ],
+        "en": [
+          "Kumite is one pillar of karate training—a method of practicing with a live partner to master the underlying principles of offense and defense learned through kata.",
+          "Kumite takes forms such as prearranged sparring (yakusoku kumite), free sparring (jiyu kumite), and armored sparring (bogu kumite).",
+          "In today's tournaments, national high school championships generally use protective armor, while university and adult divisions mostly stage 'sun-dome' (non-contact, pulled-strike) matches.",
+          "In either format, practitioners cannot employ the full array of body weapons characteristic of karate and are reduced merely to punches and kicks. In sun-dome bouts especially, athletes cannot unleash the full-commitment effort vital to any sport; they are forced to attack constantly while taking care not to touch their opponent—an utterly unnatural habit.",
+          "Not only do the competitors themselves often fail to tell who won, but strikes fly so quickly that even a video camera cannot capture them, leaving referees to judge by intuition. Even when a punch or kick looks fast, one must question whether real power stood behind the technique.",
+          "Rules profoundly shape technique; whenever rules are revised, technique shifts accordingly. Moreover, making competition the centerpiece breeds excessive attachment to winning and losing.",
+          "A prime example is judo. Having spread globally as an Olympic sport where youth from across the world compete, its scoring has been subdivided into 'ippon,' 'waza-ari,' and 'yuko.' To guarantee victory, aiming safely for a 'yuko' is more advantageous than risking a bold technique for a clean 'ippon.' Consequently, daily practice increasingly neglects studying decisive ippon-winning throws; modern judo has grown ambiguous to watch and less inspiring to train.",
+          "What we should hope for is a contest that is convincing, clear, and compelling to all.",
+          "Armored bouts also carry grave danger—a heavy blow to the face guard can injure the cervical vertebrae—and suffer the flaw of preventing full use of open-hand techniques.",
+          "Admittedly, tournament matches do offer valuable experiences hard to obtain from kata or prearranged kumite alone: composure under pressure, swift footwork (tai-sabaki), mastery of distance (ma-ai), and sharpened visual awareness.",
+          "Yet we must acknowledge that some martial arts are suited to competition, while others are not.",
+          "We must return to our origins, reflect deeply, and devote our utmost effort to establishing true karate.",
+          "Competitive martial arts can be acquired quickly, yet the lifespan of that ability is brief. Martial karate respects fundamentals and kata through long-term cultivation, enabling a practitioner to sustain real capability far longer.",
+          "Today, because martial karate is neglected and nearly everything leans toward sport karate, most practitioners' training ends after only a short span.",
+          "We must realize the importance of long training uniting mind and technique (shin-gi ittai). It is highly questionable whether 'sportification' can simply be equated with progress.",
+          "The ancients even warned that budo perishes when turned into competition.",
+          "The true spirit of budo is a rigorous struggle against oneself. We must recognize that every day we fight to live amidst a complex surrounding environment.",
+          "'Winning' a match, 'earning a dan rank,' or labels like 'strong,' 'weak,' 'skilled,' and 'clumsy' are merely superficial fragments.",
+          "The value of budo is far greater. More precious still is the indomitable, unyielding spirit forged through decades of training.",
+          "A person's inner life must be prized. What truly matters is becoming someone who loves others, is loved in return, and keeps a constant light within the heart.",
+          "Tradition lives with an invisible 'strength.' Never forgetting the old proverb 'by reviewing the old, one learns the new' (onko chishin), we must overcome ourselves and continue training throughout life.",
+          "I hope readers recognize one singular virtue of karate training: regardless of place, gender, or physical strength, it can be pursued continuously for a lifetime.",
+          "As things stand, many karate practitioners in Okinawa steadfastly safeguard ancient traditional cultural karate and hold little interest in the mainland-adapted competitive sport."
+        ]
+      },
+      "note": {
+        "ja": "原書p.69（#69）では「安全は『有効』をとるよう心掛ける」（おそらく「安全な『有効』」の誤植）、p.70では「『強い』『弱』『巧』『拙』」（「弱」に送り仮名なし）と印刷されている。",
+        "zh": "原書第69頁作「安全は『有効』」（推測為「安全な『有効』」之誤植），第70頁作「『強い』『弱』『巧』『拙』」。譯文忠實還原原意。",
+        "en": "Scan #69 prints '安全は「有効」' (likely a typo for '安全な「有効」', 'a safe yuko'), and scan #70 prints '「弱」' without okurigana alongside '「強い」'. Both are preserved verbatim in the Japanese text."
+      },
+      "glossaryTerms": [
+        {
+          "termJa": "寸止め",
+          "termZh": "寸止",
+          "termRomaji": "Sun-dome",
+          "definition": {
+            "ja": "相手の身体の寸前で突き・蹴りを止める競技空手の試合方式。",
+            "zh": "競技空手中將拳腳收止於對手身前寸許處而不實際接觸的比賽規則。",
+            "en": "Point-sparring convention requiring strikes to stop just short of contact."
+          }
+        },
+        {
+          "termJa": "間合",
+          "termZh": "間距／間合",
+          "termRomaji": "Ma-ai",
+          "definition": {
+            "ja": "相手との距離・タイミング・空間的関係性を総合的に捉える武道用語。",
+            "zh": "綜合描述與對手之間的距離、時機及空間關係的武道概念。",
+            "en": "Combat interval encompassing distance, timing, and spatial awareness between opponents."
+          }
+        },
+        {
+          "termJa": "心技一体",
+          "termZh": "心技一體",
+          "termRomaji": "Shin-gi ittai",
+          "definition": {
+            "ja": "精神（心）と技術（技）が切り離せず一つに調和した境地。",
+            "zh": "精神修養與武術技術融為一體、缺一不可的境界。",
+            "en": "The unity of mind/spirit and technical skill forged through prolonged practice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "karate-wear",
+      "bookPages": "p. 73",
+      "sourceScans": ["#71"],
+      "sourceBook": {
+        "ja": "『沖縄伝剛柔流空手道』（1978年）",
+        "zh": "《沖繩傳剛柔流空手道》（1978年）",
+        "en": "Okinawa-den Goju-ryu Karatedo (1978)"
+      },
+      "title": {
+        "ja": "空手の服装",
+        "zh": "空手的服裝",
+        "en": "Karate Wear"
+      },
+      "originalEnglishTitle": "Karate Wear",
+      "summary": {
+        "ja": "昭和初期までの沖縄の上半身裸の稽古風景を振り返り、柔道着に倣った現代空手着の長袖・黒道着の弊害を指摘し、本来の機能性と清潔さを論じる。",
+        "zh": "回顧昭和初期以前沖繩赤膊短袴修行之傳統，比較柔道服與空手服功能差異，直指長袖拍響與黑色道服之弊，倡議回歸清爽實用之道服理念。",
+        "en": "Recalling prewar Okinawa when practitioners trained bare-chested in short trousers, Master Miyazato contrasts the functional demands of judo and karate uniforms, critiques overlong snapping sleeves and black gis, and calls for practical, clean attire."
+      },
+      "paragraphs": {
+        "ja": [
+          "沖縄に於て、空手を修行するとき、昭和の初期頃までは半袴（膝上までの短いもの）のみを着用し、上半身は常に裸であった。",
+          "空手が漸次他県に普及するようになってから、柔道着にならい何時の間にか現在の空手着を用い、普及するようになった。",
+          "柔道の場合、組んで始めるように定められている。従って上着の長さ・面袖・両袖口・帯・衿の長さ等細かく定め、組み易いようにしている。",
+          "例えば、帯でも投技で用い、固技でも腕に巻き制するときがある。",
+          "もし柔道着を用いなければ、その技術も全く変わっていたと思う。",
+          "空手の場合、上半身裸になってからと言って、技術面に何ら影響を及ぼさない。",
+          "下着は必要するが、上着は無用であると思う。下着も半袴にした方が最適である。",
+          "空手の場合、上着の利点は、稽古や試合の際流れる汗を飛ばさないと言うのみである。",
+          "欠点は、突き・受け・その他の動作を鈍らせる。特に受け払いの際、両腕の鍛錬や、受けた瞬間の感触・衝撃の避け方等の妨げになる。",
+          "強いて上着を用いるならば（半袖両肘上）までが最適である。戦前の空手着は半袖であった。",
+          "上半身裸になったら、他に礼を失すると考えるならば、日本の国技である相撲や、外国のレスリング、ボクシング等はどうか。",
+          "空手の鍛錬によってできた肉体美を見せたらと思う。相撲・レスリング・ボクシング・ウエイトフリティング等もあの立派な肉体美に魅せられ普及発展している。",
+          "空手着も最近上着の両袖を手首まで不必要に長くし、突く毎にパチパチと音を出して喜んでいる。",
+          "純白の生地の空手着は常に清潔を保たせるためである。外人の修行者間に最近黒の空手着が流行しつつあるのは、余り関心できない。不潔になり勝ちである。",
+          "半袴を着用し、上半身は常に裸で稽古すると、動きも良く皮膚も鍛われ、経済的であり、持ち運び、洗濯等すべて便利である。",
+          "柔道も大事な試合の最中、帯が解けたり、服装が乱れて中断することが縷々あるので、常に服装の改善が叫ばれている。空手に於ても充分検討し、空手独特の服装が必要ではないだろうか。"
+        ],
+        "zh": [
+          "在沖繩修行空手時，直到昭和初期左右，都只穿著半袴（長度至膝上的短褲），上半身一向赤裸。",
+          "自空手逐漸普及至其他都道府縣後，才效法柔道服，不知不覺間開始採用並推廣起現今的空手道服。",
+          "以柔道而言，規則訂明必須抓握對方衣襟開始較量；因此上衣長度、雙袖、袖口、腰帶與領長等皆有細密規定，以便於抓握。",
+          "舉例而言，腰帶本身亦會用於摔技之中，在寢技固技時有時也用來纏繞牽制對手手臂。",
+          "倘若不穿柔道服，我想柔道的技術也會徹底改觀。",
+          "反觀空手道，就算赤裸上身，在技術層面上也不會產生任何不良影響。",
+          "下裝固然必要，但我認為上衣實無必要；就連下裝若能改為半袴短褲，亦最為適宜。",
+          "在空手道中，上衣的唯一好處，僅在於練習或比賽時避免汗水四濺罷了。",
+          "其缺點則是會遲滯出拳、格擋與其他動作；尤其在格擋撥化之際，反而會妨礙雙臂的鍛鍊，以及接招瞬間的觸感與卸力閃避。",
+          "若勉強要穿戴上衣，那麼（至雙肘以上的短袖）最為合適。戰前的空手道服本就是短袖。",
+          "倘若有人認為赤裸上身有失禮儀，那麼不妨看看日本的國技相撲，以及國外的摔角、拳擊等運動又如何呢？",
+          "我覺得不妨展現透過空手鍛鍊所塑就的健美體魄。相撲、摔角、拳擊、舉重等項目，也正是因為那令人折服的體魄之美而深受吸引、得以普及發展。",
+          "近來甚至還有人將空手道服上衣的雙袖不必要地加長到手腕，每出一拳便拍出啪啪聲響，以此沾沾自喜。",
+          "純白布料的空手道服，用意在於時刻保持潔淨。近年在外國修行者之間流行起黑色空手道服，實令人難以贊同，因為那往往容易藏污納垢。",
+          "穿著半袴短褲、赤裸上身練習，不僅活動靈便、皮膚得以鍛鍊，而且經濟實惠，無論攜帶或洗滌等各方面都極為便利。",
+          "即便柔道在重要比賽途中，也屢屢發生腰帶鬆開、服裝凌亂而中斷的情形，因而一向有人呼籲改進服裝。在空手道方面，是否也應充分檢討，設計出屬於空手道獨特的服裝呢？"
+        ],
+        "en": [
+          "In Okinawa, until around the early Showa era, karate practitioners wore only short trousers (han-bakama, reaching above the knee) and always trained bare from the waist up.",
+          "Only after karate gradually spread to other prefectures did practitioners imitate the judo uniform, adopting and popularizing today's karate gi almost without noticing.",
+          "In judo, rules dictate beginning from a grip; therefore jacket length, both sleeves, cuffs, belt, and lapel dimensions are meticulously regulated to facilitate gripping.",
+          "Even the belt, for instance, is used in throws and sometimes wrapped to control an opponent's arm in pinning techniques.",
+          "Without the judo uniform, judo's entire technical system would surely have developed differently.",
+          "In karate, however, training bare-chested has zero adverse effect upon technique.",
+          "Lower garments are necessary, of course, but I believe the jacket is unnecessary. Even the lower garment is best kept short, like han-bakama.",
+          "For karate, the jacket's sole advantage is preventing sweat from flying off during practice or matches.",
+          "Its drawbacks are that it dulls punches, blocks, and other movements. During receiving and deflecting techniques in particular, sleeves hinder forearm conditioning, tactile sensitivity at the instant of contact, and the subtle evasion of impact.",
+          "If a jacket must be worn, short sleeves stopping above both elbows are optimal. Prewar karate jackets were short-sleeved.",
+          "Should anyone worry that training bare-chested is disrespectful to others, consider Japan's national sport of sumo, or Western wrestling and boxing.",
+          "I believe we should let the well-conditioned physique forged by karate training be seen. Sumo, wrestling, boxing, and weightlifting have all gained popularity in part through the admiration inspired by a splendid physique.",
+          "Lately, some have even made karate gi sleeves unnecessarily long down to the wrists, taking pride in the snapping 'pachi-pachi' sound produced with every punch.",
+          "Pure white cloth for the karate gi exists so that cleanliness can always be maintained. The recent trend toward black karate uniforms among foreign practitioners is scarcely admirable, as they easily grow unsanitary.",
+          "Training in short trousers with a bare torso allows greater freedom of movement, conditions the skin, saves expense, and makes carrying and washing thoroughly convenient.",
+          "Even judo frequently suffers interruptions in vital matches when belts come undone or uniforms slip into disarray, prompting constant calls for reform. Should we not likewise examine the matter carefully and create attire uniquely suited to karate?"
+        ]
+      },
+      "note": {
+        "ja": "原書p.73（#71）の誤植：「面袖」（→「両袖」）、「ウエイトフリティング」（→「ウエイトリフティング」）、「余り関心できない」（→「余り感心できない」）、「縷々」（おそらく「屢々（しばしば）」の誤植）。原文通りに文字起こししている。",
+        "zh": "原書第73頁排印誤植包含：「面袖」（應為「両袖」）、「ウエイトフリティング」（應為「ウエイトリフティング」，舉重）、「関心できない」（應為「感心できない」），以及「縷々」（推測為「屢々」之誤）。",
+        "en": "Typesetting errors preserved verbatim in scan #71: '面袖' (for '両袖', both sleeves), 'ウエイトフリティング' (for 'ウエイトリフティング', weightlifting), '関心できない' (for '感心できない', cannot admire), and '縷々' (likely intended as '屢々', frequently)."
+      },
+      "glossaryTerms": [
+        {
+          "termJa": "半袴",
+          "termZh": "半袴",
+          "termRomaji": "Han-bakama",
+          "definition": {
+            "ja": "膝上丈の短い稽古袴（ズボン）。戦前の沖縄空手修行者が着用した伝統的な下衣。",
+            "zh": "及膝以上的短袴褲，為戰前沖繩空手修行者常見之傳統練功下裝。",
+            "en": "Short training trousers ending above the knee, traditionally worn in prewar Okinawan karate practice."
+          }
+        },
+        {
+          "termJa": "受け払い",
+          "termZh": "格擋撥化",
+          "termRomaji": "Uke-barai",
+          "definition": {
+            "ja": "相手の攻撃を受け流し、払い避ける剛柔流の攻防技法。",
+            "zh": "剛柔流中承接並撥化來襲攻擊的防守技術。",
+            "en": "Receiving, deflecting, and parrying techniques essential to Goju-ryu defense."
+          }
+        }
+      ]
+    },
+    {
+      "id": "concerning-rei",
+      "bookPages": "p. 76",
+      "sourceScans": ["#72"],
+      "sourceBook": {
+        "ja": "『沖縄伝剛柔流空手道』（1978年）",
+        "zh": "《沖繩傳剛柔流空手道》（1978年）",
+        "en": "Okinawa-den Goju-ryu Karatedo (1978)"
+      },
+      "title": {
+        "ja": "礼について",
+        "zh": "論禮",
+        "en": "Concerning Rei (Etiquette)"
+      },
+      "originalEnglishTitle": "Concerning Rei",
+      "summary": {
+        "ja": "「礼に始まって、礼に終わる」という武道の根本精神に基づき、形・組手における礼法と、約30度の立礼および直立姿勢の具体的作法を記す。",
+        "zh": "闡明「始於禮，終於禮」為武道根本精神與人格陶冶之道，並詳述演武型與組手前後之禮節順序、約三十度立禮及標準直立姿勢。",
+        "en": "Affirming that courtesy is the root spirit of budo and the inseparable partner of technical mastery, Master Miyazato sets down exact instructions for bowing in kata and kumite, the thirty-degree standing bow, and upright posture."
+      },
+      "paragraphs": {
+        "ja": [
+          "日本古来の武道が、今日著しく発展・普及を遂げたのは、先づ相互の間、特に師に対し、敬愛の礼を尽くし、常に自ら謙虚の念を保ったからである。",
+          "礼に始まって、礼に終わると言われているほどに、礼は武道の根本精神である。",
+          "武道を学ぶ真意義は、精神の錬磨にある。心身一如と言われているように、精神の錬磨なくして身体・技術の錬磨はあり得ない。",
+          "常に社会秩序を尊重し、社会生活を円満にする人格の陶冶を心掛けねばならない。",
+          "形を演武するとき、始めと終わりは常に立礼し敬意を表する。",
+          "組手の場合は、先づ双方共正面は向かって立礼の後、相互に立礼を交わしてから始め、終わったら相互の立礼の後、正面に向かって立礼して終る。",
+          "立礼は、直立の姿勢より上体を自然に前方に曲げ（約30度）両手の指先が膝頭の上約十糎位のところまで下して敬意を表する。",
+          "直立の姿勢は、面踵をつけ、足先を約60度に開き、膝を軽く伸ばして直立し、頭は正しく保ち、口は閉じ、眼は正面の眼の高さを直視し、両腕は自然に垂れ、指は軽く揃えて伸ばし体側につける。約一呼吸で行なう。"
+        ],
+        "zh": [
+          "日本古來的武道之所以能在今日取得顯著的發展與普及，首先正是因為修行者彼此之間、尤其是對恩師竭盡敬愛之禮，並時刻保持謙虛之心。",
+          "正因世人常說武道「始於禮，終於禮」，禮實為武道之根本精神。",
+          "學習武道的真正意義，在於精神的鍛鍊。正如「心身一如」所言，沒有精神的鍛鍊，便不可能有身體與技術的真正鍛鍊。",
+          "我們必須時刻尊重社會秩序，致力於陶冶能使社會生活圓滿和諧的人格。",
+          "演武「型」時，開始與結束皆須立禮，以表達敬意。",
+          "若是進行「組手」，雙方應先面向正面行立禮，再彼此互行立禮後開始；結束時則先彼此互行立禮，再面向正面行立禮後結束。",
+          "行立禮時，自直立姿勢將上半身自然向前彎曲（約30度），雙手指尖降至膝蓋上方約十公分處，以表敬意。",
+          "直立姿勢應將雙腳腳跟併攏，腳尖向外張開約60度，雙膝輕微伸直站正，頭部端正，閉口，雙目平視前方與眼同高處，雙臂自然下垂，手指輕微併攏伸直貼於體側。整體動作於約一呼一吸間完成。"
+        ],
+        "en": [
+          "The remarkable growth and spread of Japan's classical martial Ways owe first and foremost to the heartfelt respect shown among practitioners—especially toward one's teacher—and to a constant spirit of humility.",
+          "As the maxim 'begins with courtesy and ends with courtesy' proclaims, rei (courtesy and etiquette) is the foundational spirit of budo.",
+          "The true meaning of studying budo lies in spiritual cultivation. As expressed in the phrase 'mind and body are one' (shin-shin ichinyo), refinement of body and technique cannot exist without refinement of spirit.",
+          "We must always respect social order and strive to cultivate the character that brings harmony to social life.",
+          "When performing kata, always perform a standing bow (ritsurei) at both the beginning and the end to express respect.",
+          "In kumite, both partners first bow together toward the front (shomen), then exchange a standing bow with each other before beginning; upon finishing, they bow to each other first and conclude with a standing bow toward the front.",
+          "To execute the standing bow, incline the upper body naturally forward from the upright stance (approximately 30 degrees), lowering the fingertips of both hands to roughly 10 centimeters above the kneecaps as a sign of respect.",
+          "In the upright stance (chokuritsu), place both heels together with the toes angled outward roughly 60 degrees, legs gently straightened, head held upright, mouth closed, and eyes looking straight ahead at eye level. Let both arms hang naturally with fingers lightly aligned and resting against the sides of the thighs. Complete the bow in roughly the span of a single breath."
+        ]
+      },
+      "note": {
+        "ja": "原書p.76（#72）の誤植：「正面は向かって」（→「正面に向かって」）、「面踵をつけ」（→「両踵をつけ」）。「糎」はセンチメートル（cm）を表す漢字表記。",
+        "zh": "原書第76頁排印誤植包含：「正面は向かって」（應為「正面に向かって」）、「面踵をつけ」（應為「両踵をつけ」，雙腳腳跟併攏）。「糎」為公分（cm）之漢字。",
+        "en": "Typesetting errors preserved verbatim in scan #72: '正面は向かって' (for '正面に向かって', toward the front) and '面踵をつけ' (for '両踵をつけ', place both heels together). '糎' is the traditional kanji for centimeter."
+      },
+      "glossaryTerms": [
+        {
+          "termJa": "心身一如",
+          "termZh": "心身一如",
+          "termRomaji": "Shin-shin ichinyo",
+          "definition": {
+            "ja": "心（精神）と身体は本来分かたれない一体のものであるという思想。",
+            "zh": "身心本為一體、不可分割的修行觀。",
+            "en": "Unity of mind and body as an indivisible whole."
+          }
+        },
+        {
+          "termJa": "立礼",
+          "termZh": "立禮",
+          "termRomaji": "Ritsurei",
+          "definition": {
+            "ja": "立った姿勢から上体を約30度傾けて行う敬礼。",
+            "zh": "站姿將上半身前傾約30度之敬禮方式。",
+            "en": "The standing bow, inclining the torso roughly 30 degrees forward."
+          }
+        },
+        {
+          "termJa": "一呼吸",
+          "termZh": "一呼吸",
+          "termRomaji": "Hito-kokyū",
+          "definition": {
+            "ja": "息を自然に吸い、吐く一息分の間合い。礼の動作の基準。",
+            "zh": "一次自然呼吸的時間長度，作為行禮節奏之準繩。",
+            "en": "The rhythm and duration of one calm, complete breath."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanchin",
+      "bookPages": "pp. 78–79",
+      "sourceScans": ["#73", "#74"],
+      "sourceBook": {
+        "ja": "『沖縄伝剛柔流空手道』（1978年）",
+        "zh": "《沖繩傳剛柔流空手道》（1978年）",
+        "en": "Okinawa-den Goju-ryu Karatedo (1978)"
+      },
+      "title": {
+        "ja": "三戦",
+        "zh": "三戰",
+        "en": "Sanchin"
+      },
+      "originalEnglishTitle": "Sanchin",
+      "summary": {
+        "ja": "「気・息・体」を錬磨する剛柔流の基本形『三戦』について、動禅・立禅の姿勢、臍下丹田、胸鎖乳突筋、腹式深呼吸、陰陽の五種呼吸法、指導要領までを体系的に詳述する。",
+        "zh": "全面闡述剛柔流核心基本型〈三戰〉：詳解氣、息、體三要素、動禪與立禪、臍下丹田與正確脊柱姿勢、腹式深呼吸之生理功效、陰陽五種呼吸法，以及三戰第一與第二之指導要領。",
+        "en": "Master Miyazato's systematic treatise on Sanchin—the cornerstone of Goju-ryu—expounding ki, breath, and body; standing and moving Zen; posture and the lower tanden; deep abdominal breathing; the five yin-yang breath patterns; and teaching outlines for Sanchin Dai Ichi and Dai Ni."
+      },
+      "paragraphs": {
+        "ja": [
+          "三戦は剛柔流空手の基本である。",
+          "武道に於て不可欠の「気」・「息」・「体」の修練を目的としている。",
+          "気とは、眼に見ることはできないが、全身より突発的に出る、よく敵を抑制・圧倒し得る不思議な力のことである。",
+          "息とは、呼吸法、生きる呼吸、敵を打つ呼吸。",
+          "体とは、筋骨を意味する。",
+          "弾には、坐禅・立禅・臥禅・動禅があると言われているが、三戦は動禅・立禅である。",
+          "三戦は正しい姿勢・正しい呼吸が最も大切である。",
+          "人間は生物である。瞬時も呼吸を止めることはできない。正しい呼吸は、正しい姿勢により行われる。",
+          "正しい三戦立は、先づ脊椎を正しく伸ばし、臍下丹田に力を集中させねばならない。臍下丹田とは、臍下三糎とか一寸五分とか言われるが、実際は外部から定められるべき箇所ではないとされている。",
+          "笑うとき、あるいは唾を飲み込みとき力を入る箇所である。",
+          "武術は総べて「一」に眼、「二」に足、「三」胆、「四」に力と短い言葉で表されているが、その四つのことに最も大切なことは姿勢である。",
+          "正しい姿勢とは、口を塞いで顎を引き寄せ、顎骨をしっかり立て、顎筋を真直にし背筋を正しく伸ばすことである。",
+          "坐禅でも「耳と肩と相対し、鼻と臍とを相うかがわしむ」と教えている。",
+          "調身、調息と言い正しい姿勢については厳しい。",
+          "この姿勢でいると、顎の両側による胸鎖乳突筋が張り、その結果背骨が正しく伸びる。背骨が伸びると臍下丹田に力が漲る。",
+          "これを繰返していると、腹直筋や斜腹筋が発達してくる。従って肉体に及ぼす影響が大きい。",
+          "胸筋が張ってくると、その下に連続している胃腸等は上方に吊り上げられるため、大いに胃腸の運動を促がす。",
+          "腹部の筋肉が発達してくると、当然、腹部全体の力が強くなり、常時腹式深呼吸を行なうようになり、肩で呼吸をしなくなる。",
+          "肩で呼吸をするのは、身体が正常な状態でない。複式深呼吸を行い続けているうち、自然と精神も統一されてくる。",
+          "姿勢が正しくなければ、血液の運行を妨げ、精神統一を欠き、心が動揺することによって、大事な足や腰の力が抜ける。",
+          "呼吸法は陰陽あり、口を小さく尖らして強く短く吐く法は陰であり、口を大きく開いて腹の底から大きく吐く法は陽である。",
+          "陰の吐き方は、掌を口の前にあてて吐くと冷たい息があたり、陽の吐き方は、逆に熱い息があたる。",
+          "呼吸法は次の五種に分けられる。\n1. 長く吸って　長く吐く\n2. 長く吸って　短く吐く\n3. 短く吸って　短く吐く\n4. 短く吸って　長く吐く\n5. ①②③④の混用",
+          "三戦は静中動・動中静・静かに始め、静かに終る。",
+          "静と動とは不二一体であり、静と動とは、陰陽である。",
+          "剛柔流空手は、三戦に始まり三戦に終ると言われるゆえんである。",
+          "その深さは測り知れないものがあり、気・息・体を錬磨し、不動心を養うに充分である。",
+          "正しい威力ある攻防の技は、正しい呼吸と姿勢によって可能である。",
+          "三戦の鍛錬は、何歩進退い、何回突くとの制約がなく、個々の体力に応じて行う。",
+          "指導要領\n三戦第一……三歩進んで三歩元の位置へ戻る。\n　　第一……三歩進んで後方へ回り、三歩後へ進んで回ってまた三歩進んで元の位置へ戻る。"
+        ],
+        "zh": [
+          "三戰是剛柔流空手的基本。",
+          "其目的在於修練武道中不可或缺的「氣」、「息」、「體」。",
+          "所謂氣，雖肉眼不可見，卻是從全身驟然迸發、足以抑止並壓倒對手的不可思議力量。",
+          "所謂息，即是呼吸法——維繫生命的呼吸，以及擊打對手的呼吸。",
+          "所謂體，乃指筋骨。",
+          "世言禪有坐禪、立禪、臥禪、動禪之分，而三戰正是動禪與立禪。",
+          "三戰之中，正確的姿勢與正確的呼吸最為重要。",
+          "人是生物，一刻也無法停止呼吸；而正確的呼吸，唯賴正確的姿勢方能達成。",
+          "正確的三戰立，首先須端正伸展脊椎，將力量集中於臍下丹田。世雖稱臍下丹田在肚臍下三公分或一寸五分處，但實際上並非能從外部硬性界定的部位。",
+          "它正是人在發笑或吞嚥口水時，自然發力之所在。",
+          "一切武術常以簡短語句概括為「一」眼、「二」足、「三」膽、「四」力；而這四項當中最根本的便是姿勢。",
+          "所謂正確姿勢，係指閉口收顎，立穩頷骨，令頸筋挺直、脊背端正舒展。",
+          "坐禪中亦教導：「耳與肩相對，鼻與臍相照。」",
+          "所謂調身、調息，對正確姿勢的要求向來極為嚴格。",
+          "保持此種姿勢時，下顎兩側的胸鎖乳突肌便會繃張，連帶使脊骨正確伸直；脊骨既直，力量便會充盈於臍下丹田。",
+          "反覆如此練習，腹直肌與腹斜肌便會逐漸發達，對肉體的影響極為深遠。",
+          "當胸肌舒展張開，位於其下相連的胃腸等臟器便會隨之向上提起，大幅促進腸胃蠕動。",
+          "腹部肌肉發達之後，整個腹部的力量自然增強，平日亦會常行腹式深呼吸，不再聳肩喘息。",
+          "用肩部呼吸，代表身體處於不正常的狀態；在持續進行腹式深呼吸的過程中，精神也會自然歸於統一。",
+          "倘若姿勢不正，便會阻礙血液循環，難以凝神定志，內心一旦動搖，雙腿與腰胯等關鍵部位的力量便會流失。",
+          "呼吸法有陰陽之分：口部撮小尖出、強勁而短促地吐氣之法為「陰」；張大口部、從腹底深處宏大吐氣之法為「陽」。",
+          "採用陰之吐法時，將手掌置於口前，所觸及的是涼氣；反之，陽之吐法所觸及的則是熱氣。",
+          "呼吸法可區分為以下五種：\n1. 長吸　長吐\n2. 長吸　短吐\n3. 短吸　短吐\n4. 短吸　長吐\n5. 混合運用①②③④",
+          "三戰講究靜中有動、動中有靜；靜靜地開始，靜靜地結束。",
+          "靜與動本是不二一體，靜與動亦即陰與陽。",
+          "這正是剛柔流空手被稱為「始於三戰，終於三戰」的緣由所在。",
+          "其境界深不可測，足以千錘百鍊氣、息、體，並涵養不動之心。",
+          "真正具有威力的攻防技術，唯有仰賴正確的呼吸與姿勢方能施展。",
+          "三戰的鍛鍊並無進退幾步、出拳幾次之死板限制，可依個人體力靈活施行。",
+          "指導要領\n三戰第一……向前踏進三步，再退三步回到原位。\n（第二）……向前踏進三步後轉身向後，再進三步、轉身，再次前進三步回到原位。"
+        ],
+        "en": [
+          "Sanchin is the foundation of Goju-ryu karate.",
+          "Its purpose is the cultivation of 'ki' (vital energy), 'soku' (breath), and 'tai' (body)—three elements indispensable to budo.",
+          "Ki is an extraordinary force invisible to the eye that surges abruptly from the entire body, capable of checking and overwhelming an opponent.",
+          "Soku denotes breathing technique: the breath of living and the breath that strikes the enemy.",
+          "Tai signifies muscle and bone.",
+          "It is said that Zen comprises seated Zen (zazen), standing Zen (ritsuzen), reclining Zen (gazen), and moving Zen (do-zen); Sanchin is both moving Zen and standing Zen.",
+          "In Sanchin, correct posture and correct breathing are paramount.",
+          "Human beings are living organisms who cannot stop breathing even for a moment. Correct breathing is made possible through correct posture.",
+          "In a proper Sanchin stance, one must first lengthen the spine upright and focus strength in the lower tanden (seika tanden). Though often described as three centimeters or one sun five bu below the navel, the tanden is in truth not a spot to be rigidly measured from outside.",
+          "It is simply the place where tension gathers when you laugh or swallow saliva.",
+          "All martial arts are summed up in the terse maxim: first the eyes, second the feet, third courage, fourth power. Yet underlying all four, posture is most vital.",
+          "Proper posture means closing the mouth and drawing in the chin, setting the jaw firmly upright, straightening the front of the neck, and aligning the back squarely.",
+          "Even seated Zen teaches: 'Align the ears with the shoulders; align the nose with the navel.'",
+          "Under the discipline of 'regulating the body and regulating the breath' (choshin, chosoku), standards for posture are strict.",
+          "Holding this alignment engages the sternocleidomastoid muscles along both sides of the neck, causing the spine to lengthen properly. Once the spine lengthens, power naturally fills the lower tanden.",
+          "Repeating this develops the rectus abdominis and oblique muscles, exerting a profound effect upon the physique.",
+          "As the chest opens and firms, the digestive organs beneath are drawn gently upward, strongly stimulating gastrointestinal function.",
+          "As the abdominal musculature grows strong, the entire abdomen gains power, leading naturally to constant deep abdominal breathing rather than shallow shoulder breathing.",
+          "Breathing with the shoulders signals an abnormal bodily condition. By sustaining deep abdominal breathing, the spirit naturally comes into unification.",
+          "Poor posture impedes blood circulation and scatters mental focus; when the mind wavers, vital strength drains from the legs and hips.",
+          "Breathing comprises yin and yang: exhaling forcefully and briefly through small, pursed lips is yin, whereas opening the mouth wide to expel a broad breath from the pit of the abdomen is yang.",
+          "If you hold a palm before the mouth while exhaling, a yin breath feels cool against the hand, while a yang breath feels warm.",
+          "Breathing patterns fall into five types:\n1. Inhale long, exhale long\n2. Inhale long, exhale short\n3. Inhale short, exhale short\n4. Inhale short, exhale long\n5. A combination of (1), (2), (3), and (4)",
+          "Sanchin embodies stillness within motion and motion within stillness; it begins in stillness and ends in stillness.",
+          "Stillness and motion are a single inseparable unity—they are yin and yang.",
+          "That is why Goju-ryu karate is said to 'begin with Sanchin and end with Sanchin.'",
+          "Its depth is unfathomable, fully sufficient to temper ki, breath, and body and to cultivate an immovable mind (fudoshin).",
+          "Truly powerful techniques of offense and defense become possible only through correct breathing and posture.",
+          "Sanchin practice imposes no rigid limit on how many steps to advance or retreat or how many times to punch; it is practiced according to each individual's physical capacity.",
+          "Teaching Outline:\nSanchin Dai Ichi… Advance three steps, then return three steps to the starting position.\n[Dai Ni]… Advance three steps and turn to the rear; advance three steps, turn, and advance three more steps back to the starting position."
+        ]
+      },
+      "note": {
+        "ja": "原書p.78–79（#73–74）の誤植：「弾には」（→「禅には」）、「複式深呼吸」（→「腹式深呼吸」※直前の段落では正しく「腹式深呼吸」と表記）、「何歩進退い」（→「何歩進退し」）、およびp.79指導要領の2つ目の「第一……」（→「第二……」＝三戦第二）。またp.78第10段落「唾を飲み込みとき力を入る箇所」は原書表記通り。",
+        "zh": "原書第78–79頁排印誤植包含：「弾には」（應為「禅には」，禪）、「複式深呼吸」（應為「腹式深呼吸」，前一段印刷正確）、「何歩進退い」（應為「何歩進退し」），以及第79頁指導要領第二行誤重複印作「第一……」（實為「三戰第二」）。日文欄忠實保留原書字面並加註說明。",
+        "en": "Typesetting errors preserved verbatim in scans #73–74: '弾には' (for '禅には', Zen), '複式深呼吸' (for '腹式深呼吸', abdominal deep breathing — spelled correctly in the preceding paragraph), '何歩進退い' (for '何歩進退し'), and the second '第一……' in the Teaching Outline on p. 79 (clearly intended as '第二', Sanchin Dai Ni). Also preserved verbatim is p. 78 '飲み込みとき力を入る箇所'."
+      },
+      "glossaryTerms": [
+        {
+          "termJa": "気・息・体",
+          "termZh": "氣・息・體",
+          "termRomaji": "Ki · Soku · Tai",
+          "definition": {
+            "ja": "三戦で鍛える三要素。精神的エネルギー（気）・呼吸法（息）・筋骨（体）。",
+            "zh": "三戰所修練之三大核心：內在能量（氣）、呼吸之法（息）、筋骨軀體（體）。",
+            "en": "The triad forged by Sanchin: vital energy (ki), breath control (soku), and muscular-skeletal body (tai)."
+          }
+        },
+        {
+          "termJa": "臍下丹田",
+          "termZh": "臍下丹田",
+          "termRomaji": "Seika tanden",
+          "definition": {
+            "ja": "下腹部の重心・力の集中点。正しい脊柱の伸長によって力が漲る。",
+            "zh": "下腹部的重心與聚氣處，須透過端正脊柱自然充盈力量。",
+            "en": "The lower abdominal center of gravity and energy, energized by proper spinal alignment."
+          }
+        },
+        {
+          "termJa": "陰陽呼吸",
+          "termZh": "陰陽呼吸",
+          "termRomaji": "In-yō kokyū",
+          "definition": {
+            "ja": "唇を小さく尖らせて冷たく強く短く吐く「陰」と、口を開いて腹底から熱く大きく吐く「陽」の呼吸法。",
+            "zh": "撮口短促吐出涼氣之「陰」呼吸與張口由腹底吐出熱氣之「陽」呼吸。",
+            "en": "Yin (pursed-lip, cool, crisp) and Yang (open-mouth, warm, deep abdominal) exhalation methods."
+          }
+        },
+        {
+          "termJa": "不動心",
+          "termZh": "不動心",
+          "termRomaji": "Fudōshin",
+          "definition": {
+            "ja": "何事にも動揺せず、平静を保ち得る強固な精神状態。",
+            "zh": "臨危不亂、不為外境所動搖之沉著心境。",
+            "en": "An immovable, unshakeable state of calm mental focus."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Build output & dependencies
+dist/
+node_modules/
+.astro/
+
+# Environment & local files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+
+# Python cache
+__pycache__/
+*.pyc

@@ -1,0 +1,729 @@
+{
+  "lifespan": "1922–1999",
+  "birth": {
+    "date": "1922-07-05",
+    "eraJa": "大正11年",
+    "place": {
+      "ja": "那覇市東町",
+      "zh": "那霸市東町",
+      "en": "Higashi-machi, Naha, Okinawa"
+    }
+  },
+  "passing": {
+    "date": "1999-12-11",
+    "eraJa": "平成11年"
+  },
+  "title": {
+    "ja": "宮里栄一先生の歩み",
+    "zh": "宮里榮一先生生平年譜",
+    "en": "The Course of Eiichi Miyazato"
+  },
+  "timeline": [
+    {
+      "year": 1922,
+      "dateLabel": "1922年7月5日",
+      "eraJa": "大正11年",
+      "category": "life",
+      "title": {
+        "ja": "那覇市東町に生まれる",
+        "zh": "生於那霸市東町",
+        "en": "Born in Higashi-machi, Naha"
+      },
+      "description": {
+        "ja": "1922年（大正11年）7月5日、沖縄県那覇市東町にて誕生。",
+        "zh": "一九二二年（大正十一年）七月五日，誕生於沖繩縣那霸市東町。",
+        "en": "Born on July 5, 1922 (Taisho 11), in Higashi-machi, Naha, Okinawa."
+      }
+    },
+    {
+      "year": 1936,
+      "dateLabel": "1936年",
+      "eraJa": "昭和11年",
+      "category": "training",
+      "title": {
+        "ja": "父より空手の手ほどきを受ける",
+        "zh": "隨父親啟蒙空手",
+        "en": "Introduced to karate by his father"
+      },
+      "description": {
+        "ja": "1936年（昭和11年）より、父について空手の手ほどきを受ける。",
+        "zh": "自一九三六年（昭和十一年）起，追隨父親初學空手基礎。",
+        "en": "Beginning in 1936 (Showa 11), learned the rudiments of karate from his father."
+      }
+    },
+    {
+      "year": 1938,
+      "dateLabel": "1938年",
+      "eraJa": "昭和13年",
+      "category": "training",
+      "title": {
+        "ja": "宮城長順先生に師事",
+        "zh": "師事宮城長順先生",
+        "en": "Becomes a disciple of Sensei Chojun Miyagi"
+      },
+      "description": {
+        "ja": "1938年（昭和13年）、剛柔流始祖・宮城長順先生に師事する。",
+        "zh": "一九三八年（昭和十三年），拜入剛柔流開祖宮城長順先生門下。",
+        "en": "In 1938 (Showa 13), formally became a student of Chojun Miyagi, founder of Goju-ryu."
+      },
+      "relatedImageId": "ch2-1949-01-kumite-miyagi"
+    },
+    {
+      "year": 1946,
+      "dateLabel": "1946年",
+      "eraJa": "昭和21年",
+      "category": "training",
+      "title": {
+        "ja": "琉球警察入隊・警察学校助教師",
+        "zh": "加入琉球警察・任警察學校助教",
+        "en": "Joins the Ryukyu Police as assistant instructor"
+      },
+      "description": {
+        "ja": "宮城長順先生のすすめで琉球警察に入り、当時琉球警察学校体育官であった師の助教師として後進を指導。",
+        "zh": "承宮城長順先生引薦加入琉球警察，擔任時任琉球警察學校體育官之恩師助教，指導後進。",
+        "en": "On the recommendation of Sensei Chojun Miyagi, joined the Ryukyu Police and served as assistant instructor under Sensei Miyagi, then physical training officer at the Ryukyu Police Academy, guiding younger officers."
+      },
+      "relatedImageId": "train-1950-01-judo-tournament"
+    },
+    {
+      "year": 1953,
+      "dateLabel": "1953年",
+      "eraJa": "昭和28年",
+      "category": "dojo",
+      "title": {
+        "ja": "警察学校体育官就任・宮城道場を継承指導",
+        "zh": "出任警察學校體育官・繼承宮城道場指導",
+        "en": "Appointed Police Academy instructor; continues Sensei Miyagi’s dojo"
+      },
+      "description": {
+        "ja": "師の御逝去により体育官に任命され、空手、柔道、逮捕術を指導する傍ら、宮城先生の道場を指導。",
+        "zh": "因恩師宮城長順先生辭世，接任警察學校體育官，除教授空手、柔道與逮捕術外，同時主持宮城先生宅邸道場之指導。",
+        "en": "Following the passing of Sensei Chojun Miyagi, appointed physical training officer teaching karate, judo, and arrest techniques, while simultaneously taking charge of instruction at Sensei Miyagi’s dojo."
+      },
+      "relatedImageId": "karate-1953-01-with-tamaki"
+    },
+    {
+      "year": 1955,
+      "dateLabel": "1955年〜1962年",
+      "eraJa": "昭和30年",
+      "category": "leadership",
+      "title": {
+        "ja": "沖縄県柔道連盟 理事長",
+        "zh": "任沖繩縣柔道聯盟理事長",
+        "en": "Chief Director, Okinawa Prefecture Judo Federation"
+      },
+      "description": {
+        "ja": "沖縄県柔道連盟理事長に就任（1955年〜1962年）。",
+        "zh": "擔任沖繩縣柔道聯盟理事長（一九五五年至一九六二年）。",
+        "en": "Served as Chief Director of the Okinawa Prefecture Judo Federation (1955–1962)."
+      },
+      "relatedImageId": "ch2-1955-01-miyagi-memorial-group"
+    },
+    {
+      "year": 1957,
+      "dateLabel": "1957年",
+      "eraJa": "昭和32年",
+      "category": "dojo",
+      "title": {
+        "ja": "那覇市安里に空手道場・順道館開設",
+        "zh": "於那霸市安里創設順道館",
+        "en": "Opens Jundokan karate dojo in Asato, Naha"
+      },
+      "description": {
+        "ja": "那覇市安里に空手道場・順道館を開設。",
+        "zh": "於那霸市安里開設空手道場「順道館」。",
+        "en": "Established the Jundokan karate dojo in Asato, Naha, Okinawa."
+      },
+      "relatedImageId": "karate-1957-01-old-dojo-iha"
+    },
+    {
+      "year": 1962,
+      "dateLabel": "1962年〜1989年",
+      "eraJa": "昭和37年",
+      "category": "leadership",
+      "title": {
+        "ja": "沖縄県柔道連盟 副会長",
+        "zh": "任沖繩縣柔道聯盟副會長",
+        "en": "Vice President, Okinawa Prefecture Judo Federation"
+      },
+      "description": {
+        "ja": "沖縄県柔道連盟副会長を務める（1962年〜1989年）。",
+        "zh": "擔任沖繩縣柔道聯盟副會長（一九六二年至一九八九年）。",
+        "en": "Served as Vice President of the Okinawa Prefecture Judo Federation (1962–1989)."
+      }
+    },
+    {
+      "year": 1969,
+      "dateLabel": "1969年10月〜1999年",
+      "eraJa": "昭和44年",
+      "category": "leadership",
+      "title": {
+        "ja": "沖縄剛柔流空手道協会 会長",
+        "zh": "出任沖繩剛柔流空手道協會會長",
+        "en": "President, Okinawa Goju-ryu Karatedo Kyokai"
+      },
+      "description": {
+        "ja": "沖縄剛柔流空手道協会（OGKK）会長に就任（1969年10月〜没年）。",
+        "zh": "就任沖繩剛柔流空手道協會（OGKK）首任會長（一九六九年十月至辭世）。",
+        "en": "Assumed office as President of the Okinawa Goju-ryu Karatedo Kyokai (OGKK), serving from October 1969 until his passing."
+      }
+    },
+    {
+      "year": 1970,
+      "dateLabel": "1970年",
+      "eraJa": "昭和45年",
+      "category": "dojo",
+      "title": {
+        "ja": "順道館を隣地（現在地）に新築移転",
+        "zh": "順道館於隣地（現址）新築遷建",
+        "en": "Builds and relocates Jundokan to its present site"
+      },
+      "description": {
+        "ja": "隣地（現在地）に順道館道場を新築移転。",
+        "zh": "於舊址相鄰之現址新建並遷入順道館新道場。",
+        "en": "Constructed a new Jundokan dojo on the adjacent lot (its present location) and relocated."
+      },
+      "relatedImageId": "karate-1970-01-new-dojo-completion"
+    },
+    {
+      "year": 1972,
+      "dateLabel": "1972年",
+      "eraJa": "昭和47年",
+      "category": "life",
+      "title": {
+        "ja": "琉球警察を退職",
+        "zh": "自琉球警察退休",
+        "en": "Retires from the Ryukyu Police"
+      },
+      "description": {
+        "ja": "長年にわたり体育官として勤務した琉球警察を退職。",
+        "zh": "自長年任職體育官之琉球警察光榮退休。",
+        "en": "Retired from the Ryukyu Police after long service as physical training instructor."
+      },
+      "relatedImageId": "work-1971-01-police-academy"
+    },
+    {
+      "year": 1979,
+      "dateLabel": "1979年9月8日",
+      "eraJa": "昭和54年",
+      "category": "rank",
+      "title": {
+        "ja": "全日本空手道連盟 範士",
+        "zh": "獲頒全日本空手道聯盟 範士稱號",
+        "en": "Awarded Hanshi, Japan Karatedo Federation (Gojukai)"
+      },
+      "description": {
+        "ja": "1979年（昭和54年）9月8日、全日本空手道連盟（p.27証書は全日本空手道連盟剛柔會）より範士の称号を授与。",
+        "zh": "一九七九年（昭和五十四年）九月八日，獲頒範士稱號（年譜作「全日本空手道連盟」，第廿七頁證書原件載為「全日本空手道連盟剛柔會」）。",
+        "en": "Conferred the title of Hanshi on September 8, 1979 (Showa 54). Listed under the Japan Karatedo Federation in the biography; the certificate on p. 27 specifies JKF Gojukai (All Japan Karatedo Federation Gojukai)."
+      },
+      "relatedImageId": "cert-1979-jkf-hanshi"
+    },
+    {
+      "year": 1981,
+      "dateLabel": "1981年5月1日",
+      "eraJa": "昭和56年",
+      "category": "rank",
+      "title": {
+        "ja": "日本講道館 柔道七段",
+        "zh": "晉陞日本講道館柔道七段",
+        "en": "Awarded 7th Dan in Judo, Kodokan"
+      },
+      "description": {
+        "ja": "1981年（昭和56年）5月1日、日本講道館より柔道七段を允許。",
+        "zh": "一九八一年（昭和五十六年）五月一日，獲日本講道館授予柔道七段。",
+        "en": "Promoted to 7th Dan in Kodokan Judo on May 1, 1981 (Showa 56)."
+      }
+    },
+    {
+      "year": 1981,
+      "dateLabel": "1981年〜1990年",
+      "eraJa": "昭和56年",
+      "category": "leadership",
+      "title": {
+        "ja": "沖縄県空手道連盟 理事長",
+        "zh": "任沖繩縣空手道聯盟理事長",
+        "en": "Chief Director, Okinawa Prefecture Karatedo Federation"
+      },
+      "description": {
+        "ja": "沖縄県空手道連盟理事長に就任（1981年〜1990年）。1987年海邦国体では空手道競技を牽引。",
+        "zh": "擔任沖繩縣空手道聯盟理事長（一九八一年至一九九〇年），一九八七年率團於沖繩「海邦國體」締造佳績。",
+        "en": "Served as Chief Director of the Okinawa Prefecture Karatedo Federation (1981–1990), leading Okinawa’s karate team at the 1987 Kaiho Kokutai."
+      },
+      "relatedImageId": "karate-1987-02-kaiho-kokutai-officials"
+    },
+    {
+      "year": 1984,
+      "dateLabel": "1984年5月",
+      "eraJa": "昭和59年",
+      "category": "award",
+      "title": {
+        "ja": "日本講道館より表彰",
+        "zh": "獲日本講道館表彰",
+        "en": "Commended by the Kodokan"
+      },
+      "description": {
+        "ja": "昭和59年5月、日本講道館より表彰を受ける。",
+        "zh": "一九八四年（昭和五十九年）五月，榮獲日本講道館表彰。",
+        "en": "Received a commendation from the Kodokan Judo Institute in May 1984 (Showa 59)."
+      }
+    },
+    {
+      "year": 1988,
+      "dateLabel": "1988年3月20日",
+      "eraJa": "昭和63年",
+      "category": "rank",
+      "title": {
+        "ja": "沖縄剛柔流空手道協会 範士十段",
+        "zh": "獲頒沖繩剛柔流空手道協會 範士十段",
+        "en": "Awarded Hanshi, 10th Dan, OGKK"
+      },
+      "description": {
+        "ja": "1988年（昭和63年）3月20日、沖縄剛柔流空手道協会特別称号審査委員会より範士十段を允許。（p.27キャプションには「1998年」の誤記あり。）",
+        "zh": "一九八八年（昭和六十三年）三月二十日，獲沖繩剛柔流空手道協會特別稱號審查委員會授予範士十段。（註：第廿七頁圖說誤植為「1998年」。）",
+        "en": "Conferred Hanshi, 10th Dan by the Special Title Examination Committee of the Okinawa Goju-ryu Karatedo Kyokai on March 20, 1988 (Showa 63). (Note: the caption on p. 27 erroneously prints 1998.)"
+      },
+      "relatedImageId": "cert-1988-ogkk-hanshi-10dan"
+    },
+    {
+      "year": 1989,
+      "dateLabel": "1989年〜1999年",
+      "eraJa": "平成元年",
+      "category": "leadership",
+      "title": {
+        "ja": "沖縄県柔道連盟 顧問",
+        "zh": "任沖繩縣柔道聯盟顧問",
+        "en": "Advisor, Okinawa Prefecture Judo Federation"
+      },
+      "description": {
+        "ja": "沖縄県柔道連盟顧問を務める（1989年〜没年）。",
+        "zh": "擔任沖繩縣柔道聯盟顧問（一九八九年至辭世）。",
+        "en": "Served as Advisor to the Okinawa Prefecture Judo Federation (1989–1999)."
+      }
+    },
+    {
+      "year": 1991,
+      "dateLabel": "1991年〜1999年",
+      "eraJa": "平成3年",
+      "category": "leadership",
+      "title": {
+        "ja": "沖縄県空手道連盟 会長",
+        "zh": "出任沖繩縣空手道聯盟會長",
+        "en": "President, Okinawa Prefecture Karatedo Federation"
+      },
+      "description": {
+        "ja": "沖縄県空手道連盟会長に就任（1991年〜没年）。",
+        "zh": "出任沖繩縣空手道聯盟會長（一九九一年至辭世）。",
+        "en": "Served as President of the Okinawa Prefecture Karatedo Federation (1991–1999)."
+      }
+    },
+    {
+      "year": 1993,
+      "dateLabel": "1993年3月5日",
+      "eraJa": "平成5年",
+      "category": "award",
+      "title": {
+        "ja": "財団法人全日本空手道連盟 表彰",
+        "zh": "獲財團法人全日本空手道聯盟表彰",
+        "en": "Commendation, Japan Karatedo Federation"
+      },
+      "description": {
+        "ja": "平成5年3月5日、全日本空手道連盟役員退任に際し表彰状を授与（p.28掲載。p.26の表彰一覧には未記載）。",
+        "zh": "一九九三年（平成五年）三月五日，於卸任全日本空手道聯盟理事之際獲頒表彰狀（載於第廿八頁；未列入第廿六頁表彰摘要）。",
+        "en": "Commended on March 5, 1993 (Heisei 5) upon retiring as an executive officer of the Japan Karatedo Federation (reproduced on p. 28; omitted from the brief awards summary on p. 26)."
+      },
+      "relatedImageId": "cert-1993-jkf-commendation"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "1994年1月",
+      "eraJa": "平成6年",
+      "category": "award",
+      "title": {
+        "ja": "武道功労章の表彰（日本武道協議会）",
+        "zh": "獲日本武道協議會「武道功勞章」",
+        "en": "Budo Meritorious Award (Nippon Budo Council)"
+      },
+      "description": {
+        "ja": "平成6年1月（証書日付：1月15日）、日本武道協議会より武道功労章を受章。",
+        "zh": "一九九四年（平成六年）一月（證書載明為一月十五日），獲日本武道協議會頒授武道功勞章。",
+        "en": "Awarded the Budo Meritorious Award by the Nippon Budo Council in January 1994 (certificate dated January 15, Heisei 6)."
+      },
+      "relatedImageId": "cert-1994-budo-meritorious"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "1994年12月",
+      "eraJa": "平成6年",
+      "category": "award",
+      "title": {
+        "ja": "沖縄県柔道連盟より表彰",
+        "zh": "獲沖繩縣柔道聯盟表彰",
+        "en": "Commended by Okinawa Prefecture Judo Federation"
+      },
+      "description": {
+        "ja": "平成6年12月、沖縄県柔道連盟より表彰を受ける。",
+        "zh": "一九九四年（平成六年）十二月，榮獲沖繩縣柔道聯盟表彰。",
+        "en": "Received a commendation from the Okinawa Prefecture Judo Federation in December 1994 (Heisei 6)."
+      }
+    },
+    {
+      "year": 1995,
+      "dateLabel": "1995年1月",
+      "eraJa": "平成7年",
+      "category": "award",
+      "title": {
+        "ja": "沖縄県体育協会より表彰",
+        "zh": "獲沖繩縣體育協會表彰（體育功勞者賞）",
+        "en": "Sports Meritorious Award (Okinawa Prefecture Athletic Association)"
+      },
+      "description": {
+        "ja": "平成7年1月（証書日付：1月20日）、財団法人沖縄県体育協会よりスポーツ功労者賞として表彰。",
+        "zh": "一九九五年（平成七年）一月（證書載明為一月二十日），獲財團法人沖繩縣體育協會頒授「體育功勞者賞」。",
+        "en": "Honored with the Sports Meritorious Award by the Okinawa Prefecture Athletic Association in January 1995 (certificate dated January 20, Heisei 7)."
+      },
+      "relatedImageId": "cert-1995-okinawa-sports"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "1996年5月",
+      "eraJa": "平成8年",
+      "category": "award",
+      "title": {
+        "ja": "那覇市政功労者表彰",
+        "zh": "榮獲那霸市政功勞者表彰",
+        "en": "Naha Municipal Distinguished Service Award"
+      },
+      "description": {
+        "ja": "平成8年5月（証書日付：5月20日）、那覇市制施行記念日に際し那覇市政功労者として表彰。",
+        "zh": "一九九六年（平成八年）五月（證書載明為五月二十日），於那霸市制施行紀念日獲頒那霸市政功勞者表彰。",
+        "en": "Honored for distinguished service to the City of Naha in May 1996 (certificate dated May 20, Heisei 8)."
+      },
+      "relatedImageId": "cert-1996-naha-municipal"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "1998年10月",
+      "eraJa": "平成10年",
+      "category": "award",
+      "title": {
+        "ja": "文部大臣より体育功労者表彰",
+        "zh": "獲文部大臣頒授體育功勞者表彰",
+        "en": "Minister of Education Award for Distinguished Service in Physical Education"
+      },
+      "description": {
+        "ja": "平成10年10月（証書日付：10月10日）、文部大臣より体育功労者として表彰。",
+        "zh": "一九九八年（平成十年）十月（證書載明為十月十日），獲文部大臣表彰為體育功勞者。",
+        "en": "Awarded the Minister of Education Award for Distinguished Service in Physical Education in October 1998 (certificate dated October 10, Heisei 10)."
+      },
+      "relatedImageId": "cert-1998-monbu-minister"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "1999年12月10日",
+      "eraJa": "平成11年",
+      "category": "rank",
+      "title": {
+        "ja": "日本講道館 柔道八段",
+        "zh": "晉陞日本講道館柔道八段",
+        "en": "Awarded 8th Dan in Judo, Kodokan"
+      },
+      "description": {
+        "ja": "1999年（平成11年）12月10日（逝去の前日）、日本講道館より柔道八段を允許。",
+        "zh": "一九九九年（平成十一年）十二月十日（逝世前一日），獲日本講道館授予柔道八段。",
+        "en": "Promoted to 8th Dan in Kodokan Judo on December 10, 1999 (Heisei 11), the day before his passing."
+      },
+      "relatedImageId": "cert-1999-kodokan-8dan"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "1999年12月11日",
+      "eraJa": "平成11年",
+      "category": "life",
+      "title": {
+        "ja": "逝去（享年77歳）",
+        "zh": "逝世（享壽七十七歲）",
+        "en": "Passing (aged 77)"
+      },
+      "description": {
+        "ja": "1999年（平成11年）12月11日逝去。同月、従七位に叙位される。",
+        "zh": "一九九九年（平成十一年）十二月十一日安詳辭世。同月追敘「從七位」。",
+        "en": "Passed away on December 11, 1999 (Heisei 11). Posthumously conferred the Junior Seventh Court Rank (Ju Shichii) that same month."
+      }
+    },
+    {
+      "year": 1999,
+      "dateLabel": "1999年12月",
+      "eraJa": "平成11年",
+      "category": "award",
+      "title": {
+        "ja": "叙位従七位",
+        "zh": "追敘從七位",
+        "en": "Posthumously Conferred Junior Seventh Court Rank"
+      },
+      "description": {
+        "ja": "平成11年12月、長年の功績により従七位を叙位される。",
+        "zh": "一九九九年（平成十一年）十二月，因長年卓越貢獻獲追敘「從七位」。",
+        "en": "Posthumously conferred the Junior Seventh Court Rank (Ju Shichii) in December 1999 (Heisei 11) in honor of his lifelong service."
+      }
+    }
+  ],
+  "ranks": {
+    "karate": [
+      {
+        "date": "1979-09-08",
+        "dateLabel": "1979年（昭和54年）9月8日",
+        "organization": {
+          "ja": "全日本空手道連盟",
+          "zh": "全日本空手道聯盟",
+          "en": "Japan Karatedo Federation (Gojukai)"
+        },
+        "rank": {
+          "ja": "範士",
+          "zh": "範士",
+          "en": "Hanshi"
+        }
+      },
+      {
+        "date": "1988-03-20",
+        "dateLabel": "1988年（昭和63年）3月20日",
+        "organization": {
+          "ja": "沖縄剛柔流空手道協会",
+          "zh": "沖繩剛柔流空手道協會",
+          "en": "Okinawa Goju-ryu Karatedo Kyokai"
+        },
+        "rank": {
+          "ja": "範士 十段",
+          "zh": "範士 十段",
+          "en": "Hanshi, 10th Dan"
+        }
+      }
+    ],
+    "judo": [
+      {
+        "date": "1981-05-01",
+        "dateLabel": "1981年（昭和56年）5月1日",
+        "organization": {
+          "ja": "日本講道館",
+          "zh": "日本講道館",
+          "en": "Kodokan Judo Institute"
+        },
+        "rank": {
+          "ja": "七段",
+          "zh": "七段",
+          "en": "7th Dan"
+        }
+      },
+      {
+        "date": "1999-12-10",
+        "dateLabel": "1999年（平成11年）12月10日",
+        "organization": {
+          "ja": "日本講道館",
+          "zh": "日本講道館",
+          "en": "Kodokan Judo Institute"
+        },
+        "rank": {
+          "ja": "八段",
+          "zh": "八段",
+          "en": "8th Dan"
+        }
+      }
+    ]
+  },
+  "roles": [
+    {
+      "period": "1969年10月〜没年",
+      "title": {
+        "ja": "沖縄剛柔流空手道協会会長",
+        "zh": "沖繩剛柔流空手道協會會長",
+        "en": "President, Okinawa Goju-ryu Karatedo Kyokai (Oct 1969–1999)"
+      }
+    },
+    {
+      "period": "1981年〜1990年",
+      "title": {
+        "ja": "沖縄県空手道連盟理事長",
+        "zh": "沖繩縣空手道聯盟理事長",
+        "en": "Chief Director, Okinawa Prefecture Karatedo Federation (1981–1990)"
+      }
+    },
+    {
+      "period": "1991年〜没年",
+      "title": {
+        "ja": "沖縄県空手道連盟会長",
+        "zh": "沖繩縣空手道聯盟會長",
+        "en": "President, Okinawa Prefecture Karatedo Federation (1991–1999)"
+      }
+    },
+    {
+      "period": "1955年〜1962年",
+      "title": {
+        "ja": "沖縄県柔道連盟理事長",
+        "zh": "沖繩縣柔道聯盟理事長",
+        "en": "Chief Director, Okinawa Prefecture Judo Federation (1955–1962)"
+      }
+    },
+    {
+      "period": "1962年〜1989年",
+      "title": {
+        "ja": "沖縄県柔道連盟副会長",
+        "zh": "沖繩縣柔道聯盟副會長",
+        "en": "Vice President, Okinawa Prefecture Judo Federation (1962–1989)"
+      }
+    },
+    {
+      "period": "1989年〜没年",
+      "title": {
+        "ja": "沖縄県柔道連盟顧問",
+        "zh": "沖繩縣柔道聯盟顧問",
+        "en": "Advisor, Okinawa Prefecture Judo Federation (1989–1999)"
+      }
+    },
+    {
+      "period": "",
+      "title": {
+        "ja": "全日本空手道連盟顧問",
+        "zh": "全日本空手道聯盟顧問",
+        "en": "Advisor, Japan Karatedo Federation"
+      }
+    },
+    {
+      "period": "",
+      "title": {
+        "ja": "全日本空手道連盟剛柔会顧問",
+        "zh": "全日本空手道聯盟剛柔會顧問",
+        "en": "Advisor, Japan Karatedo Federation Gojukai"
+      }
+    },
+    {
+      "period": "",
+      "title": {
+        "ja": "那覇市空手道連盟顧問",
+        "zh": "那霸市空手道聯盟顧問",
+        "en": "Advisor, Naha City Karatedo Federation"
+      }
+    }
+  ],
+  "overseasCountries": [
+    {
+      "ja": "アメリカ",
+      "zh": "美國",
+      "en": "United States"
+    },
+    {
+      "ja": "カナダ",
+      "zh": "加拿大",
+      "en": "Canada"
+    },
+    {
+      "ja": "フランス",
+      "zh": "法國",
+      "en": "France"
+    },
+    {
+      "ja": "スペイン",
+      "zh": "西班牙",
+      "en": "Spain"
+    },
+    {
+      "ja": "イタリア",
+      "zh": "義大利",
+      "en": "Italy"
+    },
+    {
+      "ja": "イギリス",
+      "zh": "英國",
+      "en": "United Kingdom"
+    },
+    {
+      "ja": "中国",
+      "zh": "中國",
+      "en": "China"
+    },
+    {
+      "ja": "韓国",
+      "zh": "韓國",
+      "en": "South Korea"
+    },
+    {
+      "ja": "台湾",
+      "zh": "台灣",
+      "en": "Taiwan"
+    },
+    {
+      "ja": "その他",
+      "zh": "其他地區",
+      "en": "Others"
+    }
+  ],
+  "awardsSummary": [
+    {
+      "date": "1984-05",
+      "eraJa": "昭和59年5月",
+      "title": {
+        "ja": "日本講道館より表彰",
+        "zh": "日本講道館表彰",
+        "en": "Commendation from the Kodokan"
+      }
+    },
+    {
+      "date": "1994-01",
+      "eraJa": "平成6年1月",
+      "title": {
+        "ja": "武道功労章の表彰（日本武道協議会）",
+        "zh": "武道功勞章表彰（日本武道協議會）",
+        "en": "Budo Meritorious Award (Nippon Budo Council)"
+      }
+    },
+    {
+      "date": "1994-12",
+      "eraJa": "平成6年12月",
+      "title": {
+        "ja": "沖縄県柔道連盟より表彰",
+        "zh": "沖繩縣柔道聯盟表彰",
+        "en": "Commendation from Okinawa Prefecture Judo Federation"
+      }
+    },
+    {
+      "date": "1995-01",
+      "eraJa": "平成7年1月",
+      "title": {
+        "ja": "沖縄県体育協会より表彰",
+        "zh": "沖繩縣體育協會表彰",
+        "en": "Commendation from Okinawa Prefecture Athletic Association"
+      }
+    },
+    {
+      "date": "1996-05",
+      "eraJa": "平成8年5月",
+      "title": {
+        "ja": "那覇市政功労者で表彰",
+        "zh": "那霸市政功勞者表彰",
+        "en": "Naha Municipal Distinguished Service Award"
+      }
+    },
+    {
+      "date": "1998-10",
+      "eraJa": "平成10年10月",
+      "title": {
+        "ja": "文部大臣より体育功労者として表彰",
+        "zh": "文部大臣體育功勞者表彰",
+        "en": "Minister of Education Award for Distinguished Service in Physical Education"
+      }
+    },
+    {
+      "date": "1999-12",
+      "eraJa": "平成11年12月",
+      "title": {
+        "ja": "叙位従七位",
+        "zh": "追敘從七位",
+        "en": "Posthumous Conferral of Junior Seventh Court Rank (Ju Shichii)"
+      }
+    }
+  ],
+  "editorNote": {
+    "ja": "原本25〜26頁の日本語年譜「宮里栄一先生の歩み」に基づき作成し、原本欠落ページ分の英語訳（THE COURSE OF EIICHI MIYAZATO）および繁体字中国語訳を補完しました。またp.28に掲載されている1993年3月5日付の全日本空手道連盟表彰状はp.26の表彰一覧に未記載のため、年表に補足記載しています。",
+    "zh": "本年譜依原書第廿五至廿六頁日文「宮里栄一先生の歩み」編校，並補齊原缺掃描之英文版（THE COURSE OF EIICHI MIYAZATO）與繁體中文譯文。另第廿八頁所收一九九三年三月五日全日本空手道聯盟表彰狀未見於第廿六頁摘要，特補錄於時間軸中。",
+    "en": "Compiled from the Japanese biography on pp. 25–26, with full Traditional Chinese and English translations completing the unscanned English pages (“THE COURSE OF EIICHI MIYAZATO”). The March 5, 1993 JKF commendation reproduced on p. 28 is also included in the timeline though omitted from the summary list on p. 26."
+  }
+}

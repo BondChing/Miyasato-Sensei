@@ -1,0 +1,146 @@
+---
+import { UI, tText } from '../lib/i18n';
+import type { Locale, TrilingualText } from '../lib/types';
+
+interface ComparePair {
+  id: string;
+  rawSrc: string;
+  restoredSrc: string;
+  label: TrilingualText;
+  desc: TrilingualText;
+}
+
+interface Props {
+  locale: Locale;
+  pairs: ComparePair[];
+}
+
+const { locale, pairs } = Astro.props;
+const first = pairs[0];
+---
+
+<div class="compare-showcase space-y-6" data-compare-root>
+  <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3" role="tablist" aria-label="Restoration examples">
+    {pairs.map((p, idx) => (
+      <button
+        type="button"
+        role="tab"
+        aria-selected={idx === 0 ? 'true' : 'false'}
+        data-active={idx === 0 ? 'true' : 'false'}
+        data-compare-tab={idx}
+        data-raw={p.rawSrc}
+        data-restored={p.restoredSrc}
+        data-desc={tText(p.desc, locale)}
+        data-label={tText(p.label, locale)}
+        class="mzm-pill-btn compare-tab px-4 py-1.5 text-[13px] cursor-pointer"
+      >
+        {tText(p.label, locale)}
+      </button>
+    ))}
+  </div>
+
+  <div class="mx-auto max-w-[500px] border border-sumi/12 bg-washi-deep p-2">
+    <div
+      class="compare-stage relative aspect-[5/7] w-full overflow-hidden select-none bg-[#171615] touch-pan-y cursor-ew-resize"
+      data-compare-stage
+      style="--split: 52%;"
+    >
+      <img
+        data-compare-restored
+        src={first.restoredSrc}
+        alt={`${tText(first.label, locale)} — ${tText(UI.home.restoredLabel, locale)}`}
+        class="absolute inset-0 h-full w-full object-contain pointer-events-none select-none"
+        draggable="false"
+      />
+
+      <div
+        class="absolute inset-0 overflow-hidden pointer-events-none"
+        data-compare-raw-wrap
+        style="clip-path: inset(0 calc(100% - var(--split)) 0 0);"
+      >
+        <img
+          data-compare-raw
+          src={first.rawSrc}
+          alt={`${tText(first.label, locale)} — ${tText(UI.home.dragLabel, locale)}`}
+          class="absolute inset-0 h-full w-full object-contain pointer-events-none select-none"
+          draggable="false"
+        />
+      </div>
+
+      <span class="pointer-events-none absolute top-3 left-3 bg-sumi/75 px-2 py-0.5 text-[11px] text-washi">
+        {tText(UI.home.dragLabel, locale)}
+      </span>
+      <span class="pointer-events-none absolute top-3 right-3 bg-sumi/75 px-2 py-0.5 text-[11px] text-washi">
+        {tText(UI.home.restoredLabel, locale)}
+      </span>
+
+      <div
+        class="pointer-events-none absolute top-0 bottom-0 w-px bg-washi"
+        style="left: var(--split); transform: translateX(-50%);"
+      >
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center rounded-full border border-sumi/20 bg-washi text-sumi">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 18-6-6 6-6" />
+            <path d="m15 6 6 6-6 6" />
+          </svg>
+        </div>
+      </div>
+
+      <input
+        type="range"
+        min="0"
+        max="100"
+        value="52"
+        aria-label="Before and after restoration comparison"
+        data-compare-range
+        class="absolute inset-0 h-full w-full opacity-0 cursor-ew-resize z-10"
+      />
+    </div>
+  </div>
+
+  <p data-compare-desc class="text-center text-[13.5px] text-graphite max-w-xl mx-auto font-reading">
+    {tText(first.desc, locale)}
+  </p>
+</div>
+
+<script is:inline>
+  (function () {
+    document.querySelectorAll('[data-compare-root]').forEach(function (root) {
+      var stage = root.querySelector('[data-compare-stage]');
+      var range = root.querySelector('[data-compare-range]');
+      var rawImg = root.querySelector('[data-compare-raw]');
+      var restImg = root.querySelector('[data-compare-restored]');
+      var descEl = root.querySelector('[data-compare-desc]');
+      var tabs = root.querySelectorAll('[data-compare-tab]');
+      if (!stage || !range) return;
+
+      function setSplit(val) {
+        var clamped = Math.max(0, Math.min(100, Number(val) || 0));
+        stage.style.setProperty('--split', clamped + '%');
+        range.value = String(clamped);
+      }
+
+      range.addEventListener('input', function () { setSplit(range.value); });
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.setAttribute('data-active', active ? 'true' : 'false');
+          });
+          if (rawImg) {
+            rawImg.src = tab.dataset.raw || '';
+            rawImg.alt = (tab.dataset.label || '') + ' (Original)';
+          }
+          if (restImg) {
+            restImg.src = tab.dataset.restored || '';
+            restImg.alt = (tab.dataset.label || '') + ' (Restored)';
+          }
+          if (descEl) descEl.textContent = tab.dataset.desc || '';
+          setSplit(50);
+        });
+      });
+    });
+  })();
+</script>

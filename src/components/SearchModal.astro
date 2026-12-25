@@ -1,0 +1,209 @@
+---
+import { UI, tText } from '../lib/i18n';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+const typeLabels = {
+  photo: { zh: '影像典藏', en: 'Photo Archive', ja: '写真アーカイブ' },
+  tribute: { zh: '追思文集', en: 'Tributes', ja: '追悼文集' },
+  teaching: { zh: '武道遺訓', en: 'Teachings', ja: '資料編・遺訓' },
+  timeline: { zh: '生平年表', en: 'Timeline', ja: '年表' },
+  lineage: { zh: '門派系譜', en: 'Lineage', ja: '系譜' },
+  certificate: { zh: '證書表彰', en: 'Certificates', ja: '賞状・表彰' },
+};
+---
+
+<div
+  id="search-modal"
+  class="fixed inset-0 z-50 hidden items-start justify-center pt-[8vh] sm:pt-[12vh] px-4 no-print"
+  role="dialog"
+  aria-modal="true"
+  aria-label={tText(UI.common.search, locale)}
+  data-locale={locale}
+  data-no-results={tText(UI.common.noResults, locale)}
+  data-type-labels={JSON.stringify(typeLabels)}
+>
+  <div id="search-backdrop" class="absolute inset-0 bg-sumi/55"></div>
+  <div class="relative w-full max-w-2xl border border-sumi/20 bg-washi overflow-hidden flex flex-col max-h-[78vh]">
+    <div class="flex items-center gap-3 border-b border-sumi/12 px-5 py-4 bg-washi">
+      <svg class="h-4 w-4 text-graphite shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-3.5-3.5" />
+      </svg>
+      <input
+        id="search-input"
+        type="search"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder={tText(UI.common.searchPlaceholder, locale)}
+        class="w-full bg-transparent text-[15.5px] text-sumi placeholder:text-stone focus:outline-none"
+      />
+      <button
+        type="button"
+        id="search-close-btn"
+        class="shrink-0 text-[12px] text-stone hover:text-sumi cursor-pointer px-1"
+      >
+        {tText(UI.common.close, locale)}
+      </button>
+    </div>
+
+    <div id="search-results" class="flex-1 overflow-y-auto px-3 py-3 space-y-4">
+      <div class="px-3 py-10 text-center text-[13.5px] text-stone font-reading">
+        {locale === 'zh'
+          ? '輸入關鍵字搜尋影像、人物、追思文、武道遺訓、系譜與證書（例：順道館、1949、三戰、平田清榮、Iha Kousin）。'
+          : locale === 'ja'
+            ? 'キーワードを入力して写真・人物・追悼文・遺訓・系譜・賞状を検索（例：順道館、1949、三戦、平田清栄、Iha Kousin）。'
+            : 'Type to search photographs, people, tributes, classic essays, lineage, and certificates (e.g., Jundokan, 1949, Sanchin, Hirata, Iha Kousin).'}
+      </div>
+    </div>
+
+    <div class="border-t border-sumi/10 bg-washi-deep px-5 py-2.5 flex items-center justify-between text-[11.5px] text-stone">
+      <span>{locale === 'zh' ? '支援繁中 / 英文 / 日文跨語系檢索' : locale === 'ja' ? '繁體中文・英語・日本語を横断検索' : 'Searches across Traditional Chinese, English & Japanese'}</span>
+      <span class="hidden sm:inline tabular-nums">↑↓ · Enter · Esc</span>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    var modal = document.getElementById('search-modal');
+    if (!modal) return;
+    var input = document.getElementById('search-input');
+    var resultsEl = document.getElementById('search-results');
+    var backdrop = document.getElementById('search-backdrop');
+    var closeBtn = document.getElementById('search-close-btn');
+    var openBtn = document.getElementById('open-search-btn');
+
+    var locale = modal.dataset.locale || 'zh';
+    var noResultsText = modal.dataset.noResults || 'No results';
+    var typeLabels = {};
+    try { typeLabels = JSON.parse(modal.dataset.typeLabels || '{}'); } catch (e) {}
+
+    var indexData = null;
+    var loading = false;
+    var activeIndex = -1;
+
+    function loadIndex() {
+      if (indexData || loading) return;
+      loading = true;
+      fetch('/search-index.json')
+        .then(function (r) { return r.json(); })
+        .then(function (d) { indexData = Array.isArray(d) ? d : []; loading = false; render(input.value); })
+        .catch(function () { loading = false; indexData = []; });
+    }
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      loadIndex();
+      setTimeout(function () { input && input.focus(); }, 20);
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, function (c) {
+        return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+      });
+    }
+
+    function render(query) {
+      if (!resultsEl) return;
+      var q = (query || '').trim().toLowerCase();
+      if (!indexData) {
+        resultsEl.innerHTML = '<div class="px-3 py-8 text-center text-[13px] text-stone">Loading archive index…</div>';
+        return;
+      }
+      if (!q) {
+        // Show quick curated jump suggestions
+        var quick = indexData.slice(0, 6);
+        resultsEl.innerHTML = '<div class="px-3 pt-1 pb-2 text-[11px] tracking-[0.16em] uppercase text-stone">' +
+          (locale === 'zh' ? '精選典藏' : locale === 'ja' ? '注目資料' : 'Suggested Highlights') +
+          '</div>' + quick.map(renderItem).join('');
+        activeIndex = -1;
+        return;
+      }
+      var terms = q.split(/\s+/).filter(Boolean);
+      var matches = indexData.filter(function (doc) {
+        var hay = (
+          (doc.title && (doc.title.zh + ' ' + doc.title.en + ' ' + doc.title.ja)) + ' ' +
+          (doc.subtitle && (doc.subtitle.zh + ' ' + doc.subtitle.en + ' ' + doc.subtitle.ja)) + ' ' +
+          (doc.keywords || '') + ' ' + (doc.year || '')
+        ).toLowerCase();
+        return terms.every(function (t) { return hay.indexOf(t) !== -1; });
+      }).slice(0, 48);
+
+      if (!matches.length) {
+        resultsEl.innerHTML = '<div class="px-3 py-10 text-center text-[14px] text-stone font-reading">' + escapeHtml(noResultsText) + '</div>';
+        activeIndex = -1;
+        return;
+      }
+
+      var groups = {};
+      matches.forEach(function (m) {
+        if (!groups[m.type]) groups[m.type] = [];
+        groups[m.type].push(m);
+      });
+
+      var html = '';
+      Object.keys(groups).forEach(function (type) {
+        var lbl = (typeLabels[type] && typeLabels[type][locale]) || type;
+        html += '<section class="space-y-1"><h4 class="px-3 py-1 text-[11px] font-medium tracking-[0.16em] uppercase text-vermilion">' +
+          escapeHtml(lbl) + ' <span class="text-stone tabular-nums">(' + groups[type].length + ')</span></h4>' +
+          groups[type].map(renderItem).join('') + '</section>';
+      });
+      resultsEl.innerHTML = html;
+      activeIndex = -1;
+    }
+
+    function renderItem(doc) {
+      var title = (doc.title && (doc.title[locale] || doc.title.ja || doc.title.en || doc.title.zh)) || doc.id;
+      var sub = (doc.subtitle && (doc.subtitle[locale] || doc.subtitle.ja || doc.subtitle.en || doc.subtitle.zh)) || '';
+      var href = (doc.url && (doc.url[locale] || doc.url.zh)) || ('/' + locale + '/');
+      var yearBadge = doc.year ? '<span class="shrink-0 text-[11px] text-stone tabular-nums ml-2">' + escapeHtml(doc.year) + '</span>' : '';
+      return '<a href="' + escapeHtml(href) + '" data-search-link class="block rounded-sm px-3 py-2.5 hover:bg-washi-deep focus:bg-washi-deep transition-colors border-l-2 border-transparent hover:border-vermilion">' +
+        '<div class="flex items-baseline justify-between gap-2">' +
+        '<span class="font-display text-[15px] font-medium text-sumi truncate">' + escapeHtml(title) + '</span>' + yearBadge +
+        '</div>' +
+        (sub ? '<p class="text-[12.5px] text-graphite truncate mt-0.5">' + escapeHtml(sub) + '</p>' : '') +
+        '</a>';
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (backdrop) backdrop.addEventListener('click', closeModal);
+    if (input) input.addEventListener('input', function () { render(input.value); });
+
+    document.addEventListener('keydown', function (e) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (modal.classList.contains('hidden')) openModal();
+        else closeModal();
+        return;
+      }
+      if (modal.classList.contains('hidden')) return;
+      if (e.key === 'Escape') { closeModal(); return; }
+      var links = resultsEl.querySelectorAll('[data-search-link]');
+      if (!links.length) return;
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        activeIndex = (activeIndex + 1) % links.length;
+        links[activeIndex].focus();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        activeIndex = (activeIndex - 1 + links.length) % links.length;
+        links[activeIndex].focus();
+      }
+    });
+  })();
+</script>

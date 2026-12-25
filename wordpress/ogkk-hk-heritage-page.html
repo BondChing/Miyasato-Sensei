@@ -1,0 +1,433 @@
+<!-- wp:html -->
+<style>
+.esx{--blue:#293a82;--blue-d:#1f2a66;--blue-x:#151b47;--gold:#c6a15b;--gold-l:#e3c88a;
+--ivory:#f7f4ee;--line:#e8e2d6;--ink:#0b1622;--txt:#1a2430;--mut:#6b7788;
+font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC","Helvetica Neue",Arial,sans-serif;color:var(--txt);line-height:1.85;background:#fff;
+position:relative;width:auto;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);overflow-x:clip}
+.esx *{box-sizing:border-box}
+.esx h1,.esx h2,.esx h3,.esx h4,.esx p,.esx figure,.esx figcaption,.esx blockquote{margin:0}
+.esx a{text-decoration:none;color:inherit}
+.esx img{max-width:100%;display:block}
+.esx .in{max-width:1120px;margin:0 auto;padding:0 28px;width:100%}
+.esx .lbl{font-size:11.5px;font-weight:700;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+.esx .lbl-c{color:#9a7c3c}
+.esx h2.t{font-size:clamp(23px,2.6vw,34px);font-weight:800;line-height:1.42;color:var(--ink)}
+.esx .sub{color:var(--mut);font-size:16px;margin-top:16px;max-width:680px;line-height:2}
+.esx .btn{display:inline-block;padding:15px 34px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:.06em;transition:.25s;border:1px solid transparent;white-space:nowrap}
+.esx .bgold{background:linear-gradient(135deg,#dcb96f,#bd9141);color:#1d1406 !important;box-shadow:0 14px 30px rgba(185,143,63,.3)}
+.esx .bgold:hover{transform:translateY(-2px)}
+.esx .bghost{border-color:rgba(255,255,255,.5);color:#fff !important}
+.esx .bghost:hover{background:rgba(255,255,255,.12)}
+.esx-her,.esx-s,.esx-app,.esx-st,.esx-tr{scroll-margin-top:130px}
+
+/* Sticky Header (identical to ogkk-hk.org homepage) */
+.esx-hd{position:sticky;top:0;z-index:60;background:rgba(41,58,130,.98);backdrop-filter:blur(10px);border-bottom:1px solid rgba(198,161,91,.32)}
+.esx-hd .in{padding-top:12px;padding-bottom:11px}
+.esx-hd-top{display:flex;align-items:center;justify-content:flex-start;gap:14px;width:100%}
+.esx-vl{width:1px;height:36px;background:rgba(255,255,255,.28);flex:0 0 1px}
+.esx-brand{display:flex;align-items:center;gap:12px;min-width:0}
+.esx-logo{width:42px;height:42px;flex:0 0 42px;background-position:center;background-repeat:no-repeat;background-size:contain}
+.esx-gj{width:38px;height:38px;flex:0 0 38px;background-position:center;background-repeat:no-repeat;background-size:contain;border-radius:7px}
+.esx-name{min-width:0}
+.esx-name b{display:block;color:#fff;font-size:16.5px;font-weight:800;letter-spacing:.14em;line-height:1.3}
+.esx-name i{display:block;font-style:normal;color:#b6c1e6;font-size:10.5px;letter-spacing:.14em;margin-top:3px;white-space:nowrap}
+.esx-hd .btn{padding:11px 24px;font-size:14px}
+.esx-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.15);scrollbar-width:none;-ms-overflow-style:none}
+.esx-menu::-webkit-scrollbar{display:none}
+.esx-menu a{color:#dbe2f5;font-size:13.5px;font-weight:600;padding:8px 15px;border-radius:999px;letter-spacing:.05em;white-space:nowrap;transition:.2s}
+.esx-menu a:hover{color:#fff;background:rgba(255,255,255,.13)}
+.esx-menu a.on{color:#1d1406;background:linear-gradient(135deg,#dcb96f,#bd9141);font-weight:700}
+.esx-soc{display:flex;flex-direction:row;align-items:center;margin-left:auto;gap:10px}
+.esx-soc a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;min-width:34px;min-height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.45);color:#fff;transition:.25s;flex-shrink:0}
+.esx-soc a:hover{border-color:#fff;background:rgba(255,255,255,.15);transform:translateY(-1px)}
+.esx-soc svg{width:17px;height:17px;fill:#fff;display:block}
+@media(max-width:560px){
+  .esx-hd-top{gap:10px}
+  .esx-brand{gap:8px}
+  .esx-logo{width:34px;height:34px;flex:0 0 34px}
+  .esx-gj{width:32px;height:32px;flex:0 0 32px}
+  .esx-name b{font-size:14.5px;letter-spacing:.1em}
+  .esx-name i{font-size:9px;letter-spacing:.04em}
+  .esx-hd .btn{padding:9px 15px;font-size:12.5px}
+  .esx-menu{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .esx-menu a{padding:7px 12px;font-size:13px}
+  .esx-soc{display:none}
+}
+
+/* Hero (matches ogkk-hk.org hero gradient & diamond badges) */
+.esx-hero{position:relative;min-height:66vh;display:flex;flex-direction:column;justify-content:center;
+background:var(--blue) url('https://ogkk-hk.org/wp-content/uploads/2026/12/ch2-1955-01-miyagi-memorial-group-1536x917.webp') center 40%/cover no-repeat;overflow:hidden}
+.esx-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(96deg,rgba(21,29,76,.97) 0%,rgba(27,37,96,.88) 48%,rgba(27,37,96,.55) 100%)}
+.esx-hero .in{position:relative;padding-top:76px;padding-bottom:76px}
+.esx-hero .lbl{color:var(--gold-l)}
+.esx-hero h1{color:#fff;font-size:clamp(30px,4vw,54px);line-height:1.22;font-weight:900;letter-spacing:.03em;max-width:780px;margin-top:18px}
+.esx-hero h1 em{display:block;font-style:normal;color:var(--gold-l);font-size:clamp(18px,2.1vw,26px);font-weight:700;letter-spacing:.08em;margin-top:12px}
+.esx-hero .p{color:#d8dff2;font-size:17px;margin-top:24px;max-width:650px;line-height:2}
+.esx-hero .cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px}
+.esx-badges{margin-top:46px;padding-top:22px;border-top:1px solid rgba(198,161,91,.4);display:flex;flex-wrap:wrap;gap:13px 38px}
+.esx-badges span{color:#c9d2ea;font-size:14px;letter-spacing:.05em;display:inline-flex;align-items:center;gap:11px}
+.esx-badges span:before{content:"";width:6px;height:6px;background:var(--gold-l);transform:rotate(45deg);flex:0 0 6px}
+@media(max-width:760px){
+  .esx-hero{min-height:auto}
+  .esx-hero .in{padding-top:52px;padding-bottom:52px}
+  .esx-badges{gap:10px 20px;margin-top:34px}
+  .esx-badges span{font-size:13px}
+}
+
+/* Gold Strip */
+.esx-tr{background:linear-gradient(135deg,#dcb96f,#c49a4a)}
+.esx-tr .in{display:flex;flex-wrap:wrap;justify-content:center;padding-top:0;padding-bottom:0}
+.esx-tr b{color:#2e2107;font-size:14px;font-weight:700;letter-spacing:.06em;padding:18px 28px;position:relative}
+.esx-tr b+b:before{content:"";position:absolute;left:0;top:23px;bottom:23px;width:1px;background:rgba(46,33,7,.22)}
+@media(max-width:760px){.esx-tr b{padding:12px 15px;font-size:13px}.esx-tr b+b:before{display:none}}
+
+/* Lineage & Portrait (identical .esx-her treatment, hardened against WP theme img rules) */
+.esx-her{background:linear-gradient(180deg,#faf8f3 0%,#f5f1e8 100%);padding:82px 0 86px;border-bottom:1px solid var(--line);text-align:center}
+.esx-her .hd{max-width:780px;margin:0 auto}
+.esx-her .hd .sub{margin-left:auto;margin-right:auto}
+.esx-her .ph{margin-top:44px}
+.esx .esx-her .ph img{width:244px !important;height:244px !important;max-width:100% !important;aspect-ratio:1/1 !important;object-fit:cover !important;object-position:center 14% !important;border-radius:50% !important;margin:0 auto !important;display:block !important;box-shadow:0 0 0 1px rgba(198,161,91,.5),0 0 0 10px #fff,0 22px 48px rgba(11,22,34,.14)}
+.esx-her .ph b{display:block;margin-top:24px;font-size:19px;color:var(--ink)}
+.esx-her .ph i{display:block;font-style:normal;font-size:13.5px;color:#8b8375;margin-top:5px}
+.esx-her .tx{max-width:780px;margin:38px auto 0}
+.esx-chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 0;margin-top:26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+.esx-chain b{font-size:15px;font-weight:700;color:#5d5445;padding:0 12px;white-space:nowrap}
+.esx-chain b+b:before{content:"—";color:var(--gold);margin-right:20px}
+@media(max-width:560px){
+  .esx-chain{display:grid;grid-template-columns:repeat(2,max-content);justify-content:center;gap:10px 28px}
+  .esx-chain b{padding:0}
+  .esx-chain b+b:before{display:none}
+}
+
+/* Stats Band */
+.esx-st{background:var(--blue)}
+.esx-st .in{display:flex;flex-wrap:wrap;gap:28px;padding-top:52px;padding-bottom:52px;text-align:center}
+.esx-st .c{flex:1 1 180px}
+.esx-st b{display:block;font-size:clamp(26px,2.8vw,38px);font-weight:800;color:var(--gold-l);line-height:1.18}
+.esx-st i{display:block;font-style:normal;color:#b6c1e6;font-size:13.5px;letter-spacing:.08em;margin-top:8px}
+.esx-st .bar{width:32px;height:1px;background:rgba(227,200,138,.65);margin:13px auto 0}
+
+/* Sections */
+.esx-s{padding:88px 0}
+.esx-s.iv{background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.esx-s .hd{text-align:center;max-width:780px;margin:0 auto 48px}
+.esx-s .hd .sub{margin-left:auto;margin-right:auto}
+.esx-s .hd h2{margin-top:16px}
+
+/* Biography Prose, Quote & Milestones */
+.esx-prose{max-width:780px;margin:0 auto}
+.esx-prose p{font-size:16px;color:var(--txt);line-height:2.05;margin-bottom:20px}
+.esx-quote{max-width:780px;margin:34px auto 46px !important;background:var(--ivory);border-left:4px solid var(--gold);border-radius:0 6px 6px 0;padding:24px 28px}
+.esx-quote p{font-size:clamp(17px,2vw,20px);font-weight:700;color:var(--ink);line-height:1.75;letter-spacing:.04em}
+.esx-quote cite{display:block;font-style:normal;font-size:13px;color:#8b8375;margin-top:10px;letter-spacing:.06em}
+.esx-mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1060px;margin:0 auto}
+.esx-mc{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 22px;transition:.25s;min-width:0}
+.esx-mc:hover{border-color:rgba(198,161,91,.5);box-shadow:0 20px 44px rgba(11,22,34,.07)}
+.esx-mc .yr{display:block;font-size:12px;font-weight:700;color:#9a7c3c;letter-spacing:.14em;margin-bottom:10px}
+.esx-mc h3{font-size:17px;font-weight:800;color:var(--ink);margin-bottom:10px}
+.esx-mc p{font-size:14px;color:var(--mut);line-height:1.85}
+@media(max-width:920px){.esx-mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.esx-mgrid{grid-template-columns:1fr}}
+
+/* Ratio-Aware Museum Plate Gallery (using div, immune to UA figure margins & WP theme img overrides) */
+.esx-plates-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch;width:100%}
+.esx-plate{margin:0 !important;padding:0;min-width:0;width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.esx-plate:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(11,22,34,.09);border-color:rgba(198,161,91,.45)}
+.esx-plate .frame{flex:0 0 auto;height:390px;width:100%;min-width:0;overflow:hidden;background:#f1eee7;display:flex;align-items:center;justify-content:center;padding:16px}
+.esx-plate .frame.warm{background:#ede7d9}
+.esx .esx-plate .frame img{width:100% !important;height:100% !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important;display:block !important;margin:0 auto !important}
+.esx-plate-cap{flex:1 1 auto;padding:16px 18px;border-top:1px solid var(--line);background:#fff}
+.esx-plate-cap b{display:block;font-size:14.5px;color:var(--ink);font-weight:700;line-height:1.45}
+.esx-plate-cap span{display:block;font-size:12.5px;color:#8b8375;margin-top:5px;line-height:1.6}
+.esx-plate-wide{margin:24px 0 0 0 !important;padding:0;width:100%;min-width:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 20px 50px rgba(11,22,34,.05)}
+.esx-plate-wide .frame{width:100%;overflow:hidden;background:#efece5;padding:18px}
+.esx .esx-plate-wide .frame img{width:100% !important;max-width:100% !important;height:auto !important;max-height:600px !important;object-fit:contain !important;margin:0 auto !important;display:block !important}
+.esx-plate-wide .esx-plate-cap{padding:18px 22px;text-align:center}
+.esx-plate-wide .esx-plate-cap b{font-size:15px}
+.esx-plate-wide .esx-plate-cap span{font-size:13px}
+@media(max-width:860px){
+  .esx-plates-3{grid-template-columns:1fr;gap:18px}
+  .esx-plate .frame{height:auto;padding:14px}
+  .esx .esx-plate .frame img{width:100% !important;height:auto !important;max-height:460px !important}
+  .esx-plate-wide .frame{padding:12px}
+}
+
+/* Memorial CTA Band (identical .esx-app treatment) */
+.esx-app{background:var(--blue-d);padding:84px 0;text-align:center}
+.esx-app h2{color:#fff;font-size:clamp(24px,2.8vw,34px);font-weight:800;line-height:1.38;margin-top:16px}
+.esx-app p{color:#c3cdf0;font-size:16px;margin:18px auto 32px;max-width:640px;line-height:2}
+.esx-app .cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.esx-app .nt{color:#9aa6d0;font-size:13px;margin-top:22px}
+.esx-app .nt a{color:#e3c88a;text-decoration:underline;text-underline-offset:4px}
+
+/* Footer (identical to ogkk-hk.org homepage) */
+.esx-ft{background:var(--blue-x);color:#a9b5da;padding:66px 0 26px;font-size:14.5px}
+.esx-fg{display:flex;flex-wrap:wrap;gap:40px}
+.esx-fg>div{flex:1 1 240px;min-width:0}
+.esx-ft h3{color:#fff;font-size:14px;font-weight:700;letter-spacing:.14em;margin-bottom:18px}
+.esx-ft p{max-width:470px;color:#a9b5da;line-height:2}
+.esx-ft ul{list-style:none;margin:0;padding:0}
+.esx-ft li{margin-bottom:11px}
+.esx-ft a{color:#c3cdf0;transition:.2s}
+.esx-ft a:hover{color:var(--gold-l)}
+.esx-fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding-top:22px;font-size:12.5px;color:#8490c0;text-align:center;letter-spacing:.08em}
+
+/* Hide theme chrome & featured image like homepage */
+#masthead,.entry-header,.site-branding,.site-title,.site-description,.post-thumbnail,.wp-block-post-featured-image,.entry-media{display:none !important}
+@media(max-width:760px){
+  .esx .in{padding-left:20px;padding-right:20px}
+  .esx-s{padding:58px 0}
+  .esx-her{padding:56px 0 60px}
+  .esx .esx-her .ph img{width:190px !important;height:190px !important}
+  .esx-app{padding:64px 0}
+}
+</style>
+
+<div class="esx" lang="zh-Hant">
+
+  <!-- Header -->
+  <div class="esx-hd">
+    <div class="in">
+      <div class="esx-hd-top">
+        <a class="btn bgold" href="https://wa.me/85297508696">免費試堂</a>
+        <span class="esx-vl" aria-hidden="true"></span>
+        <a class="esx-brand" href="https://ogkk-hk.org/">
+          <span class="esx-logo" style="background-image:url('https://ogkk-hk.org/wp-content/uploads/2026/09/ogkk-logo.png')" role="img" aria-label="沖繩剛柔流空手道協會標誌"></span>
+          <span class="esx-gj" style="background-image:url('https://ogkk-hk.org/wp-content/uploads/2026/09/gojukai-logo.png')" role="img" aria-label="全日本空手道連盟剛柔會標誌"></span>
+          <span class="esx-name"><b>榮心館</b><i>OGKK 沖繩剛柔流空手道 · 香港</i></span>
+        </a>
+        <div class="esx-soc">
+          <a href="https://www.youtube.com/@OGKK_Eishinkan" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23 7.5s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 4 12 4 12 4s-4.6 0-7.8.2c-.4 0-1.4.1-2.3 1-.7.7-.9 2.3-.9 2.3S.8 9.4.8 11.3v1.7c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.2 7.6.2s4.6 0 7.8-.2c.4 0 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8v-1.7c0-1.9-.2-3.8-.2-3.8zM9.8 15.3V8.7l6.2 3.3-6.2 3.3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/eishinkan.karate.hk" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c2.7 0 3 0 4 .1 1 .1 1.6.2 2.2.4.6.2 1.1.5 1.6 1 .5.5.8 1 1 1.6.2.6.3 1.2.4 2.2.1 1 .1 1.3.1 4s0 3-.1 4c-.1 1-.2 1.6-.4 2.2-.2.6-.5 1.1-1 1.6-.5.5-1 .8-1.6 1-.6.2-1.2.3-2.2.4-1 .1-1.3.1-4 .1s-3 0-4-.1c-1-.1-1.6-.2-2.2-.4-.6-.2-1.1-.5-1.6-1-.5-.5-.8-1-1-1.6-.2-.6-.3-1.2-.4-2.2-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-1 .2-1.6.4-2.2.2-.6.5-1.1 1-1.6.5-.5 1-.8 1.6-1 .6-.2 1.2-.3 2.2-.4 1-.1 1.3-.1 4-.1zm0 1.8c-2.7 0-3 0-4 .1-.9 0-1.4.2-1.7.3-.4.2-.7.4-1 .7-.3.3-.5.6-.7 1-.1.3-.3.8-.3 1.7-.1 1-.1 1.3-.1 4s0 3 .1 4c0 .9.2 1.4.3 1.7.2.4.4.7.7 1 .3.3.6.5 1 .7.3.1.8.3 1.7.3 1 .1 1.3.1 4 .1s3 0 4-.1c.9 0 1.4-.2 1.7-.3.4-.2.7-.4 1-.7.3-.3.5-.6.7-1 .1-.3.3-.8.3-1.7.1-1 .1-1.3.1-4s0-3-.1-4c0-.9-.2-1.4-.3-1.7-.2-.4-.4-.7-.7-1-.3-.3-.6-.5-1-.7-.3-.1-.8-.3-1.7-.3-1-.1-1.3-.1-4-.1zm0 3a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.3-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/EiShinKan.Karate.HK" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+          </a>
+        </div>
+      </div>
+      <nav class="esx-menu" aria-label="主導覽">
+        <a href="https://ogkk-hk.org/#esx-her">承傳祖訓</a>
+        <a class="on" href="#esx-top">宮里榮一先生</a>
+        <a href="https://ogkk-hk.org/#esx-q">5Q 課程</a>
+        <a href="https://ogkk-hk.org/#esx-c">課程班別</a>
+        <a href="https://ogkk-hk.org/#esx-co">教練團隊</a>
+        <a href="https://ogkk-hk.org/#esx-dj">道場位置</a>
+        <a href="https://ogkk-hk.org/#esx-faq">常見問題</a>
+        <a href="https://ogkk-hk.org/#esx-app">道場 App</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="esx-hero" id="esx-top">
+    <div class="in">
+      <div class="lbl">OGKK Heritage · 1922 — 1999</div>
+      <h1>宮里榮一先生<em>範士十段・講道館柔道八段・順道館創設者</em></h1>
+      <p class="p">秉承剛柔流開祖宮城長順宗師衣缽，創設那霸「順道館」，並率領沖繩剛柔流空手道協會（OGKK）將正統剛柔流空手道弘揚至世界各地，奠定香港榮心館今日之道統根基。</p>
+      <div class="cta">
+        <a class="btn bgold" href="https://miyazato.ogkk-hk.org/zh/">進入中英日數位紀念館 →</a>
+        <a class="btn bghost" href="https://ogkk-hk.org/">返回榮心館主頁</a>
+      </div>
+      <div class="esx-badges">
+        <span>1922年7月5日 生於那霸東町</span>
+        <span>1938年 師事宮城長順</span>
+        <span>1957年 創設那霸順道館</span>
+        <span>1998年 文部大臣體育功勞表彰</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gold Ribbon -->
+  <div class="esx-tr">
+    <div class="in">
+      <b>宮城長順宗師高弟</b>
+      <b>順道館・OGKK 創設</b>
+      <b>剛柔流範士十段</b>
+      <b>講道館柔道八段</b>
+    </div>
+  </div>
+
+  <!-- 01 — Lineage & Circular Portrait -->
+  <div class="esx-her" id="esx-her">
+    <div class="in">
+      <div class="hd">
+        <div class="lbl lbl-c">01 — Lineage</div>
+        <h2 class="t" style="margin-top:16px">師承與道統</h2>
+        <p class="sub">由宮城長順老師開創剛柔流，到宮里榮一老師承傳衣缽，再到平田清榮師範授權本會於香港及深圳設館——榮心館所傳的，是正統而完整的一脈。</p>
+      </div>
+
+      <div class="ph">
+        <img src="https://ogkk-hk.org/wp-content/uploads/2026/12/miyazato-1972-portrait-768x886.webp" alt="宮里榮一先生 十段師範 — 1972年於那霸順道館前留影" loading="eager">
+        <b>宮里榮一先生</b>
+        <i>十段師範　沖繩剛柔流空手道協會創辦人（1972年順道館前）</i>
+      </div>
+
+      <div class="tx">
+        <h3 style="font-size:20px;color:#0b1622;font-weight:800">道統傳承</h3>
+        <p class="sub" style="margin:14px auto 0">會訓「順道制勝」——依循正確的方法，配合正面態度去學習；以正確的方法取得成果，同時培養克服困難的能力與心志。</p>
+        <div class="esx-chain">
+          <b>宮城長順</b><b>宮里榮一</b><b>平田清榮</b><b>榮心館</b>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats Band -->
+  <div class="esx-st">
+    <div class="in">
+      <div class="c"><b>1922–1999</b><i>享年七十七歲</i><div class="bar"></div></div>
+      <div class="c"><b>1957</b><i>創設那霸順道館</i><div class="bar"></div></div>
+      <div class="c"><b>十段・八段</b><i>空手道範士・講道館柔道</i><div class="bar"></div></div>
+      <div class="c"><b>2001</b><i>三回忌追善記念誌刊行</i><div class="bar"></div></div>
+    </div>
+  </div>
+
+  <!-- 02 — Biography -->
+  <div class="esx-s" id="esx-bio">
+    <div class="in">
+      <div class="hd">
+        <div class="lbl lbl-c">02 — Biography</div>
+        <h2 class="t">生平與武道典範</h2>
+        <p class="sub">一生實踐「禮節・謙虛・精進」，將剛柔流武道精神由沖繩傳遞至世界各地。</p>
+      </div>
+
+      <div class="esx-prose">
+        <p>宮里榮一先生於一九二二年七月五日生於沖繩那霸市東町，一九三八年起師事剛柔流開祖宮城長順宗師，並於一九四六年受師推薦加入琉球警察擔任體育教官。一九五三年宮城宗師辭世後，先生肩負繼承道統之重任，並於一九五七年四月三十日在那霸市安里創設「順道館」。</p>
+        <p>此後數十年間，先生先後推動成立沖繩剛柔流空手道協會（OGKK），並親赴日本本土、歐洲、北美與亞洲各地指導後學。其一生對武道及社會貢獻卓著，先後獲頒日本武道協議會「武道功勞章」、那霸市政功勞者及文部大臣「體育功勞者」等殊榮；一九九九年十二月十一日辭世前一日，仍獲講道館晉授柔道八段。</p>
+      </div>
+
+      <blockquote class="esx-quote">
+        <p>「法剛柔呑吐・人に打たれず人打たず、事なきを基とするなり」</p>
+        <cite>— 剛柔流開祖・宮城長順先生 遺訓</cite>
+      </blockquote>
+
+      <div class="esx-mgrid">
+        <div class="esx-mc">
+          <span class="yr">1938 — 1946</span>
+          <h3>入門與任教</h3>
+          <p>師事宮城長順宗師，勤修剛柔流型與組手；1946年任琉球警察體育教官，培育戰後初代門生。</p>
+        </div>
+        <div class="esx-mc">
+          <span class="yr">1953 — 1957</span>
+          <h3>承繼與開館</h3>
+          <p>宮城宗師逝世後肩負指導重任；1957年4月30日於那霸市安里創設道統本據「順道館」。</p>
+        </div>
+        <div class="esx-mc">
+          <span class="yr">1969 — 1994</span>
+          <h3>弘道與受勳</h3>
+          <p>1969年創立 OGKK 並推動海外交流；1988年晉升範士十段，1994年獲日本武道協議會頒發武道功勞章。</p>
+        </div>
+        <div class="esx-mc">
+          <span class="yr">1996 — 1999</span>
+          <h3>殊榮與永垂</h3>
+          <p>歷任那霸市政功勞者、文部大臣體育功勞者；1999年12月10日獲授講道館柔道八段，翌日安詳辭世。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 — Curated Archive -->
+  <div class="esx-s iv" id="esx-arc">
+    <div class="in">
+      <div class="hd">
+        <div class="lbl lbl-c">03 — Archive</div>
+        <h2 class="t">紀念誌精選影像</h2>
+        <p class="sub">取材自二〇〇一年《宮里榮一先生三回忌追善記念誌》，經逐張裁切與去色偏修復，完整保存宗師神采與珍貴歷史現場。</p>
+      </div>
+
+      <div class="esx-plates-3">
+        <div class="esx-plate">
+          <div class="frame">
+            <img src="https://ogkk-hk.org/wp-content/uploads/2026/12/ch2-1949-01-kumite-miyagi-703x1024.webp" alt="1949年 宮城長順先生與宮里榮一先生組手" loading="lazy">
+          </div>
+          <div class="esx-plate-cap">
+            <b>1949年・宮城長順先生との組手</b>
+            <span>宮城長順宗師親自指導宮里榮一先生之珍貴影像</span>
+          </div>
+        </div>
+        <div class="esx-plate">
+          <div class="frame">
+            <img src="https://ogkk-hk.org/wp-content/uploads/2026/12/train-1954-01-saifa-719x1024.webp" alt="1954年 宮里榮一先生練習碎破" loading="lazy">
+          </div>
+          <div class="esx-plate-cap">
+            <b>1954年・砕破を稽古</b>
+            <span>昭和二十九年稽古「砕破」型之實拍紀錄</span>
+          </div>
+        </div>
+        <div class="esx-plate">
+          <div class="frame warm">
+            <img src="https://ogkk-hk.org/wp-content/uploads/2026/12/ho-goju-donto-956x1024.webp" alt="1993年揮毫 法剛柔呑吐" loading="lazy">
+          </div>
+          <div class="esx-plate-cap">
+            <b>1993年揮毫「法剛柔呑吐」</b>
+            <span>親筆題寫剛柔流拳法心要</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="esx-plate-wide">
+        <div class="frame">
+          <img src="https://ogkk-hk.org/wp-content/uploads/2026/12/ch2-1955-01-miyagi-memorial-group-1536x917.webp" alt="1955年12月8日 故宮城長順先生追善演武大會合照" loading="lazy">
+        </div>
+        <div class="esx-plate-cap">
+          <b>1955年12月8日・故宮城長順先生追善演武大會合照</b>
+          <span>追念剛柔流開祖之重要歷史見證（自原始掃描經去傾斜、去網紋與色階修復）</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 — Trilingual Memorial CTA -->
+  <div class="esx-app" id="esx-memorial">
+    <div class="in">
+      <div class="lbl">04 — Digital Memorial</div>
+      <h2>探索完整中英日數位紀念館</h2>
+      <p>獨立紀念館完整典藏《三回忌追善記念誌》十篇追思文章對照、可縮放高解像圖庫、八件表彰證書、互動系譜圖與《沖繩傳剛柔流空手道》選篇，供全球剛柔流同門免費閱讀與保存。</p>
+      <div class="cta">
+        <a class="btn bgold" href="https://miyazato.ogkk-hk.org/zh/">進入中文版紀念館 →</a>
+        <a class="btn bghost" href="https://miyazato.ogkk-hk.org/en/">English Archive</a>
+        <a class="btn bghost" href="https://miyazato.ogkk-hk.org/ja/">日本語記念館</a>
+      </div>
+      <div class="nt">想了解香港及深圳班別或預約免費試堂？<a href="https://ogkk-hk.org/">返回榮心館主頁</a></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="esx-ft">
+    <div class="in">
+      <div class="esx-fg">
+        <div>
+          <h3>榮心館 · OGKK 香港支部</h3>
+          <p>沖繩剛柔流空手道協會（OGKK）香港支部，由平田師範授權，傳授正統沖繩剛柔流空手道。會訓「順道制勝」，以 5Q 概念培育全面發展的小武士。</p>
+        </div>
+        <div>
+          <h3>連結</h3>
+          <ul>
+            <li><a href="https://ogkk-hk.org/#esx-her">師承與道統</a></li>
+            <li><a href="#esx-top">宮里榮一先生紀念專頁</a></li>
+            <li><a href="https://miyazato.ogkk-hk.org/zh/">數位紀念館（中英日）</a></li>
+            <li><a href="https://ogkk-hk.org/#esx-q">5Q 概念課程</a></li>
+            <li><a href="https://ogkk-hk.org/#esx-c">課程與班別</a></li>
+            <li><a href="https://ogkk-hk.org/#esx-co">教練團隊</a></li>
+            <li><a href="https://ogkk-hk.org/#esx-dj">道場位置</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>聯絡</h3>
+          <ul>
+            <li>WhatsApp　<a href="https://wa.me/85297508696">9750 8696</a></li>
+            <li><a href="mailto:coach@ogkk-hk.org">coach@ogkk-hk.org</a></li>
+            <li><a href="https://www.facebook.com/EiShinKan.Karate.HK">Facebook</a></li>
+            <li><a href="https://www.instagram.com/eishinkan.karate.hk">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="esx-fb">© 2026 沖繩剛柔流空手道協會香港支部　榮心館　版權所有</div>
+    </div>
+  </div>
+
+</div>
+<!-- /wp:html -->

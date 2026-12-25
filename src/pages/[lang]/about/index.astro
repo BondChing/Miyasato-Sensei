@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SectionHeading from '../../../components/SectionHeading.astro';
+import { colophon } from '../../../lib/data';
+import { LOCALES, UI, tText } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/types';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+---
+
+<BaseLayout
+  locale={locale}
+  title={tText(UI.nav.about, locale)}
+  description={tText(UI.about.title, locale)}
+>
+  <section class="border-b border-sumi/10 bg-washi-deep">
+    <div class="mx-auto max-w-[1100px] px-6 sm:px-8 lg:px-10 py-14 sm:py-20 space-y-3">
+      <p class="text-[12px] tracking-[0.12em] text-stone">{tText(UI.about.eyebrow, locale)}</p>
+      <h1 class="font-display text-[34px] sm:text-[44px] font-medium leading-[1.16] text-sumi">
+        {tText(UI.about.title, locale)}
+      </h1>
+    </div>
+  </section>
+
+  <!-- PURPOSE -->
+  <section class="w-full py-14 sm:py-20 border-b border-sumi/10 bg-washi">
+    <div class="mx-auto max-w-[820px] px-6 sm:px-8 space-y-6">
+      <SectionHeading title={tText(UI.about.missionTitle, locale)} />
+      <div class="font-reading text-[15.5px] sm:text-[16.5px] leading-[1.98] text-graphite space-y-5">
+        {locale === 'zh' ? (
+          <>
+            <p>本館為紀念沖繩剛柔流空手道協會前會長、順道館創設者・宮里榮一先生（1922–1999）而建置之中英日三語數位紀念館。內容取自二〇〇一年七月二十九日發行之《宮里榮一先生三回忌追善記念誌》原書，旨在長久保存先生之武道精神、前輩追思原文與珍貴歷史影像，供全球空手道人士與後學查閱。</p>
+            <p>本館盡量尊重原書面貌：日文原文忠實收錄，人名羅馬拼音按原書印刷拼寫保留（如 Iha Kousin、Iraha Choketu、Tokeshi shinei、Muramatu Masataka 等），僅就原書欠缺之繁體中文與英文對譯部分補齊整理。依編纂範圍，原書二〇〇一年版加盟道場名錄（pp. 83–91）未納入本館。</p>
+          </>
+        ) : locale === 'ja' ? (
+          <>
+            <p>本館は、沖縄剛柔流空手道協会前会長・順道館創設者である宮里栄一先生（1922–1999）を偲び、その教えと記録を後世に伝えるために制作した日・繁・英三言語のデジタル記念館です。2001年7月29日発行『宮里栄一先生三回忌追善記念誌』を底本としています。</p>
+            <p>原書の日本語原文および欧文表記（Iha Kousin、Iraha Choketu、Tokeshi shinei、Muramatu Masataka 等）を尊重してそのまま収録し、繁體中文および英語訳を添えています。なお、2001年当時の加盟道場名簿（pp. 83–91）は本館の収録対象外としています。</p>
+          </>
+        ) : (
+          <>
+            <p>This trilingual digital memorial honors Eiichi Miyazato Sensei (1922–1999), Founder of the Jundokan and Chairman of the Okinawa Goju-ryu Karatedo Kyokai (OGKK). It digitizes the 2001 clothbound memorial volume published on July 29, 2001 so karate practitioners worldwide can read its essays and preserve its historic photographs.</p>
+            <p>In respect for the original edition, verbatim Japanese texts and exact book-printed romanizations (such as Iha Kousin, Iraha Choketu, Tokeshi shinei, and Muramatu Masataka) are preserved as printed, accompanied by Traditional Chinese and English translations. The 2001 Dojo Directory (pp. 83–91) is omitted by scope.</p>
+          </>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <!-- IMAGE PRESERVATION -->
+  <section class="w-full py-14 sm:py-20 border-b border-sumi/10 bg-washi-deep">
+    <div class="mx-auto max-w-[820px] px-6 sm:px-8 space-y-6">
+      <SectionHeading title={tText(UI.about.methodTitle, locale)} />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 font-reading text-[14.5px] leading-[1.9] text-graphite pt-2">
+        <div class="space-y-2 border-t border-sumi/18 pt-5">
+          <h3 class="font-display text-[18px] font-medium text-sumi">{locale === 'zh' ? '原始檔案保存' : locale === 'ja' ? '原稿データの保存' : 'Original Page Masters'}</h3>
+          <p>{locale === 'zh' ? '全部 75 張原始翻拍高解析度圖檔均另行完整封存，不作覆蓋，以便日後有更清晰之掃描時可替換更新。' : locale === 'ja' ? '全75葉の高解像度原稿撮影データは非破壊のまま保管し、将来の再スキャン等に備えています。' : 'All 75 original high-resolution page photographs are retained unaltered as archival masters for future rescanning.'}</p>
+        </div>
+        <div class="space-y-2 border-t border-sumi/18 pt-5">
+          <h3 class="font-display text-[18px] font-medium text-sumi">{locale === 'zh' ? '影像裁切與修復' : locale === 'ja' ? '切り出しと修復' : 'Restored Exhibition Plates'}</h3>
+          <p>{locale === 'zh' ? '每幅照片、墨寶與證書皆經個別裁切、方向與透視校正；黑白舊照去除翻拍網點與綠紫偏色，還原自然銀鹽層次，彩色墨寶則保留原紙色澤與朱印。' : locale === 'ja' ? '写真・書・賞状を一葉ずつ切り出し、傾き補正・モアレ除去・色かぶり除去を実施。揮毫の紙色と朱印は元の風合いを保っています。' : 'Each photograph, calligraphy, and certificate is individually cropped and perspective-straightened. Monochrome plates are neutralized to remove halftone color casts while keeping paper warmth and vermilion seals faithful.'}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLOPHON (#75 style) & CONTACT -->
+  <section id="colophon" class="w-full py-16 sm:py-22 bg-washi scroll-mt-20">
+    <div class="mx-auto max-w-[960px] px-6 sm:px-8 grid grid-cols-1 md:grid-cols-12 gap-12">
+      <div class="md:col-span-7 space-y-6">
+        <h2 class="font-display text-[24px] font-medium text-sumi">{tText(UI.about.colophonTitle, locale)}</h2>
+        <div class="border-y border-sumi/25 py-6">
+          <dl class="space-y-3.5 text-[14px] font-reading text-graphite">
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-6 border-b border-sumi/8 pb-2.5">
+              <dt class="text-stone shrink-0">{locale === 'zh' ? '書名' : locale === 'ja' ? '書名' : 'Title'}</dt>
+              <dd class="sm:text-right font-cjk-serif text-sumi">{tText(colophon?.title, locale) || '宮里栄一先生三回忌追善記念誌'}</dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-6 border-b border-sumi/8 pb-2.5">
+              <dt class="text-stone shrink-0">{locale === 'zh' ? '發行日期' : locale === 'ja' ? '発行日' : 'Published'}</dt>
+              <dd class="sm:text-right tabular-nums text-sumi">{tText(colophon?.publishedDateDisplay, locale) || colophon?.publishedDate || '2001-07-29'}</dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-6 border-b border-sumi/8 pb-2.5">
+              <dt class="text-stone shrink-0">{locale === 'zh' ? '發行者' : locale === 'ja' ? '発行者' : 'Publisher'}</dt>
+              <dd class="sm:text-right text-sumi">
+                {tText(colophon?.publisher?.name, locale)}
+                {colophon?.publisher?.address && <span class="block text-[12px] text-stone mt-0.5">{tText(colophon.publisher.address, locale)}</span>}
+              </dd>
+            </div>
+            {colophon?.printer?.name && (
+              <div class="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-6">
+                <dt class="text-stone shrink-0">{locale === 'zh' ? '印刷' : locale === 'ja' ? '印刷' : 'Printer'}</dt>
+                <dd class="sm:text-right text-sumi">
+                  {tText(colophon.printer.name, locale)}
+                  {colophon.printer.address && <span class="block text-[12px] text-stone mt-0.5">{tText(colophon.printer.address, locale)}</span>}
+                </dd>
+              </div>
+            )}
+          </dl>
+        </div>
+      </div>
+
+      <div class="md:col-span-5 space-y-5">
+        <h2 class="font-display text-[24px] font-medium text-sumi">{tText(UI.about.contributeTitle, locale)}</h2>
+        <p class="font-reading text-[14.5px] leading-[1.9] text-graphite">
+          {locale === 'zh'
+            ? '若您持有更清晰之原版相片或掃描檔，或能辨認團體合照中尚未標記之前輩姓名，歡迎與我們聯絡。'
+            : locale === 'ja'
+              ? 'より高精細な写真・スキャンデータをお持ちの方、また集合写真に写る方のお名前をご存知の方は、ぜひご一報ください。'
+              : 'If you hold higher-resolution original photographs or can identify unnamed elders in the group plates, please feel free to reach out.'}
+        </p>
+        <div class="space-y-2 text-[14px] pt-1">
+          <p><a href="mailto:coach@ogkk-hk.org" class="link-hairline text-sumi">coach@ogkk-hk.org</a></p>
+          <p><a href="https://www.ogkk-hk.org" target="_blank" rel="noopener noreferrer" class="link-hairline text-graphite hover:text-sumi">www.ogkk-hk.org ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

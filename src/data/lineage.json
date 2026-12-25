@@ -1,0 +1,452 @@
+{
+  "title": {
+    "ja": "沖縄剛柔流空手道協会系譜",
+    "zh": "沖繩剛柔流空手道協會系譜",
+    "en": "Lineage of the Okinawa Goju-ryu Karatedo Kyokai"
+  },
+  "sourceScan": "#60",
+  "scanImage": "/images/artifacts/lineage-scan-p60.webp",
+  "root": {
+    "heading": {
+      "ja": "那覇手の先賢－剛柔流流祖",
+      "zh": "那霸手先賢－剛柔流流祖",
+      "en": "Pioneer of Naha-te & Founder of Goju-ryu"
+    },
+    "pioneer": {
+      "nameJa": "東恩納寛量",
+      "nameZh": "東恩納寛量",
+      "romaji": "Kanryo Higaonna",
+      "years": "1853–1915/1917"
+    },
+    "founder": {
+      "nameJa": "宮城長順",
+      "nameZh": "宮城長順",
+      "romaji": "Chojun Miyagi",
+      "years": "1888–1953"
+    }
+  },
+  "firstGeneration": [
+    {
+      "id": "miyazato-eiichi",
+      "nameJa": "宮里栄一",
+      "nameZh": "宮里榮一",
+      "romaji": "Eiichi Miyazato",
+      "role": {
+        "ja": "順道館初代館長・沖縄剛柔流空手道協会初代会長",
+        "zh": "順道館初代館長・沖繩剛柔流空手道協會初代會長",
+        "en": "Founding Director of Jundokan & Founding President of OGKK"
+      },
+      "years": "1922–1999",
+      "disciplesCount": 33,
+      "disciples": [
+        {
+          "id": "bise-tomonobu",
+          "nameJa": "備瀬知信",
+          "nameZh": "備瀨知信",
+          "romaji": "Bise Tomonobu",
+          "orgRole": "相談役",
+          "children": []
+        },
+        {
+          "id": "kinjyo-seikichi",
+          "nameJa": "金城清吉",
+          "nameZh": "金城清吉",
+          "romaji": "Kinjyo Seikichi",
+          "orgRole": "相談役",
+          "children": []
+        },
+        {
+          "id": "kochi-haruo",
+          "nameJa": "幸地春雄",
+          "nameZh": "幸地春雄",
+          "romaji": "Kochi Haruo",
+          "orgRole": "相談役",
+          "children": []
+        },
+        {
+          "id": "arasaki-tsuneo",
+          "nameJa": "新崎常雄",
+          "nameZh": "新崎常雄",
+          "romaji": "Arasaki Tsuneo",
+          "orgRole": "相談役",
+          "children": []
+        },
+        {
+          "id": "hichiya-yoshio",
+          "nameJa": "比知屋義夫",
+          "nameZh": "比知屋義夫",
+          "romaji": "Hichiya Yoshio",
+          "orgRole": "副会長",
+          "children": [
+            {
+              "id": "kinjyo-tsuneo",
+              "nameJa": "金城常雄",
+              "nameZh": "金城常雄",
+              "romaji": "Kinjyo Tsuneo"
+            },
+            {
+              "id": "kanehama-masao",
+              "nameJa": "兼浜政雄",
+              "nameZh": "兼濱政雄",
+              "romaji": "Kanehama Masao",
+              "orgRole": "常任理事"
+            },
+            {
+              "id": "matayoshi-tadashi",
+              "nameJa": "又吉忠",
+              "nameZh": "又吉忠",
+              "romaji": "Matayoshi Tadashi"
+            }
+          ]
+        },
+        {
+          "id": "minei-nanko",
+          "nameJa": "嶺井南康",
+          "nameZh": "嶺井南康",
+          "romaji": "Minei Nanko",
+          "orgRole": "副会長",
+          "children": [
+            {
+              "id": "okuma-yusho",
+              "nameJa": "奥間邑昌",
+              "nameZh": "奧間邑昌",
+              "romaji": "Okuma Yusho",
+              "readingNote": "邑昌 reading unverified; printed verbatim as 奥間邑昌"
+            },
+            {
+              "id": "minei-toshimitsu",
+              "nameJa": "嶺井敏光",
+              "nameZh": "嶺井敏光",
+              "romaji": "Minei Toshimitsu"
+            }
+          ]
+        },
+        {
+          "id": "arakaki-yoshimori",
+          "nameJa": "新垣良盛",
+          "nameZh": "新垣良盛",
+          "romaji": "Arakaki Yoshimori",
+          "orgRole": "常任理事",
+          "children": [
+            {
+              "id": "takayama-tomohisa",
+              "nameJa": "高山朝久",
+              "nameZh": "高山朝久",
+              "romaji": "Takayama Tomohisa"
+            },
+            {
+              "id": "tanahara-kenichi",
+              "nameJa": "棚原憲一",
+              "nameZh": "棚原憲一",
+              "romaji": "Tanahara Kenichi"
+            }
+          ]
+        },
+        {
+          "id": "yasuda-tetsunosuke",
+          "nameJa": "安田哲之助",
+          "nameZh": "安田哲之助",
+          "romaji": "Yasuda Tetsunosuke",
+          "orgRole": "副会長",
+          "children": []
+        },
+        {
+          "id": "omine-yoshishige",
+          "nameJa": "大嶺芳重",
+          "nameZh": "大嶺芳重",
+          "romaji": "Omine Yoshishige",
+          "orgRole": "常任理事",
+          "children": []
+        },
+        {
+          "id": "suzuki-akihiko",
+          "nameJa": "鈴木昭彦",
+          "nameZh": "鈴木昭彥",
+          "romaji": "Suzuki Akihiko",
+          "orgRole": "相談役",
+          "children": [
+            {
+              "id": "asano-norimichi",
+              "nameJa": "浅野憲道",
+              "nameZh": "淺野憲道",
+              "romaji": "Asano Norimichi"
+            }
+          ]
+        },
+        {
+          "id": "teruya-koei",
+          "nameJa": "照屋幸栄",
+          "nameZh": "照屋幸榮",
+          "romaji": "Teruya Koei",
+          "orgRole": "理事長",
+          "children": []
+        },
+        {
+          "id": "iribe-shinichi",
+          "nameJa": "入部真一",
+          "nameZh": "入部真一",
+          "romaji": "Iribe Shinichi",
+          "orgRole": "常任理事",
+          "children": []
+        },
+        {
+          "id": "kinjyo-shinkichi",
+          "nameJa": "金城真吉",
+          "nameZh": "金城真吉",
+          "romaji": "Kinjyo Shinkichi",
+          "orgRole": "常任理事",
+          "children": []
+        },
+        {
+          "id": "kikukawa-masanari",
+          "nameJa": "喜久川政成",
+          "nameZh": "喜久川政成",
+          "romaji": "Kikukawa Masanari",
+          "orgRole": "常任理事",
+          "championId": "kikukawa-masanari",
+          "children": []
+        },
+        {
+          "id": "uechi-yoshio",
+          "nameJa": "上地善雄",
+          "nameZh": "上地善雄",
+          "romaji": "Uechi Yoshio",
+          "orgRole": "常任理事",
+          "children": []
+        },
+        {
+          "id": "chinen-shinzo",
+          "nameJa": "知念真三",
+          "nameZh": "知念真三",
+          "romaji": "Chinen Shinzo",
+          "orgRole": "常任理事",
+          "championId": "chinen-shinzo",
+          "children": []
+        },
+        {
+          "id": "michael-mancuso",
+          "nameJa": "マイク・マンキュウソウ",
+          "nameZh": "麥可・曼庫索（Michael Mancuso）",
+          "romaji": "Michael Mancuso",
+          "tributeId": "michael-mancuso",
+          "editorNote": {
+            "ja": "系譜（#60）では「マイク・マンキュウソウ」、追悼文（#22）では「マイク・マンキュウソ」と表記されている。",
+            "zh": "系譜圖（#60）印作「マイク・マンキュウソウ」，追悼文（#22）則印作「マイク・マンキュウソ」（Michael Mancuso）。",
+            "en": "The lineage chart (#60) prints 'マイク・マンキュウソウ', whereas his tribute page (#22) prints 'マイク・マンキュウソ' (Michael Mancuso)."
+          },
+          "children": []
+        },
+        {
+          "id": "onaga-ryoichi",
+          "nameJa": "翁長良一",
+          "nameZh": "翁長良一",
+          "romaji": "Onaga Ryoichi",
+          "orgRole": "常任理事",
+          "tributeId": "onaga-ryoichi",
+          "children": []
+        },
+        {
+          "id": "shimabukuro-kenei",
+          "nameJa": "島袋賢栄",
+          "nameZh": "島袋賢榮",
+          "romaji": "Shimabukuro Kenei",
+          "orgRole": "副理事長",
+          "children": []
+        },
+        {
+          "id": "muramatu-masataka",
+          "nameJa": "松村真孝",
+          "nameJaStandard": "村松真孝",
+          "nameZh": "村松真孝",
+          "romaji": "Muramatu Masataka",
+          "orgRole": "常任理事",
+          "tributeId": "muramatu-masataka",
+          "editorNote": {
+            "ja": "系譜（#60）では姓が「松村」（松村真孝）と誤植されているが、組織図（#62）・追悼文（#20）・写真説明（#36）では「村松真孝」（Muramatu Masataka）。",
+            "zh": "系譜圖（#60）誤將姓氏排印為「松村」（松村真孝）；組織圖（#62）、追悼文（#20）及照片說明（#36）均作「村松真孝」（Muramatu Masataka）。",
+            "en": "Scan #60 transposes the surname as '松村真孝' (Matsumura), whereas the Org Chart (#62), Tribute (#20), and photo caption (#36) all read '村松真孝' (Muramatu Masataka)."
+          },
+          "children": [
+            {
+              "id": "yabuuchi-yataro",
+              "nameJa": "藪内弥太朗",
+              "nameZh": "藪內彌太朗",
+              "romaji": "Yabuuchi Yataro"
+            },
+            {
+              "id": "mano-osamu",
+              "nameJa": "真野脩",
+              "nameZh": "真野脩",
+              "romaji": "Mano Osamu"
+            }
+          ]
+        },
+        {
+          "id": "uchima-yasuo",
+          "nameJa": "内間保夫",
+          "nameZh": "內間保夫",
+          "romaji": "Uchima Yasuo",
+          "children": []
+        },
+        {
+          "id": "kai-kuniyuki",
+          "nameJa": "甲斐国征",
+          "nameZh": "甲斐國征",
+          "romaji": "Kai Kuniyuki",
+          "children": [
+            {
+              "id": "yanai-yoshiyasu",
+              "nameJa": "柳内吉康",
+              "nameZh": "柳內吉康",
+              "romaji": "Yanai Yoshiyasu"
+            }
+          ]
+        },
+        {
+          "id": "nakamoto-kiichi",
+          "nameJa": "仲本喜一",
+          "nameZh": "仲本喜一",
+          "romaji": "Nakamoto Kiichi",
+          "orgRole": "常任理事",
+          "children": [
+            {
+              "id": "nakamoto-hideyuki",
+              "nameJa": "仲本英征",
+              "nameZh": "仲本英征",
+              "romaji": "Nakamoto Hideyuki"
+            },
+            {
+              "id": "hokama-chihiro",
+              "nameJa": "外間千博",
+              "nameZh": "外間千博",
+              "romaji": "Hokama Chihiro"
+            }
+          ]
+        },
+        {
+          "id": "yogi-yuusuke",
+          "nameJa": "與儀雄介",
+          "nameZh": "與儀雄介",
+          "romaji": "Yogi Yuusuke",
+          "tributeId": "yogi-yuusuke",
+          "children": [
+            {
+              "id": "sato-hideo",
+              "nameJa": "佐藤日出男",
+              "nameZh": "佐藤日出男",
+              "romaji": "Sato Hideo"
+            },
+            {
+              "id": "kimura-hiroshi",
+              "nameJa": "木村博",
+              "nameZh": "木村博",
+              "romaji": "Kimura Hiroshi"
+            },
+            {
+              "id": "itagaki-kunio",
+              "nameJa": "板垣邦夫",
+              "nameZh": "板垣邦夫",
+              "romaji": "Itagaki Kunio"
+            }
+          ]
+        },
+        {
+          "id": "koki-gensei",
+          "nameJa": "幸喜源成",
+          "nameZh": "幸喜源成",
+          "romaji": "Koki Gensei",
+          "orgRole": "事務局次長",
+          "children": []
+        },
+        {
+          "id": "hirata-seiei",
+          "nameJa": "平田清栄",
+          "nameZh": "平田清榮",
+          "romaji": "Hirata Seiei",
+          "orgRole": "事務局長",
+          "isHongKongLineage": true,
+          "children": []
+        },
+        {
+          "id": "nishi-ketsuzo",
+          "nameJa": "西決造",
+          "nameZh": "西決造",
+          "romaji": "Nishi Ketsuzo",
+          "children": []
+        },
+        {
+          "id": "norimoto-kyo",
+          "nameJa": "則元京",
+          "nameZh": "則元京",
+          "romaji": "Norimoto Kyo",
+          "tributeId": "norimoto-kyo",
+          "children": []
+        },
+        {
+          "id": "kanari-nobuhisa",
+          "nameJa": "可成伸敞",
+          "nameZh": "可成伸敞",
+          "romaji": "Kanari Nobuhisa",
+          "readingNote": "伸敞 reading unverified; printed verbatim as 可成伸敞",
+          "children": []
+        },
+        {
+          "id": "kakazu-fumio",
+          "nameJa": "嘉数文男",
+          "nameZh": "嘉數文男",
+          "romaji": "Kakazu Fumio",
+          "championId": "kakazu-fumio",
+          "children": []
+        },
+        {
+          "id": "ikumori-hoei",
+          "nameJa": "生盛方栄",
+          "nameZh": "生盛方榮",
+          "romaji": "Ikumori Hoei",
+          "readingNote": "方栄 reading unverified; printed verbatim as 生盛方栄",
+          "children": []
+        },
+        {
+          "id": "fujioka-toshiro",
+          "nameJa": "藤岡敏朗",
+          "nameZh": "藤岡敏朗",
+          "romaji": "Fujioka Toshiro",
+          "children": []
+        },
+        {
+          "id": "kimura-katsuji",
+          "nameJa": "木村勝治",
+          "nameZh": "木村勝治",
+          "romaji": "Kimura Katsuji",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "iha-kousin",
+      "nameJa": "伊波康進",
+      "nameZh": "伊波康進",
+      "romaji": "Iha Kousin",
+      "tributeId": "iha-kousin",
+      "orgRole": "会長",
+      "role": {
+        "ja": "沖縄剛柔流空手道協会初代副会長・二代目会長（2000年2月就任）",
+        "zh": "沖繩剛柔流空手道協會初代副會長・第二代會長（2000年2月就任）",
+        "en": "Founding Vice President & 2nd President of OGKK (elected Feb 2000)"
+      },
+      "birthDate": "1925-11-24",
+      "disciplesCount": 0,
+      "disciples": []
+    }
+  ],
+  "totals": {
+    "secondGenerationUnderMiyazato": 33,
+    "thirdGenerationBranches": 8,
+    "thirdGenerationTotal": 16
+  },
+  "editorNote": {
+    "ja": "2001年刊『宮里栄一先生三回忌追善記念誌』の系譜（#60）を原図の通り収録。全漢字は高解像度原画像で照合済み。「松村真孝」（→村松真孝）、「マイク・マンキュウソウ」（→#22表記はマンキュウソ）の表記ゆれを注記。",
+    "zh": "本系譜依2001年紀念誌原圖（#60）完整收錄，全部漢字均已放大原掃描圖逐一核對；並註明「松村真孝」（實為村松真孝）、「マイク・マンキュウソウ」（#22作マンキュウソ）等印刷異文。個別罕見人名讀音採慣用拼寫並附註。",
+    "en": "Transcribed directly from the lineage diagram in the 2001 memorial volume (scan #60), with every vertical third-generation column verified against high-resolution crops. Noted print variants include '松村真孝' (for '村松真孝', Muramatu Masataka) and 'マイク・マンキュウソウ' (versus 'マンキュウソ' on p. 20). Standard romanizations are supplied for disciples without printed English names."
+  }
+}

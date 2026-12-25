@@ -1,0 +1,278 @@
+{
+  "title": {
+    "ja": "全国大会活躍の記録",
+    "zh": "全國大會活躍紀錄",
+    "en": "National & International Tournament Records"
+  },
+  "sourceScans": ["#63", "#64", "#65"],
+  "adults": {
+    "heading": {
+      "ja": "1. 成年の部（三位以上）",
+      "zh": "1. 成年組（前三名）",
+      "en": "1. Adult Division (Top Three Finishes)"
+    },
+    "athletes": [
+      {
+        "id": "chinen-shinzo",
+        "nameJa": "知念真三",
+        "nameZh": "知念真三",
+        "romaji": "Chinen Shinzo",
+        "profilePrinted": {
+          "ja": "1946年12月生・教士八段",
+          "zh": "1946年12月生・教士八段",
+          "en": "Born Dec 1946 · Kyoshi 8th Dan"
+        },
+        "portrait": "/images/portraits/champ-chinen-shinzo.webp",
+        "sourceScan": "#63",
+        "achievements": [
+          {
+            "category": { "ja": "世界空手道連合公認国際審判員", "zh": "世界空手道聯盟公認國際裁判", "en": "WUKO Certified International Referee" },
+            "records": [
+              { "date": "1988-10", "ja": "1988年10月（昭和63年・エジプト）", "zh": "1988年10月（昭和63年・埃及）", "en": "October 1988 (Showa 63 · Egypt)" }
+            ]
+          },
+          {
+            "category": { "ja": "国際空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "國際空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "International Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1987-03", "ja": "1987年3月 第1回（昭和62年・シンガポール） 型 準優勝", "zh": "1987年3月 第1屆（昭和62年・新加坡） 型 亞軍", "en": "March 1987 · 1st (Showa 62 · Singapore) · Kata · Runner-up" },
+              { "date": "1988-08", "ja": "1988年8月 第2回（昭和63年・香港） 型 優勝", "zh": "1988年8月 第2屆（昭和63年・香港） 型 冠軍", "en": "August 1988 · 2nd (Showa 63 · Hong Kong) · Kata · Champion" }
+            ]
+          },
+          {
+            "category": { "ja": "全国空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "全國空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "All-Japan Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1983-08", "ja": "1983年8月（昭和58年・沖縄県） 型 優勝", "zh": "1983年8月（昭和58年・沖繩縣） 型 冠軍", "en": "August 1983 (Showa 58 · Okinawa) · Kata · Champion" },
+              { "date": "1984-07", "ja": "1984年7月（昭和59年・京都府） 型 準優勝", "zh": "1984年7月（昭和59年・京都府） 型 亞軍", "en": "July 1984 (Showa 59 · Kyoto) · Kata · Runner-up" },
+              { "date": "1985-08", "ja": "1985年8月（昭和60年・宮城県） 型 準優勝", "zh": "1985年8月（昭和60年・宮城縣） 型 亞軍", "en": "August 1985 (Showa 60 · Miyagi) · Kata · Runner-up" },
+              { "date": "1986-08", "ja": "1986年8月（昭和61年・東京都） 型 準優勝", "zh": "1986年8月（昭和61年・東京都） 型 亞軍", "en": "August 1986 (Showa 61 · Tokyo) · Kata · Runner-up" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kikukawa-masanari",
+        "nameJa": "喜久川政成",
+        "nameZh": "喜久川政成",
+        "romaji": "Kikukawa Masanari",
+        "profilePrinted": {
+          "ja": "1946年2月生・教士八段",
+          "zh": "1946年2月生・教士八段",
+          "en": "Born Feb 1946 · Kyoshi 8th Dan"
+        },
+        "portrait": "/images/portraits/champ-kikukawa-masanari.webp",
+        "sourceScan": "#63",
+        "achievements": [
+          {
+            "category": { "ja": "国民体育大会", "zh": "國民體育大會（國體）", "en": "National Sports Festival of Japan (Kokutai)" },
+            "records": [
+              { "date": "1983", "ja": "1983年 第38回（昭和58年・群馬県） 型 3位", "zh": "1983年 第38屆（昭和58年・群馬縣） 型 季軍", "en": "1983 · 38th (Showa 58 · Gunma) · Kata · 3rd Place" },
+              { "date": "1984", "ja": "1984年 第39回（昭和59年・奈良県） 型 準優勝", "zh": "1984年 第39屆（昭和59年・奈良縣） 型 亞軍", "en": "1984 · 39th (Showa 59 · Nara) · Kata · Runner-up" },
+              { "date": "1986", "ja": "1986年 第41回（昭和61年・山梨県） 型 3位", "zh": "1986年 第41屆（昭和61年・山梨縣） 型 季軍", "en": "1986 · 41st (Showa 61 · Yamanashi) · Kata · 3rd Place" },
+              { "date": "1987", "ja": "1987年 第42回（昭和62年・沖縄県） 型 優勝", "zh": "1987年 第42屆（昭和62年・沖繩縣） 型 冠軍", "en": "1987 · 42nd (Showa 62 · Okinawa) · Kata · Champion" },
+              { "date": "1988", "ja": "1988年 第43回（昭和63年・京都府） 型 準優勝", "zh": "1988年 第43屆（昭和63年・京都府） 型 亞軍", "en": "1988 · 43rd (Showa 63 · Kyoto) · Kata · Runner-up" }
+            ]
+          },
+          {
+            "category": { "ja": "国際空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "國際空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "International Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1987-03", "ja": "第1回 1987年3月（昭和62年・シンガポール） 型の部 優勝", "zh": "第1屆 1987年3月（昭和62年・新加坡） 型項目 冠軍", "en": "1st · March 1987 (Showa 62 · Singapore) · Kata · Champion" }
+            ]
+          },
+          {
+            "category": { "ja": "全国空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "全國空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "All-Japan Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1985-08", "ja": "1985年8月（昭和60年・宮城県） 型の部 優勝", "zh": "1985年8月（昭和60年・宮城縣） 型項目 冠軍", "en": "August 1985 (Showa 60 · Miyagi) · Kata · Champion" },
+              { "date": "1986-08", "ja": "1986年8月（昭和61年・東京都） 型の部 優勝", "zh": "1986年8月（昭和61年・東京都） 型項目 冠軍", "en": "August 1986 (Showa 61 · Tokyo) · Kata · Champion" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kakazu-fumio",
+        "nameJa": "嘉数文男",
+        "nameZh": "嘉數文男",
+        "romaji": "Kakazu Fumio",
+        "profilePrinted": {
+          "ja": "1893年10月生・六段",
+          "zh": "1893年10月生・六段（原書誤植，請見勘誤註記）",
+          "en": "Born Oct 1893 · 6th Dan (printed typo; see note)"
+        },
+        "portrait": "/images/portraits/champ-kakazu-fumio.webp",
+        "sourceScan": "#64",
+        "editorNote": {
+          "ja": "原書p.64（#64）では「1893年10月生」と印刷されているが、公式記録では1983〜2018年まで競技活躍が確認されており明らかな誤植。正確な生年は公開史料では未確認。",
+          "zh": "原書第64頁印作「1893年10月生」，惟全日本剛柔會官方紀錄顯示其1983年至2018年間均持續參賽獲獎（1988、1989年型冠軍），顯屬排印誤植；正確出生年份暫未獲公開史料證實，詳見勘誤表。",
+          "en": "Scan #64 prints 'Born Oct 1893', an impossible typesetting error: official JKF Gojukai and Okinawa tournament records confirm he competed actively from 1983 through 2018 (including 1988 & 1989 National Kata Championships). His exact birth year remains unverified."
+        },
+        "achievements": [
+          {
+            "category": { "ja": "全国空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "全國空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "All-Japan Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1988-08", "ja": "1988年8月 第14回（昭和63年・大阪府） 型の部 優勝", "zh": "1988年8月 第14屆（昭和63年・大阪府） 型項目 冠軍", "en": "August 1988 · 14th (Showa 63 · Osaka) · Kata · Champion" },
+              { "date": "1989-08", "ja": "1989年8月 第15回（平成元年・香川県） 型の部 優勝", "zh": "1989年8月 第15屆（平成元年・香川縣） 型項目 冠軍", "en": "August 1989 · 15th (Heisei 1 · Kagawa) · Kata · Champion" }
+            ]
+          },
+          {
+            "category": { "ja": "国際空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "國際空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "International Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1989-03", "ja": "1989年3月 第3回（平成元年・シンガポール） 型の部 優勝", "zh": "1989年3月 第3屆（平成元年・新加坡） 型項目 冠軍", "en": "March 1989 · 3rd (Heisei 1 · Singapore) · Kata · Champion" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "yogi-jitsukatsu",
+        "nameJa": "与儀実勝",
+        "nameZh": "與儀實勝",
+        "romaji": "Yogi Jitsukatsu",
+        "profilePrinted": {
+          "ja": "1969年7月生・参段",
+          "zh": "1969年7月生・參段",
+          "en": "Born Jul 1969 · 3rd Dan"
+        },
+        "portrait": "/images/portraits/champ-yogi-jitsukatsu.webp",
+        "sourceScan": "#64",
+        "editorNote": {
+          "ja": "原書p.64は1992年・第18回全日本空手道連盟剛柔会全国大会の成績を「優勝」と記しているが、剛柔会公式記録（rec2.html）では「2位」（優勝は宮城県・阿部選手）となっている（1990年優勝は一致）。",
+          "zh": "原書第64頁將1992年第18屆JKF剛柔會全國大會成績載為「優勝（冠軍）」，惟剛柔會官方紀錄顯示為「亞軍（2位）」（1990年冠軍紀錄吻合），詳見勘誤表。",
+          "en": "Note: Scan #64 lists his 1992 18th JKF Gojukai National Championship kata result as Champion ('優勝'), whereas the official JKF Gojukai record lists him as Runner-up (2nd place) behind Yoshiki Abe (Miyagi). His 1990 title is confirmed."
+        },
+        "achievements": [
+          {
+            "category": { "ja": "全日本学生空手道選手権大会", "zh": "全日本學生空手道選手權大會", "en": "All-Japan Intercollegiate Karatedo Championships" },
+            "records": [
+              { "date": "1989", "ja": "1989年（平成元年） 型の部 優勝", "zh": "1989年（平成元年） 型項目 冠軍", "en": "1989 (Heisei 1) · Kata · Champion" },
+              { "date": "1990", "ja": "1990年（平成2年） 型の部 優勝", "zh": "1990年（平成2年） 型項目 冠軍", "en": "1990 (Heisei 2) · Kata · Champion" },
+              { "date": "1991", "ja": "1991年（平成3年） 型の部 優勝", "zh": "1991年（平成3年） 型項目 冠軍", "en": "1991 (Heisei 3) · Kata · Champion" }
+            ]
+          },
+          {
+            "category": { "ja": "国民体育大会", "zh": "國民體育大會（國體）", "en": "National Sports Festival of Japan (Kokutai)" },
+            "records": [
+              { "date": "1991", "ja": "1991年 第46回（平成3年・石川県） 型 3位", "zh": "1991年 第46屆（平成3年・石川縣） 型 季軍", "en": "1991 · 46th (Heisei 3 · Ishikawa) · Kata · 3rd Place" }
+            ]
+          },
+          {
+            "category": { "ja": "全国空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "全國空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "All-Japan Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1990-08", "ja": "1990年8月 第16回（平成2年・福岡県） 型の部 優勝", "zh": "1990年8月 第16屆（平成2年・福岡縣） 型項目 冠軍", "en": "August 1990 · 16th (Heisei 2 · Fukuoka) · Kata · Champion" },
+              { "date": "1992-08", "ja": "1992年8月 第18回（平成4年・東京都） 型の部 優勝", "zh": "1992年8月 第18屆（平成4年・東京都） 型項目 冠軍", "en": "August 1992 · 18th (Heisei 4 · Tokyo) · Kata · Champion" },
+              { "date": "1998-08", "ja": "1998年8月（平成10年・沖縄県） 型の部 準優勝", "zh": "1998年8月（平成10年・沖繩縣） 型項目 亞軍", "en": "August 1998 (Heisei 10 · Okinawa) · Kata · Runner-up" }
+            ]
+          },
+          {
+            "category": { "ja": "JKF剛柔会カナダスティーブストン大会", "zh": "JKF剛柔會加拿大史蒂夫斯頓大會", "en": "JKF Gojukai Steveston Tournament (Canada)" },
+            "records": [
+              { "date": "1992", "ja": "1992年（平成4年・カナダ） 型の部 優勝", "zh": "1992年（平成4年・加拿大） 型項目 冠軍", "en": "1992 (Heisei 4 · Canada) · Kata · Champion" }
+            ]
+          },
+          {
+            "category": { "ja": "沖縄空手古武道世界大会", "zh": "沖繩空手古武道世界大會", "en": "Okinawa Karate and Kobudo World Tournament" },
+            "records": [
+              { "date": "1997", "ja": "1997年（平成9年・沖縄県） 型の部 優勝", "zh": "1997年（平成9年・沖繩縣） 型項目 冠軍", "en": "1997 (Heisei 9 · Okinawa) · Kata · Champion" }
+            ]
+          },
+          {
+            "category": { "ja": "国際空手道選手権大会（全日本空手道連盟剛柔会）", "zh": "國際空手道選手權大會（全日本空手道聯盟剛柔會）", "en": "International Karatedo Championships (JKF Gojukai)" },
+            "records": [
+              { "date": "1995", "ja": "1995年（平成7年・ニュージーランド） 型の部 優勝", "zh": "1995年（平成7年・紐西蘭） 型項目 冠軍", "en": "1995 (Heisei 7 · New Zealand) · Kata · Champion" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "youth": {
+    "heading": {
+      "ja": "2. 少年以下の部",
+      "zh": "2. 少年以下組",
+      "en": "2. Youth & Junior Divisions"
+    },
+    "subheading": {
+      "ja": "全国空手道選手権大会（全日本空手道連盟剛柔会） 優勝者",
+      "zh": "全國空手道選手權大會（全日本空手道聯盟剛柔會） 冠軍得主",
+      "en": "Champions — All-Japan Karatedo Championships (JKF Gojukai)"
+    },
+    "athletes": [
+      {
+        "id": "uechi-keno",
+        "nameJa": "上地拳王",
+        "nameZh": "上地拳王",
+        "romaji": "Uechi Keno",
+        "birthPrinted": { "ja": "1974年3月生", "zh": "1974年3月生", "en": "Born Mar 1974" },
+        "records": [
+          { "date": "1991-08", "ja": "1991年8月（平成3年・宮城県） 少年男子 個人 型", "zh": "1991年8月（平成3年・宮城縣） 少年男子 個人 型", "en": "August 1991 (Heisei 3 · Miyagi) · Junior Boys Individual Kata" }
+        ]
+      },
+      {
+        "id": "toyokawa-yoshiharu",
+        "nameJa": "豊川善春",
+        "nameZh": "豐川善春",
+        "romaji": "Toyokawa Yoshiharu",
+        "birthPrinted": { "ja": "1979年10月生", "zh": "1979年10月生", "en": "Born Oct 1979" },
+        "editorNote": {
+          "ja": "原書p.65（#65）では2件目を「1987年8月（平成9年・宮城県）」と印刷しているが、平成9年は1997年であり誤植である（1996年長崎大会に続く連覇）。",
+          "zh": "原書第65頁第二項印為「1987年8月（平成9年・宮城縣）」，平成9年實為1997年，屬「1997」誤排為「1987」之誤植。",
+          "en": "Scan #65 prints the second victory as '1987年8月（平成9年・宮城県）'. Heisei 9 is 1997 (not 1987), making '1987' a clear typo for '1997'."
+        },
+        "records": [
+          { "date": "1996-08", "ja": "1996年8月（平成8年・長崎県） 少年男子 個人 型", "zh": "1996年8月（平成8年・長崎縣） 少年男子 個人 型", "en": "August 1996 (Heisei 8 · Nagasaki) · Junior Boys Individual Kata" },
+          { "date": "1987-08", "correctedDate": "1997-08", "ja": "1987年8月（平成9年・宮城県） 少年男子 個人 型", "zh": "1987年8月（平成9年・宮城縣；實為1997年） 少年男子 個人 型", "en": "August 1987 [typo for 1997] (Heisei 9 · Miyagi) · Junior Boys Individual Kata" }
+        ]
+      },
+      {
+        "id": "morioka-chotoratake",
+        "nameJa": "守岡長寅竹",
+        "nameZh": "守岡長寅竹",
+        "romaji": "Morioka Chotoratake",
+        "birthPrinted": { "ja": "1980年12月生", "zh": "1980年12月生", "en": "Born Dec 1980" },
+        "records": [
+          { "date": "1995-08", "ja": "1995年8月（平成7年・香川県） 中学生 個人 型", "zh": "1995年8月（平成7年・香川縣） 國中生 個人 型", "en": "August 1995 (Heisei 7 · Kagawa) · Junior High Individual Kata" }
+        ]
+      },
+      {
+        "id": "morioka-jin",
+        "nameJa": "守岡人",
+        "nameZh": "守岡人",
+        "romaji": "Morioka Jin",
+        "birthPrinted": { "ja": "1982年3月生", "zh": "1982年3月生", "en": "Born Mar 1982" },
+        "records": [
+          { "date": "1996-08", "ja": "1996年8月（平成8年・長崎県） 中学生 個人 型", "zh": "1996年8月（平成8年・長崎縣） 國中生 個人 型", "en": "August 1996 (Heisei 8 · Nagasaki) · Junior High Individual Kata" }
+        ]
+      },
+      {
+        "id": "shimoji-takeshi",
+        "nameJa": "下地武",
+        "nameZh": "下地武",
+        "romaji": "Shimoji Takeshi",
+        "birthPrinted": { "ja": "1983年10月生", "zh": "1983年10月生", "en": "Born Oct 1983" },
+        "records": [
+          { "date": "1999-08", "ja": "1999年8月（平成11年・東京都） 少年男子 個人 型", "zh": "1999年8月（平成11年・東京都） 少年男子 個人 型", "en": "August 1999 (Heisei 11 · Tokyo) · Junior Boys Individual Kata" },
+          { "date": "2000-08", "ja": "2000年8月（平成12年・宮城県） 少年男子 個人 型", "zh": "2000年8月（平成12年・宮城縣） 少年男子 個人 型", "en": "August 2000 (Heisei 12 · Miyagi) · Junior Boys Individual Kata" }
+        ]
+      },
+      {
+        "id": "morioka-yoshinori",
+        "nameJa": "守岡義紀",
+        "nameZh": "守岡義紀",
+        "romaji": "Morioka Yoshinori",
+        "birthPrinted": { "ja": "1984年6月生", "zh": "1984年6月生", "en": "Born Jun 1984" },
+        "records": [
+          { "date": "1999-08", "ja": "1999年8月（平成11年・東京都） 中学生 個人 型", "zh": "1999年8月（平成11年・東京都） 國中生 個人 型", "en": "August 1999 (Heisei 11 · Tokyo) · Junior High Individual Kata" }
+        ]
+      },
+      {
+        "id": "uezato-shuhei",
+        "nameJa": "上里周平",
+        "nameZh": "上里周平",
+        "romaji": "Uezato Shuhei",
+        "birthPrinted": { "ja": "1987年6月生", "zh": "1987年6月生", "en": "Born Jun 1987" },
+        "records": [
+          { "date": "1995-08", "ja": "1995年8月（平成7年・香川県） 小学低学年 個人 型", "zh": "1995年8月（平成7年・香川縣） 國小低年級 個人 型", "en": "August 1995 (Heisei 7 · Kagawa) · Lower Elementary Individual Kata" },
+          { "date": "1998-08", "ja": "1998年8月（平成10年・沖縄県） 小学男子（5・6年生） 個人 型", "zh": "1998年8月（平成10年・沖繩縣） 國小男子（5・6年級） 個人 型", "en": "August 1998 (Heisei 10 · Okinawa) · Elementary Boys (Grades 5–6) Individual Kata" },
+          { "date": "2000-08", "ja": "2000年8月（平成12年・宮城県） 中学生 個人 型", "zh": "2000年8月（平成12年・宮城縣） 國中生 個人 型", "en": "August 2000 (Heisei 12 · Miyagi) · Junior High Individual Kata" }
+        ]
+      }
+    ]
+  }
+}

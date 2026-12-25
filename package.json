@@ -1,0 +1,23 @@
+{
+  "name": "miyazato-eiichi-memorial",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trilingual digital memorial museum for Hanshi Eiichi Miyazato (1922–1999) — Okinawa Goju-ryu Karatedo Kyokai (OGKK)",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "@tailwindcss/vite": "^4.0.0",
+    "astro": "^5.1.0",
+    "tailwindcss": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

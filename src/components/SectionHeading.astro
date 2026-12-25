@@ -1,0 +1,29 @@
+---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  subtitle?: string;
+  align?: 'left' | 'center';
+  theme?: 'light' | 'dark';
+}
+
+const { eyebrow, title, subtitle, align = 'left', theme = 'light' } = Astro.props;
+const centered = align === 'center';
+const dark = theme === 'dark';
+---
+
+<div class:list={['space-y-2.5', centered ? 'text-center mx-auto max-w-2xl' : 'max-w-3xl']}>
+  {eyebrow && (
+    <p class:list={['text-[12px] tracking-[0.06em] tabular-nums', dark ? 'text-washi/60' : 'text-stone']}>
+      {eyebrow}
+    </p>
+  )}
+  <h2 class:list={['font-display text-[26px] sm:text-[32px] lg:text-[36px] font-medium leading-[1.22] tracking-[0.02em]', dark ? 'text-washi' : 'text-sumi']}>
+    {title}
+  </h2>
+  {subtitle && (
+    <p class:list={['font-reading text-[15px] leading-[1.82] pt-1', dark ? 'text-washi/75' : 'text-graphite']}>
+      {subtitle}
+    </p>
+  )}
+</div>

@@ -1,0 +1,335 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BeforeAfterSlider from '../../components/BeforeAfterSlider.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import ZoomLightbox from '../../components/ZoomLightbox.astro';
+import { getComparePairs, getPhotoById, colophon } from '../../lib/data';
+import { LOCALES, UI, localeUrl, tText } from '../../lib/i18n';
+import type { Locale } from '../../lib/types';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+const comparePairs = getComparePairs();
+const kumite1949 = getPhotoById('ch2-1949-01-kumite-miyagi');
+
+const calligraphyTriptych = [
+  { id: 'ho-goju-donto', label: { zh: '法剛柔呑吐', en: 'Ho Goju Donto', ja: '法剛柔呑吐' }, img: '/images/calligraphy/ho-goju-donto.webp' },
+  { id: 'kenkyo', label: { zh: '謙虛', en: 'Kenkyo', ja: '謙虚' }, img: '/images/calligraphy/kenkyo.webp' },
+  { id: 'kyudo-mugen', label: { zh: '究道無限', en: 'Kyudo Mugen', ja: '究道無限' }, img: '/images/calligraphy/kyudo-mugen.webp' },
+];
+
+const tocItems = [
+  {
+    num: '01',
+    href: localeUrl(locale, 'master'),
+    title: UI.nav.master,
+    pages: 'pp. 23–30',
+    desc: {
+      zh: '1922–1999 生平年表、段位要職、墨寶匾額與八件表彰證書。',
+      en: 'Chronology (1922–1999), ranks & offices, calligraphy plaques, and eight certificates.',
+      ja: '1922–1999年の歩み、段位・役職、揮毫扁額、八点の賞状・表彰。',
+    },
+  },
+  {
+    num: '02',
+    href: localeUrl(locale, 'tributes'),
+    title: UI.nav.tributes,
+    pages: 'pp. 9, 13–22',
+    desc: {
+      zh: '《發刊之辭》及十篇遺族、友人與門弟之追悼文（附日文原文對照）。',
+      en: 'Opening preface and ten verbatim Japanese memorial essays with translations.',
+      ja: '『発刊の辞』および遺族・盟友・門弟十名による追悼文全文。',
+    },
+  },
+  {
+    num: '03',
+    href: localeUrl(locale, 'archive'),
+    title: UI.nav.archive,
+    pages: 'pp. 31–49',
+    desc: {
+      zh: '修復後之歷史影像、家庭與警察學校留影、大合照及文物（支援縮放檢視）。',
+      en: 'Restored archival photographs, dojo plates, and zoomable group portraits.',
+      ja: '修復された歴史写真、道場資料、拡大閲覧対応の集合写真。',
+    },
+  },
+  {
+    num: '04',
+    href: localeUrl(locale, 'heritage'),
+    title: UI.nav.heritage,
+    pages: 'pp. 51–65',
+    desc: {
+      zh: '剛柔流歷史與協會沿革、道場訓與型、系譜圖、2001組織圖及全國大會紀錄。',
+      en: 'Goju-ryu & OGKK history, Dojo Kun, interactive lineage tree, org chart, and records.',
+      ja: '剛柔流と協会の沿革、道場訓と形、系譜図、組織図、全国大会の記録。',
+    },
+  },
+  {
+    num: '05',
+    href: localeUrl(locale, 'teachings'),
+    title: UI.nav.teachings,
+    pages: 'pp. 65–79',
+    desc: {
+      zh: '一九七八年著作《沖繩傳剛柔流空手道》五篇論述：修行、競技、服裝、禮與三戰。',
+      en: 'Five essays from Okinawa-den Goju-ryu Karatedo (1978): Training, Sport, Wear, Rei, and Sanchin.',
+      ja: '1978年刊『沖縄伝剛柔流空手道』より収録された五篇の論考。',
+    },
+  },
+];
+
+const kumitePayload = JSON.stringify({
+  id: 'ch2-1949-01-kumite-miyagi',
+  src: kumite1949?.src || '/images/archive/ch2-1949-01-kumite-miyagi.webp',
+  title: tText(kumite1949?.title || UI.home.spread1949Title, locale),
+  date: tText(kumite1949?.dateDisplay || { zh: '1949年', en: '1949', ja: '1949年' }, locale),
+  bookPage: kumite1949?.bookPage || '55',
+  caption: tText(kumite1949?.caption || UI.home.spread1949Body, locale),
+  originalCaptionJa: kumite1949?.originalCaptionJa || '',
+  location: tText(kumite1949?.location, locale),
+  people: kumite1949?.people || [],
+  restorationNote: kumite1949?.restorationNote || '',
+});
+---
+
+<BaseLayout locale={locale}>
+  <!-- HERO: Calm asymmetrical gallery spread (zero watermark / floating cover / ornament clutter) -->
+  <section class="w-full border-b border-sumi/10 bg-washi">
+    <div class="mx-auto max-w-[1360px] px-6 sm:px-8 lg:px-10 py-14 sm:py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="lg:col-span-6 space-y-6">
+          <p class="text-[12px] tracking-[0.12em] text-stone tabular-nums">
+            {tText(UI.home.eyebrow, locale)}
+          </p>
+
+          <h1 class="font-display text-[36px] sm:text-[48px] xl:text-[54px] font-medium leading-[1.16] tracking-[0.02em] text-sumi">
+            {locale === 'zh' ? (
+              <>
+                宮里榮一先生<br />數位紀念館
+              </>
+            ) : locale === 'ja' ? (
+              <>
+                宮里栄一先生<br />デジタル記念館
+              </>
+            ) : (
+              <>
+                Eiichi Miyazato<br />Digital Memorial
+              </>
+            )}
+          </h1>
+
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] text-graphite tabular-nums">
+            <span class="whitespace-nowrap">1922–1999</span>
+            <span class="text-sumi/30" aria-hidden="true">·</span>
+            <span class="whitespace-nowrap">{locale === 'en' ? 'Hanshi 10th Dan · Founder of Jundokan' : '範士十段・順道館創設者'}</span>
+          </div>
+
+          <p class="font-reading text-[15.5px] sm:text-[16.5px] leading-[1.95] text-graphite max-w-xl">
+            {tText(UI.home.heroLead, locale)}
+          </p>
+
+          <div class="flex flex-wrap items-center gap-6 pt-3 text-[14px]">
+            <a
+              href={localeUrl(locale, 'archive')}
+              class="inline-flex items-center gap-2 bg-indigo px-6 py-3 text-washi transition-colors hover:bg-indigo-deep"
+            >
+              <span>{tText(UI.home.enterArchive, locale)}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href={localeUrl(locale, 'master')}
+              class="link-hairline text-sumi"
+            >
+              <span>{tText(UI.home.readBiography, locale)}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Clean upright 1972 portrait resting directly on the gallery wall -->
+        <div class="lg:col-span-6 flex justify-center lg:justify-end">
+          <figure class="w-full max-w-[440px]">
+            <div class="museum-frame bg-washi-deep aspect-[4/5] overflow-hidden">
+              <img
+                src="/images/hero/miyazato-1972-portrait.webp"
+                alt={locale === 'en' ? 'Master Eiichi Miyazato beside the Jundokan sign, 1972' : '宮里栄一先生 1972年 順道館'}
+                class="h-full w-full object-cover object-top"
+                loading="eager"
+              />
+            </div>
+            <figcaption class="pt-3 flex items-baseline justify-between gap-4 text-[12px] text-stone tabular-nums">
+              <span>{locale === 'zh' ? '1972年・順道館前（五十歲）' : locale === 'ja' ? '1972年・順道館前にて（50歳）' : 'Outside Jundokan, 1972 (age 50)'}</span>
+              <span>p. 07</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1949 MASTER-DISCIPLE SPREAD (Flat matte cloth indigo, zero glow/pills) -->
+  <section class="bg-indigo w-full text-washi">
+    <div class="mx-auto max-w-[1360px] px-6 sm:px-8 lg:px-10 py-16 sm:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div class="lg:col-span-6 reveal flex justify-center">
+          <button
+            type="button"
+            data-lightbox-item={kumitePayload}
+            class="group block w-full max-w-[430px] text-left cursor-zoom-in"
+          >
+            <div class="bg-indigo-deep p-2 border border-washi/12">
+              <img
+                src="/images/archive/ch2-1949-01-kumite-miyagi.webp"
+                alt={tText(UI.home.spread1949Title, locale)}
+                class="w-full h-auto block"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <p class="pt-3 text-[12px] text-washi/55 group-hover:text-washi/85 transition-colors flex items-center justify-between">
+              <span>{locale === 'zh' ? '宮城長順先生との組手（1949年）' : locale === 'ja' ? '宮城長順先生との組手（1949年）' : 'Kumite with Chojun Miyagi, 1949'}</span>
+              <span>{tText(UI.home.inspectPhoto, locale)} +</span>
+            </p>
+          </button>
+        </div>
+
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <p class="text-[12px] tracking-[0.12em] text-washi/55 tabular-nums">
+            {tText(UI.home.spread1949Eyebrow, locale)}
+          </p>
+          <h2 class="font-display text-[28px] sm:text-[36px] font-medium leading-[1.2] text-washi">
+            {tText(UI.home.spread1949Title, locale)}
+          </h2>
+          <p class="font-reading text-[15.5px] leading-[1.9] text-washi/78 max-w-lg">
+            {tText(UI.home.spread1949Body, locale)}
+          </p>
+          <blockquote class="border-l border-washi/30 pl-5 py-1 space-y-1.5">
+            <p class="font-cjk-serif text-[16px] tracking-[0.04em] text-washi/95">
+              「法剛柔呑吐・人に打たれず人打たず、事なきを基とするなり」
+            </p>
+            <footer class="text-[12px] text-washi/55">
+              {locale === 'en' ? 'Chojun Miyagi, Founder of Goju-ryu' : '剛柔流開祖・宮城長順先生 遺訓'}
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINTED-BOOK TABLE OF CONTENTS (目次) -->
+  <section class="w-full bg-washi py-18 sm:py-24 border-b border-sumi/10">
+    <div class="mx-auto max-w-[1100px] px-6 sm:px-8 lg:px-10 space-y-10">
+      <div class="reveal">
+        <SectionHeading
+          eyebrow={tText(UI.home.chaptersEyebrow, locale)}
+          title={tText(UI.home.chaptersTitle, locale)}
+        />
+      </div>
+
+      <ol class="border-t border-sumi/15 divide-y divide-sumi/12 reveal">
+        {tocItems.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline py-6 sm:py-7 transition-colors hover:bg-washi-deep/55 px-2 -mx-2"
+            >
+              <span class="md:col-span-1 text-[13px] text-stone tabular-nums font-en-display">
+                {item.num}
+              </span>
+              <span class="md:col-span-3 font-display text-[21px] sm:text-[23px] font-medium text-sumi group-hover:text-vermilion transition-colors">
+                {tText(item.title, locale)}
+              </span>
+              <span class="md:col-span-6 font-reading text-[14.5px] leading-relaxed text-graphite">
+                {tText(item.desc, locale)}
+              </span>
+              <span class="md:col-span-2 flex md:justify-end items-center gap-3 text-[12px] text-stone tabular-nums">
+                <span>{item.pages}</span>
+                <span class="text-sumi/45 group-hover:text-vermilion group-hover:translate-x-0.5 transition-all" aria-hidden="true">→</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- CALLIGRAPHY TRIPTYCH: Frameless gallery plates on subtle rice paper -->
+  <section class="w-full bg-washi-deep py-16 sm:py-22 border-b border-sumi/10">
+    <div class="mx-auto max-w-[1360px] px-6 sm:px-8 lg:px-10 space-y-10">
+      <div class="flex flex-wrap items-end justify-between gap-4 reveal">
+        <SectionHeading
+          eyebrow={locale === 'zh' ? '卷首揮毫（1993年）' : locale === 'ja' ? '巻頭揮毫（1993年）' : 'Opening Brushwork (1993)'}
+          title={locale === 'zh' ? '三幅紀念誌墨寶' : locale === 'ja' ? '三幅の墨蹟' : 'Three Opening Calligraphies'}
+        />
+        <a href={`${localeUrl(locale, 'master')}#calligraphy`} class="link-hairline text-[13px] text-graphite hover:text-sumi shrink-0">
+          <span>{tText(UI.common.viewAll, locale)}</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 lg:gap-10">
+        {calligraphyTriptych.map((item) => (
+          <a
+            href={`${localeUrl(locale, 'master')}#calligraphy`}
+            class="group reveal block space-y-3"
+          >
+            <div class="aspect-square bg-[#EDE7D9] flex items-center justify-center p-3 border border-sumi/8">
+              <img
+                src={item.img}
+                alt={tText(item.label, locale)}
+                class="max-h-full max-w-full object-contain transition-opacity duration-300 group-hover:opacity-90"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <p class="font-cjk-serif text-[15px] tracking-[0.14em] text-sumi group-hover:text-vermilion transition-colors">
+              {tText(item.label, locale)}
+            </p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE / AFTER RESTORATION SHOWCASE -->
+  <section class="w-full bg-washi py-18 sm:py-24 border-b border-sumi/10">
+    <div class="mx-auto max-w-[1100px] px-6 sm:px-8 space-y-10 reveal">
+      <SectionHeading
+        eyebrow={tText(UI.home.restoreEyebrow, locale)}
+        title={tText(UI.home.restoreTitle, locale)}
+        subtitle={tText(UI.home.restoreDesc, locale)}
+        align="center"
+      />
+      <BeforeAfterSlider locale={locale} pairs={comparePairs} />
+    </div>
+  </section>
+
+  <!-- QUIET COLOPHON BAND (echoing page #75 layout) -->
+  <section class="w-full bg-washi py-16 sm:py-20">
+    <div class="mx-auto max-w-xl px-6 text-center space-y-4 reveal">
+      <div class="border-y border-sumi/20 py-8 space-y-3">
+        <p class="font-cjk-serif text-[20px] sm:text-[22px] tracking-[0.12em] text-sumi">
+          {colophon?.title?.ja || '宮里栄一先生三回忌追善記念誌'}
+        </p>
+        <p class="text-[13px] text-graphite tabular-nums leading-relaxed">
+          {locale === 'zh'
+            ? '2001年7月29日發行 · 沖繩剛柔流空手道協會'
+            : locale === 'ja'
+              ? '2001年7月29日発行 · 沖縄剛柔流空手道協会'
+              : 'Published July 29, 2001 · Okinawa Goju-ryu Karatedo Kyokai'}
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-6 pt-2 text-[13px] text-graphite">
+        <a href={localeUrl(locale, 'about')} class="link-hairline hover:text-sumi">
+          <span>{tText(UI.nav.about, locale)}</span>
+        </a>
+        <a href="https://www.ogkk-hk.org" target="_blank" rel="noopener noreferrer" class="link-hairline hover:text-sumi">
+          <span>www.ogkk-hk.org ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <ZoomLightbox locale={locale} />
+</BaseLayout>
